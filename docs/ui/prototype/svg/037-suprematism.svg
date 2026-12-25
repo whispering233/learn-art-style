@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">037 至上主义</title>
+  <desc id="st-desc">米白底上的无物象至上主义构图：左缘裁切的大红矩形、斜置黑圆、上方细长黑条、黑十字、黄色矩形、蓝块与赭黄小条沿两条反向斜轴悬浮，以倾角与面积取得平衡，大片留白。</desc>
+
+  <defs>
+    <pattern id="grain" width="160" height="160" patternUnits="userSpaceOnUse">
+      <rect x="14" y="20" width="2" height="2" fill="#857351" opacity="0.10"/>
+      <rect x="68" y="46" width="1.6" height="1.6" fill="#ffffff" opacity="0.32"/>
+      <rect x="112" y="16" width="2" height="2" fill="#857351" opacity="0.08"/>
+      <rect x="142" y="78" width="1.6" height="1.6" fill="#857351" opacity="0.10"/>
+      <rect x="34" y="98" width="2" height="2" fill="#ffffff" opacity="0.28"/>
+      <rect x="88" y="116" width="2" height="2" fill="#857351" opacity="0.09"/>
+      <rect x="130" y="138" width="1.6" height="1.6" fill="#857351" opacity="0.10"/>
+      <rect x="48" y="146" width="1.6" height="1.6" fill="#ffffff" opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="720" fill="#eae2d0"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#grain)"/>
+
+  <rect x="48" y="14" width="150" height="150" transform="rotate(-8 123 89)" fill="#f5f0e2"/>
+
+  <rect x="-80" y="250" width="420" height="150" transform="rotate(-20 130 325)" fill="#c8261b"/>
+
+  <circle cx="300" cy="472" r="95" fill="#151515"/>
+
+  <rect x="470" y="110" width="520" height="44" transform="rotate(-12 730 132)" fill="#151515"/>
+
+  <rect x="520" y="260" width="84" height="84" transform="rotate(18 562 302)" fill="#c8261b"/>
+
+  <rect x="1050" y="90" width="150" height="58" transform="rotate(-30 1125 119)" fill="#1f4a8a"/>
+
+  <rect x="930" y="300" width="260" height="110" transform="rotate(28 1060 355)" fill="#e3a51a"/>
+
+  <g transform="rotate(-24 760 470)">
+    <rect x="746" y="375" width="28" height="190" fill="#151515"/>
+    <rect x="685" y="456" width="150" height="28" fill="#151515"/>
+  </g>
+
+  <polygon points="96,664 154,600 186,672" fill="#b5761f"/>
+
+  <rect x="540" y="612" width="300" height="22" transform="rotate(-8 690 623)" fill="#151515"/>
+
+  <rect x="418" y="586" width="52" height="52" transform="rotate(25 444 612)" fill="#151515"/>
+
+  <rect x="900" y="580" width="220" height="34" transform="rotate(16 1010 597)" fill="#e3a51a"/>
+</svg>

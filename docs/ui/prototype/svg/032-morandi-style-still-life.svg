@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">032 莫兰迪式静物</title>
+  <desc id="st-desc">浅桌上一组哑光积尘的瓶、罐、盒与浅碗横向成组，低饱和灰粉、灰绿、赭与米白并置，单一柔和漫射光把明暗压进中间调，瓶肩之间留出清晰窄缝，左侧大片空墙与短软投影烘托安静氛围。</desc>
+  <defs>
+    <linearGradient id="sg-wall" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0" stop-color="#cfc7ba"/>
+      <stop offset="0.55" stop-color="#c4bbae"/>
+      <stop offset="1" stop-color="#b8afa2"/>
+    </linearGradient>
+    <linearGradient id="sg-table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8bead"/>
+      <stop offset="0.35" stop-color="#beb3a3"/>
+      <stop offset="0.8" stop-color="#b0a595"/>
+      <stop offset="1" stop-color="#a49989"/>
+    </linearGradient>
+    <linearGradient id="sg-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a7061" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7a7061" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="sg-veil" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#b9afa0" stop-opacity="0.14"/>
+      <stop offset="0.55" stop-color="#b3a99a" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#ada394" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="sg-vig" cx="0.46" cy="0.46" r="0.76">
+      <stop offset="0.55" stop-color="#6f6658" stop-opacity="0"/>
+      <stop offset="1" stop-color="#6f6658" stop-opacity="0.22"/>
+    </radialGradient>
+    <linearGradient id="sg-pink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9c847c"/>
+      <stop offset="0.14" stop-color="#d2b8ae"/>
+      <stop offset="0.44" stop-color="#c0a79d"/>
+      <stop offset="0.76" stop-color="#a88f87"/>
+      <stop offset="0.93" stop-color="#957e77"/>
+      <stop offset="1" stop-color="#af978f"/>
+    </linearGradient>
+    <linearGradient id="sg-white" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b3aa9a"/>
+      <stop offset="0.13" stop-color="#e6decd"/>
+      <stop offset="0.42" stop-color="#cfc7b7"/>
+      <stop offset="0.75" stop-color="#bcb4a4"/>
+      <stop offset="0.93" stop-color="#aba292"/>
+      <stop offset="1" stop-color="#c1b8a7"/>
+    </linearGradient>
+    <linearGradient id="sg-sage" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8c927f"/>
+      <stop offset="0.13" stop-color="#bcc1aa"/>
+      <stop offset="0.42" stop-color="#a9af9a"/>
+      <stop offset="0.75" stop-color="#959b85"/>
+      <stop offset="0.93" stop-color="#848a76"/>
+      <stop offset="1" stop-color="#999f8a"/>
+    </linearGradient>
+    <linearGradient id="sg-tin" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#92836b"/>
+      <stop offset="0.14" stop-color="#cfbea1"/>
+      <stop offset="0.45" stop-color="#b8a78c"/>
+      <stop offset="0.76" stop-color="#a39479"/>
+      <stop offset="0.93" stop-color="#8f7f64"/>
+      <stop offset="1" stop-color="#a29176"/>
+    </linearGradient>
+    <linearGradient id="sg-jar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#858c8c"/>
+      <stop offset="0.14" stop-color="#c0c6c2"/>
+      <stop offset="0.45" stop-color="#abb1b0"/>
+      <stop offset="0.76" stop-color="#949b9b"/>
+      <stop offset="0.93" stop-color="#83898b"/>
+      <stop offset="1" stop-color="#9ca3a3"/>
+    </linearGradient>
+    <linearGradient id="sg-lid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9f9889"/>
+      <stop offset="0.14" stop-color="#d8d1c1"/>
+      <stop offset="0.45" stop-color="#c3bcac"/>
+      <stop offset="0.8" stop-color="#a9a293"/>
+      <stop offset="1" stop-color="#b5ae9f"/>
+    </linearGradient>
+    <linearGradient id="sg-bowl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#828887"/>
+      <stop offset="0.18" stop-color="#b9bebb"/>
+      <stop offset="0.5" stop-color="#a4aaa8"/>
+      <stop offset="0.85" stop-color="#8e9595"/>
+      <stop offset="1" stop-color="#9ba1a1"/>
+    </linearGradient>
+    <filter id="sg-patch" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="720">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+    <filter id="sg-shade" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="720">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="sg-tight" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="720">
+      <feGaussianBlur stdDeviation="3.6"/>
+    </filter>
+    <filter id="sg-soft" x="-4%" y="-4%" width="108%" height="108%">
+      <feGaussianBlur stdDeviation="0.9"/>
+    </filter>
+    <filter id="sg-grain" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="720">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" seed="5" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+      <feComponentTransfer in="g"><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+    </filter>
+    <filter id="sg-blotch" filterUnits="userSpaceOnUse" x="0" y="0" width="1280" height="720">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="3" seed="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+      <feComponentTransfer in="g"><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="572" fill="url(#sg-wall)"/>
+  <g filter="url(#sg-patch)" opacity="0.6">
+    <ellipse cx="240" cy="190" rx="330" ry="230" fill="#d6cec1"/>
+    <ellipse cx="520" cy="440" rx="280" ry="140" fill="#b2a99b"/>
+    <ellipse cx="1080" cy="170" rx="280" ry="200" fill="#cdc4b6"/>
+    <ellipse cx="1200" cy="440" rx="180" ry="120" fill="#b1a89a"/>
+    <ellipse cx="900" cy="110" rx="200" ry="100" fill="#d2c9bc" opacity="0.7"/>
+    <rect x="640" y="0" width="90" height="566" fill="#b6ad9f" opacity="0.4"/>
+    <rect x="120" y="0" width="100" height="566" fill="#c9c0b2" opacity="0.45"/>
+  </g>
+
+  <rect x="0" y="572" width="1280" height="148" fill="url(#sg-table)"/>
+  <g filter="url(#sg-patch)" opacity="0.62">
+    <ellipse cx="330" cy="626" rx="360" ry="34" fill="#d0c6b5"/>
+    <ellipse cx="900" cy="700" rx="430" ry="32" fill="#9d9281"/>
+    <ellipse cx="620" cy="642" rx="200" ry="20" fill="#aca190" opacity="0.6"/>
+    <ellipse cx="1150" cy="610" rx="200" ry="22" fill="#cac0af" opacity="0.8"/>
+  </g>
+  <rect x="0" y="572" width="1280" height="46" fill="#c7bdac" opacity="0.3"/>
+  <path d="M0 572 L1280 572" stroke="#aca293" stroke-width="2" opacity="0.45"/>
+  <rect x="0" y="646" width="1280" height="74" fill="url(#sg-front)"/>
+
+  <g filter="url(#sg-shade)">
+    <ellipse cx="742" cy="656" rx="356" ry="26" fill="#72695b" opacity="0.46"/>
+    <ellipse cx="782" cy="602" rx="92" ry="15" fill="#72695b" opacity="0.64"/>
+    <ellipse cx="924" cy="614" rx="62" ry="13" fill="#72695b" opacity="0.64"/>
+    <ellipse cx="600" cy="626" rx="78" ry="14" fill="#72695b" opacity="0.66"/>
+    <ellipse cx="844" cy="652" rx="90" ry="15" fill="#70675a" opacity="0.68"/>
+    <ellipse cx="1024" cy="674" rx="66" ry="12" fill="#70675a" opacity="0.62"/>
+    <ellipse cx="698" cy="674" rx="72" ry="14" fill="#6f6659" opacity="0.7"/>
+    <ellipse cx="856" cy="632" rx="60" ry="11" fill="#6f6659" opacity="0.48"/>
+  </g>
+  <g filter="url(#sg-tight)" fill="#625a4d" opacity="0.68">
+    <ellipse cx="698" cy="612" rx="62" ry="7"/>
+    <ellipse cx="868" cy="624" rx="34" ry="6"/>
+    <ellipse cx="540" cy="636" rx="44" ry="7"/>
+    <ellipse cx="768" cy="664" rx="50" ry="7"/>
+    <ellipse cx="958" cy="680" rx="38" ry="6"/>
+    <ellipse cx="634" cy="684" rx="40" ry="7"/>
+  </g>
+
+  <g filter="url(#sg-soft)">
+    <path d="M634 610 L634 312 Q637 270 677 270 L677 206 L672 206 L672 192 L724 192 L724 206 L719 206 L719 270 Q759 270 762 312 L762 610 Q698 624 634 610 Z" fill="url(#sg-white)"/>
+    <rect x="674" y="194" width="48" height="3" fill="#f4eee0" opacity="0.5"/>
+
+    <path d="M832 622 L832 312 Q836 262 857 262 L857 238 L853 238 L853 226 L883 226 L883 238 L879 238 L879 262 Q900 262 904 312 L904 622 Q868 634 832 622 Z" fill="url(#sg-sage)"/>
+    <rect x="855" y="228" width="26" height="3" fill="#e3e7d5" opacity="0.42"/>
+
+    <path d="M494 634 L494 382 Q499 330 527 330 L527 198 L523 198 L523 186 L557 186 L557 198 L553 198 L553 330 Q581 330 586 382 L586 634 Q540 646 494 634 Z" fill="url(#sg-pink)"/>
+    <rect x="525" y="188" width="30" height="3" fill="#f3e1d8" opacity="0.48"/>
+
+    <path d="M716 662 L716 508 Q719 470 748 462 L788 462 Q817 470 820 508 L820 662 Q768 678 716 662 Z" fill="url(#sg-jar)"/>
+    <path d="M726 440 L726 468 Q768 480 810 468 L810 440 Z" fill="url(#sg-lid)"/>
+    <ellipse cx="768" cy="440" rx="42" ry="11.5" fill="#dcd5c5"/>
+    <path d="M727 469 Q768 480 809 469" fill="none" stroke="#67614f" stroke-width="2" opacity="0.22"/>
+
+    <path d="M908 634 Q914 676 958 682 Q1002 676 1008 634 Z" fill="url(#sg-bowl)"/>
+    <ellipse cx="958" cy="634" rx="50" ry="14" fill="#c6cac6"/>
+    <ellipse cx="958" cy="636" rx="41" ry="10" fill="#9fa4a2"/>
+
+    <path d="M592 566 L592 682 A42 12 0 0 0 676 682 L676 566 Z" fill="url(#sg-tin)"/>
+    <ellipse cx="634" cy="566" rx="42" ry="12" fill="#d3c2a5"/>
+    <ellipse cx="634" cy="568" rx="35" ry="8.5" fill="#b1a084"/>
+    <path d="M593 682 A42 12 0 0 0 675 682" fill="none" stroke="#645a4a" stroke-width="2" opacity="0.2"/>
+  </g>
+
+  <rect x="0" y="0" width="1280" height="720" fill="url(#sg-veil)"/>
+  <rect x="0" y="0" width="1280" height="720" filter="url(#sg-blotch)" opacity="0.18" style="mix-blend-mode:multiply"/>
+  <rect x="0" y="0" width="1280" height="720" filter="url(#sg-grain)" opacity="0.26" style="mix-blend-mode:multiply"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#sg-vig)"/>
+</svg>
