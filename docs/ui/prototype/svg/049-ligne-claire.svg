@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">049 法比清线漫画</title>
+  <desc id="st-desc">等宽墨线勾出展柜、模型帆船、挂钟、画框与制服管理员，全部色块平涂的清晰线条美术馆内景。</desc>
+  <g stroke="#1e2a32" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="0" y="0" width="1280" height="464" fill="#e8d5ae" stroke="none"/>
+    <rect x="0" y="384" width="1280" height="80" fill="#dfc79b" stroke="none"/>
+    <rect x="0" y="464" width="1280" height="256" fill="#b4a181" stroke="none"/>
+
+    <path d="M300 464 L20 720 M300 464 L200 720 M300 464 L520 720 M300 464 L800 720 M300 464 L1040 720 M300 464 L1270 720" fill="none"/>
+    <path d="M0 532 H1280 M0 604 H1280 M0 684 H1280" fill="none"/>
+
+    <rect x="0" y="0" width="1280" height="64" fill="#cdb389"/>
+    <path d="M0 72 H1280" fill="none"/>
+
+    <rect x="112" y="536" width="288" height="176" fill="#9c7248"/>
+    <rect x="96" y="522" width="320" height="18" fill="#b5865a"/>
+    <rect x="112" y="318" width="288" height="204" fill="#dcecf2"/>
+    <rect x="128" y="492" width="256" height="20" fill="#6f94a6"/>
+    <path d="M176 468 L352 468 L330 492 L198 492 Z" fill="#2f4f5a"/>
+    <path d="M252 468 V356 M304 468 V382" fill="none"/>
+    <path d="M254 360 L300 438 L254 438 Z" fill="#fbf8ef"/>
+    <path d="M250 372 L206 438 L250 438 Z" fill="#f0c04a"/>
+    <path d="M306 386 L338 438 L306 438 Z" fill="#fbf8ef"/>
+    <path d="M252 356 L276 364 L252 372 Z" fill="#d4462f"/>
+
+    <rect x="452" y="96" width="248" height="200" fill="#c8694a"/>
+    <rect x="470" y="114" width="212" height="164" fill="#a9d2e3"/>
+    <circle cx="630" cy="154" r="20" fill="#f0c04a"/>
+    <path d="M470 236 Q524 198 574 228 Q614 212 682 244 L682 278 L470 278 Z" fill="#6f9b5e"/>
+
+    <rect x="740" y="128" width="220" height="168" fill="#2f8f8b"/>
+    <rect x="756" y="144" width="188" height="136" fill="#d9ecf2"/>
+    <rect x="756" y="220" width="188" height="60" fill="#4f93ab"/>
+    <path d="M838 220 V176" fill="none"/>
+    <path d="M840 180 L872 214 L840 214 Z" fill="#fbf8ef"/>
+    <path d="M800 218 L888 218 L872 240 L814 240 Z" fill="#d4462f"/>
+
+    <circle cx="1104" cy="176" r="68" fill="#fbf8ef"/>
+    <path d="M1104 120 V112 M1132 128 L1136 121 M1153 148 L1159 144 M1160 176 H1168 M1153 204 L1159 208 M1132 225 L1136 231 M1104 232 V240 M1076 225 L1072 231 M1056 204 L1049 208 M1048 176 H1040 M1056 148 L1049 144 M1076 128 L1072 121" fill="none"/>
+    <path d="M1104 176 V124 M1104 176 L1136 198" fill="none"/>
+    <circle cx="1104" cy="176" r="7" fill="#1e2a32" stroke="none"/>
+
+    <rect x="768" y="486" width="232" height="46" fill="#c8694a"/>
+    <path d="M768 508 H1000" fill="none"/>
+    <rect x="752" y="556" width="264" height="20" fill="#b5865a"/>
+    <rect x="766" y="576" width="18" height="66" fill="#8f5a3c"/>
+    <rect x="984" y="576" width="18" height="66" fill="#8f5a3c"/>
+
+    <ellipse cx="600" cy="704" rx="70" ry="12" fill="#a69676" stroke="none"/>
+    <rect x="566" y="656" width="32" height="44" fill="#1f3f4a"/>
+    <rect x="602" y="656" width="32" height="44" fill="#1f3f4a"/>
+    <rect x="552" y="692" width="50" height="20" rx="8" fill="#3a2a22"/>
+    <rect x="598" y="692" width="50" height="20" rx="8" fill="#3a2a22"/>
+    <rect x="588" y="476" width="24" height="16" fill="#f0c39c"/>
+    <path d="M552 490 L648 490 L660 664 L540 664 Z" fill="#2f6e78"/>
+    <rect x="540" y="592" width="120" height="16" fill="#1f3f4a"/>
+    <rect x="590" y="590" width="22" height="20" fill="#f0c04a"/>
+    <circle cx="600" cy="532" r="5" fill="#f0c04a"/>
+    <circle cx="600" cy="558" r="5" fill="#f0c04a"/>
+    <path d="M552 492 L528 500 L512 580 L538 588 Z" fill="#2f6e78"/>
+    <rect x="484" y="566" width="46" height="60" fill="#fbf6e6"/>
+    <rect x="494" y="558" width="26" height="12" fill="#9c9c93"/>
+    <circle cx="522" cy="592" r="12" fill="#f0c39c"/>
+    <path d="M648 492 L672 500 L688 574 L662 582 Z" fill="#2f6e78"/>
+    <circle cx="676" cy="588" r="12" fill="#f0c39c"/>
+    <ellipse cx="600" cy="456" rx="27" ry="31" fill="#f0c39c"/>
+    <path d="M572 436 Q574 410 600 408 Q626 410 628 436 Z" fill="#1f3f4a"/>
+    <ellipse cx="600" cy="436" rx="32" ry="8" fill="#16323b"/>
+    <circle cx="600" cy="420" r="5" fill="#f0c04a"/>
+    <circle cx="590" cy="458" r="3.5" fill="#1e2a32" stroke="none"/>
+    <circle cx="610" cy="458" r="3.5" fill="#1e2a32" stroke="none"/>
+    <path d="M600 462 V470" fill="none"/>
+    <path d="M592 476 Q600 480 608 476" fill="none"/>
+
+    <path d="M1220 636 V596" fill="none"/>
+    <path d="M1220 612 Q1200 572 1220 540 Q1240 572 1220 612 Z" fill="#6f9b5e"/>
+    <path d="M1218 618 Q1184 592 1168 556 Q1202 566 1218 618 Z" fill="#6f9b5e"/>
+    <path d="M1222 618 Q1256 592 1270 556 Q1238 566 1222 618 Z" fill="#6f9b5e"/>
+    <path d="M1178 648 L1262 648 L1250 712 L1190 712 Z" fill="#c8694a"/>
+    <rect x="1170" y="634" width="100" height="16" fill="#d07a58"/>
+  </g>
+</svg>

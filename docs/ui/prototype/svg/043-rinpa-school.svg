@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">043 日本琳派</title>
+  <desc id="st-desc">金箔折屏上的琳派松波图：垂込斑驳的老松斜出左侧，绿青松针成簇重复，右下角群青与胡粉的装饰波浪层层相叠，大片金地留空。</desc>
+  <defs>
+    <linearGradient id="goldA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0cd72"/>
+      <stop offset="0.48" stop-color="#e4b64f"/>
+      <stop offset="1" stop-color="#d6a038"/>
+    </linearGradient>
+    <linearGradient id="goldB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4d37e"/>
+      <stop offset="0.5" stop-color="#e8bc57"/>
+      <stop offset="1" stop-color="#daa640"/>
+    </linearGradient>
+    <linearGradient id="cloudGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8df95"/>
+      <stop offset="0.55" stop-color="#efcc76"/>
+      <stop offset="1" stop-color="#e5b95a"/>
+    </linearGradient>
+    <linearGradient id="trunkBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4e3117"/>
+      <stop offset="0.5" stop-color="#7a4f25"/>
+      <stop offset="1" stop-color="#472b13"/>
+    </linearGradient>
+    <linearGradient id="seaBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#163a72"/>
+      <stop offset="0.5" stop-color="#1c4585"/>
+      <stop offset="1" stop-color="#0f2c5a"/>
+    </linearGradient>
+    <pattern id="foilGrid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="64" height="64" fill="none" stroke="#a37620" stroke-width="1.3" opacity="0.48"/>
+      <path d="M1 1 H63" fill="none" stroke="#fff0b4" stroke-width="1" opacity="0.32"/>
+      <path d="M1 1 V63" fill="none" stroke="#fff0b4" stroke-width="1" opacity="0.24"/>
+      <ellipse cx="16" cy="20" rx="7" ry="4" fill="#fce59e" opacity="0.16"/>
+      <ellipse cx="44" cy="46" rx="9" ry="5" fill="#b07f24" opacity="0.12"/>
+      <ellipse cx="50" cy="14" rx="5" ry="3" fill="#fbe49a" opacity="0.14"/>
+    </pattern>
+    <pattern id="foilTone" width="256" height="192" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="64" height="64" fill="#fff0b0" opacity="0.07"/>
+      <rect x="128" y="64" width="64" height="64" fill="#a5761f" opacity="0.06"/>
+      <rect x="64" y="128" width="64" height="64" fill="#fbe6a4" opacity="0.06"/>
+      <rect x="192" y="0" width="64" height="64" fill="#b58422" opacity="0.05"/>
+      <rect x="0" y="128" width="64" height="64" fill="#b58422" opacity="0.045"/>
+    </pattern>
+    <pattern id="foilMottle" width="240" height="180" patternUnits="userSpaceOnUse">
+      <path d="M14 30 C 42 18 76 24 92 38 C 104 50 88 64 58 62 C 30 60 4 46 14 30 Z" fill="#b58223" opacity="0.075"/>
+      <path d="M126 96 C 152 84 188 92 196 108 C 200 124 172 134 146 128 C 122 122 110 108 126 96 Z" fill="#fbe5a0" opacity="0.10"/>
+      <path d="M88 22 C 108 14 134 20 136 32 C 138 46 112 52 96 44 C 82 38 78 28 88 22 Z" fill="#fbe5a0" opacity="0.075"/>
+      <path d="M8 126 C 28 116 58 122 62 136 C 66 150 40 158 20 150 C 4 144 0 134 8 126 Z" fill="#9c6f1e" opacity="0.065"/>
+      <path d="M162 148 C 180 142 206 146 208 158 C 210 170 184 176 166 168 C 152 162 152 154 162 148 Z" fill="#fbe5a0" opacity="0.07"/>
+      <ellipse cx="112" cy="70" rx="14" ry="8" fill="#fbe5a0" opacity="0.09"/>
+      <ellipse cx="212" cy="52" rx="11" ry="7" fill="#a5761f" opacity="0.07"/>
+      <ellipse cx="52" cy="100" rx="12" ry="7" fill="#fff0b0" opacity="0.08"/>
+      <ellipse cx="140" cy="40" rx="5" ry="3" fill="#a5761f" opacity="0.09"/>
+      <ellipse cx="76" cy="164" rx="6" ry="3.4" fill="#fff0b0" opacity="0.09"/>
+    </pattern>
+    <pattern id="tarashikomi" width="130" height="96" patternUnits="userSpaceOnUse">
+      <path d="M8 20 C 30 4 58 12 64 30 C 68 48 40 60 18 50 C 0 42 -4 30 8 20 Z" fill="#5c6a42" opacity="0.55"/>
+      <path d="M72 46 C 96 32 122 44 124 62 C 126 82 96 92 76 80 C 58 70 56 56 72 46 Z" fill="#c2924a" opacity="0.48"/>
+      <path d="M36 66 C 50 58 70 64 70 76 C 70 88 48 92 36 84 C 26 76 26 70 36 66 Z" fill="#2c2a28" opacity="0.42"/>
+      <path d="M4 74 C 14 64 32 70 30 82 C 28 92 8 92 2 86 Z" fill="#d8b26a" opacity="0.35"/>
+      <path d="M88 8 C 106 2 126 12 122 26 C 118 40 94 40 84 28 C 76 18 78 12 88 8 Z" fill="#3b3a30" opacity="0.40"/>
+      <ellipse cx="48" cy="34" rx="9" ry="6" fill="#e0bd7c" opacity="0.30"/>
+      <ellipse cx="108" cy="70" rx="8" ry="5" fill="#e8c98c" opacity="0.26"/>
+      <ellipse cx="22" cy="60" rx="6" ry="4" fill="#4f5f3c" opacity="0.5"/>
+    </pattern>
+    <g id="pineBranches">
+      <path d="M -20 740 C 30 660 70 596 110 540 C 150 482 168 430 196 372 C 220 322 250 286 286 252 C 310 230 340 204 360 168 C 372 146 378 124 388 104 L 414 114 C 404 138 396 160 384 184 C 366 222 340 250 318 274 C 284 310 258 344 236 392 C 210 448 190 500 152 556 C 114 612 74 676 34 744 Z"/>
+      <path d="M 318 274 C 372 256 430 236 486 210 C 552 180 612 156 676 140 C 712 132 742 130 768 132 L 768 152 C 738 150 708 154 678 162 C 616 178 558 202 494 232 C 436 258 380 278 330 298 Z"/>
+      <path d="M 192 470 C 256 470 320 456 384 438 C 466 416 548 396 626 392 C 678 390 722 400 760 418 L 750 436 C 714 420 672 410 626 412 C 452 418 372 440 300 456 C 256 466 220 480 196 490 Z"/>
+      <path d="M 384 184 C 424 166 466 148 510 138 C 546 130 580 128 612 132 L 612 152 C 580 148 548 152 514 160 C 472 172 432 190 396 208 Z"/>
+    </g>
+    <g id="fan">
+      <path d="M0 0 L-42 -34 M0 0 L-36 -44 M0 0 L-28 -52 M0 0 L-18 -58 M0 0 L-8 -62 M0 0 L2 -63 M0 0 L12 -61 M0 0 L22 -56 M0 0 L31 -49 M0 0 L38 -40 M0 0 L44 -30" fill="none" stroke="#2d6a46" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M0 0 L-39 -38 M0 0 L-31 -50 M0 0 L-22 -56 M0 0 L-12 -60 M0 0 L-2 -62 M0 0 L8 -62 M0 0 L18 -58 M0 0 L27 -53 M0 0 L35 -45 M0 0 L41 -35" fill="none" stroke="#4c8b5e" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+      <path d="M0 0 L-34 -42 M0 0 L-24 -54 M0 0 L-14 -58 M0 0 L-4 -62 M0 0 L6 -62 M0 0 L16 -58 M0 0 L26 -52 M0 0 L34 -42" fill="none" stroke="#8fae62" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    <g id="pad">
+      <ellipse cx="0" cy="-6" rx="46" ry="15" fill="#1f5236"/>
+      <ellipse cx="0" cy="-11" rx="30" ry="11" fill="#2f6b48"/>
+      <use href="#fan" transform="translate(-22 4) rotate(-26) scale(0.92)"/>
+      <use href="#fan" transform="translate(24 6) rotate(26) scale(0.9)"/>
+      <use href="#fan" transform="translate(0 -2) scale(1.02)"/>
+    </g>
+    <g id="waveCrest">
+      <path d="M -110 0 A 110 110 0 0 1 110 0 Z" fill="#173c74"/>
+      <path d="M -92 0 A 92 92 0 0 1 92 0 Z" fill="#245596"/>
+      <path d="M -74 0 A 74 74 0 0 1 74 0 Z" fill="#e9e2c4"/>
+      <path d="M -56 0 A 56 56 0 0 1 56 0 Z" fill="#1c4686"/>
+      <path d="M -38 0 A 38 38 0 0 1 38 0 Z" fill="#4f7fb8"/>
+      <path d="M -20 0 A 20 20 0 0 1 20 0 Z" fill="#e9e2c4"/>
+    </g>
+    <path id="waveRegion" d="M 520 720 C 600 668 690 604 800 588 C 900 574 990 566 1080 548 C 1160 532 1220 508 1280 488 L 1280 720 Z"/>
+    <clipPath id="waveClip">
+      <use href="#waveRegion"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="720" fill="#e0b048"/>
+  <rect x="0" y="0" width="213.4" height="720" fill="url(#goldA)"/>
+  <rect x="213.3" y="0" width="213.4" height="720" fill="url(#goldB)"/>
+  <rect x="426.7" y="0" width="213.3" height="720" fill="url(#goldA)"/>
+  <rect x="640" y="0" width="213.3" height="720" fill="url(#goldB)"/>
+  <rect x="853.3" y="0" width="213.4" height="720" fill="url(#goldA)"/>
+  <rect x="1066.7" y="0" width="213.3" height="720" fill="url(#goldB)"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#foilGrid)"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#foilTone)"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#foilMottle)"/>
+
+  <g>
+    <rect x="118" y="84" width="292" height="34" rx="17" fill="url(#cloudGold)" opacity="0.88"/>
+    <rect x="216" y="120" width="180" height="22" rx="11" fill="url(#cloudGold)" opacity="0.82"/>
+    <rect x="600" y="286" width="306" height="34" rx="17" fill="url(#cloudGold)" opacity="0.88"/>
+    <rect x="852" y="222" width="206" height="26" rx="13" fill="url(#cloudGold)" opacity="0.82"/>
+  </g>
+
+  <use href="#waveRegion" fill="url(#seaBase)"/>
+  <g clip-path="url(#waveClip)">
+    <use href="#waveCrest" transform="translate(1016 618) scale(0.6)"/>
+    <use href="#waveCrest" transform="translate(1096 612) scale(0.66)"/>
+    <use href="#waveCrest" transform="translate(1176 592) scale(0.68)"/>
+    <use href="#waveCrest" transform="translate(1220 564) scale(0.76)"/>
+    <use href="#waveCrest" transform="translate(1256 572) scale(0.7)"/>
+    <use href="#waveCrest" transform="translate(700 630) scale(0.72)"/>
+    <use href="#waveCrest" transform="translate(850 630) scale(0.72)"/>
+    <use href="#waveCrest" transform="translate(1000 630) scale(0.72)"/>
+    <use href="#waveCrest" transform="translate(1150 630) scale(0.72)"/>
+    <use href="#waveCrest" transform="translate(1300 630) scale(0.72)"/>
+    <use href="#waveCrest" transform="translate(640 692) scale(0.95)"/>
+    <use href="#waveCrest" transform="translate(800 692) scale(0.95)"/>
+    <use href="#waveCrest" transform="translate(960 692) scale(0.95)"/>
+    <use href="#waveCrest" transform="translate(1120 692) scale(0.95)"/>
+    <use href="#waveCrest" transform="translate(1280 692) scale(0.95)"/>
+    <use href="#waveCrest" transform="translate(620 764) scale(1.26)"/>
+    <use href="#waveCrest" transform="translate(830 764) scale(1.26)"/>
+    <use href="#waveCrest" transform="translate(1040 764) scale(1.26)"/>
+    <use href="#waveCrest" transform="translate(1250 764) scale(1.26)"/>
+    <path d="M 540 690 C 660 648 760 616 880 602 C 980 590 1070 580 1140 562" fill="none" stroke="#f0d88a" stroke-width="2.6" opacity="0.38"/>
+    <path d="M 660 706 C 780 672 890 656 1000 640" fill="none" stroke="#eaf1fb" stroke-width="2.2" opacity="0.32"/>
+    <ellipse cx="720" cy="694" rx="150" ry="36" fill="#0e2a57" opacity="0.34"/>
+    <ellipse cx="1040" cy="680" rx="190" ry="38" fill="#0c2448" opacity="0.32"/>
+    <ellipse cx="900" cy="618" rx="120" ry="24" fill="#3d6fae" opacity="0.30"/>
+  </g>
+
+  <g>
+    <rect x="468" y="636" width="312" height="38" rx="19" fill="url(#cloudGold)" opacity="0.95"/>
+    <rect x="786" y="552" width="374" height="42" rx="21" fill="url(#cloudGold)" opacity="0.97"/>
+    <rect x="934" y="592" width="300" height="24" rx="12" fill="url(#cloudGold)" opacity="0.94"/>
+    <rect x="1068" y="470" width="230" height="26" rx="13" fill="url(#cloudGold)" opacity="0.92"/>
+  </g>
+
+  <use href="#pineBranches" fill="url(#trunkBase)"/>
+  <use href="#pineBranches" fill="url(#tarashikomi)"/>
+  <use href="#pineBranches" fill="none" stroke="#e0b66c" stroke-width="1.2" opacity="0.24"/>
+
+  <g>
+    <use href="#pad" transform="translate(392 132) rotate(-6) scale(0.9)"/>
+    <use href="#pad" transform="translate(612 146) rotate(4) scale(0.86)"/>
+    <use href="#pad" transform="translate(516 156) rotate(-6) scale(0.72)"/>
+    <use href="#pad" transform="translate(768 150) rotate(8) scale(0.9)"/>
+    <use href="#pad" transform="translate(666 172) rotate(2) scale(0.8)"/>
+    <use href="#pad" transform="translate(560 204) rotate(-4) scale(0.78)"/>
+    <use href="#pad" transform="translate(466 246) rotate(-8) scale(0.76)"/>
+    <use href="#pad" transform="translate(756 428) rotate(14) scale(0.88)"/>
+    <use href="#pad" transform="translate(662 400) rotate(6) scale(0.8)"/>
+    <use href="#pad" transform="translate(560 408) rotate(4) scale(0.78)"/>
+    <use href="#pad" transform="translate(458 424) rotate(-4) scale(0.74)"/>
+    <use href="#pad" transform="translate(364 446) rotate(-8) scale(0.72)"/>
+  </g>
+
+  <g>
+    <line x1="213.3" y1="0" x2="213.3" y2="720" stroke="#6b4a17" stroke-width="2.4" opacity="0.52"/>
+    <line x1="215.6" y1="0" x2="215.6" y2="720" stroke="#fff0b8" stroke-width="1.2" opacity="0.28"/>
+    <line x1="426.7" y1="0" x2="426.7" y2="720" stroke="#6b4a17" stroke-width="2.4" opacity="0.52"/>
+    <line x1="429" y1="0" x2="429" y2="720" stroke="#fff0b8" stroke-width="1.2" opacity="0.28"/>
+    <line x1="640" y1="0" x2="640" y2="720" stroke="#6b4a17" stroke-width="2.4" opacity="0.52"/>
+    <line x1="642.3" y1="0" x2="642.3" y2="720" stroke="#fff0b8" stroke-width="1.2" opacity="0.28"/>
+    <line x1="853.3" y1="0" x2="853.3" y2="720" stroke="#6b4a17" stroke-width="2.4" opacity="0.52"/>
+    <line x1="855.6" y1="0" x2="855.6" y2="720" stroke="#fff0b8" stroke-width="1.2" opacity="0.28"/>
+    <line x1="1066.7" y1="0" x2="1066.7" y2="720" stroke="#6b4a17" stroke-width="2.4" opacity="0.52"/>
+    <line x1="1069" y1="0" x2="1069" y2="720" stroke="#fff0b8" stroke-width="1.2" opacity="0.28"/>
+  </g>
+</svg>
