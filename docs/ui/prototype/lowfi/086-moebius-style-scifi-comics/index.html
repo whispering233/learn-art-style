@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>086 莫比斯式科幻漫画 · 低保真风格原型</title>
+<meta name="description" content="以极低地平线、大片淡紫乳白留白、纤细闭合墨线与环形高架穹顶城市，表现莫比斯式科幻漫画的安静空寂视觉语法。">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #d9d6ea; }
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1280px; height: 720px; overflow: hidden;
+    transform-origin: center center;
+    background: #d9d6ea;
+  }
+  #stage svg { display: block; width: 1280px; height: 720px; }
+  .grain {
+    position: absolute; inset: 0; pointer-events: none;
+    background:
+      repeating-linear-gradient(0deg, rgba(56,51,92,0.05) 0 1px, rgba(56,51,92,0) 1px 4px),
+      repeating-linear-gradient(90deg, rgba(255,253,246,0.10) 0 1px, rgba(255,253,246,0) 1px 5px),
+      radial-gradient(120% 90% at 50% 40%, rgba(255,252,244,0) 58%, rgba(92,86,134,0.16) 100%);
+  }
+  .label {
+    position: absolute; left: 32px; bottom: 22px; z-index: 10;
+    font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 20px; line-height: 1.2; font-weight: 700; letter-spacing: 0.3px;
+    color: #262244; background: rgba(250,246,237,0.95);
+    padding: 8px 16px 9px 14px;
+    border: 2px solid #38335c;
+    border-left: 6px solid #c45a44;
+    box-shadow: 5px 5px 0 rgba(56,51,92,0.22);
+  }
+</style>
+</head>
+<body>
+<div id="stage" role="img" aria-label="086 莫比斯式科幻漫画 风格低保真原型">
+  <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+    <defs>
+      <linearGradient id="skyFill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#b3b2e0"/>
+        <stop offset="0.42" stop-color="#cbc7e8"/>
+        <stop offset="0.72" stop-color="#e6def0"/>
+        <stop offset="1" stop-color="#f8f0e3"/>
+      </linearGradient>
+      <linearGradient id="groundFill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f6eee1"/>
+        <stop offset="0.5" stop-color="#ebe2e8"/>
+        <stop offset="1" stop-color="#d6d0e8"/>
+      </linearGradient>
+      <linearGradient id="ringFill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fbf5e8"/>
+        <stop offset="1" stop-color="#dcd6ee"/>
+      </linearGradient>
+      <radialGradient id="moonFill" cx="0.38" cy="0.34" r="0.72">
+        <stop offset="0" stop-color="#fffbf0"/>
+        <stop offset="1" stop-color="#e4dcee"/>
+      </radialGradient>
+      <linearGradient id="domeFill" x1="0" y1="0" x2="0.4" y2="1">
+        <stop offset="0" stop-color="#fdf8ec"/>
+        <stop offset="1" stop-color="#cfcde9"/>
+      </linearGradient>
+    </defs>
+
+    <rect x="0" y="0" width="1280" height="720" fill="#d9d6ea"/>
+    <rect x="0" y="0" width="1280" height="510" fill="url(#skyFill)"/>
+
+    <ellipse cx="230" cy="96" rx="330" ry="90" fill="#a9a8dc" opacity="0.22"/>
+    <ellipse cx="780" cy="330" rx="420" ry="86" fill="#fdf8ec" opacity="0.34"/>
+    <ellipse cx="1090" cy="400" rx="300" ry="70" fill="#f7eadb" opacity="0.42"/>
+    <ellipse cx="520" cy="210" rx="260" ry="52" fill="#fffaf0" opacity="0.22"/>
+
+    <circle cx="1092" cy="128" r="68" fill="url(#moonFill)" stroke="#565180" stroke-width="2"/>
+    <path d="M 1046 96 A 58 58 0 0 1 1136 90" fill="none" stroke="#8a84b2" stroke-width="1.4"/>
+    <path d="M 1062 160 q 14 -6 26 -2 M 1104 174 q 12 -5 22 -3 M 1114 108 q 10 -4 20 0" fill="none" stroke="#9d97c0" stroke-width="1.3"/>
+    <circle cx="1008" cy="196" r="27" fill="#e9e6f6" stroke="#565180" stroke-width="1.8"/>
+    <path d="M 992 188 A 18 18 0 0 1 1016 180" fill="none" stroke="#8a84b2" stroke-width="1.2"/>
+    <circle cx="934" cy="74" r="6" fill="#fdf8ec" stroke="#6f6a9c" stroke-width="1.2"/>
+
+    <path d="M 112 152 q 62 -28 152 -16 q 86 -20 164 6 q 44 14 -12 24 q -126 14 -256 6 q -84 -6 -48 -20 z" fill="#fdf9ef" opacity="0.86" stroke="#7d78a8" stroke-width="1.5"/>
+    <path d="M 544 96 q 70 -26 168 -14 q 74 -14 138 8 q 36 14 -16 22 q -112 12 -224 4 q -90 -4 -66 -20 z" fill="#fffbf2" opacity="0.8" stroke="#7d78a8" stroke-width="1.4"/>
+    <path d="M 700 262 q 46 -18 108 -10 q 52 -8 88 6 q 20 10 -14 16 q -78 8 -140 2 q -54 -2 -42 -14 z" fill="#fdf7ec" opacity="0.74" stroke="#8a85b2" stroke-width="1.3"/>
+
+    <path d="M 716 202 q 24 -20 48 -5 q 14 -14 30 -5 q -10 8 -18 14 q -16 11 -32 4 q -16 5 -28 -8 z" fill="#fffdf6" stroke="#4a4573" stroke-width="1.5"/>
+    <path d="M 806 238 q 18 -15 36 -4 q 11 -10 22 -4 q -8 6 -14 11 q -12 8 -24 3 q -12 4 -20 -6 z" fill="#fffdf6" stroke="#4a4573" stroke-width="1.4"/>
+    <path d="M 640 128 q 14 -11 27 -3 q 8 -7 16 -3 q -5 5 -10 8 q -9 6 -18 2 q -9 3 -15 -4 z" fill="#fffdf6" stroke="#5a5584" stroke-width="1.2"/>
+
+    <path d="M 0 505 L 0 476 L 58 468 L 132 486 L 196 466 L 260 484 L 312 492 L 340 505 Z" fill="#c5c3e4" stroke="#5c5887" stroke-width="1.5"/>
+    <path d="M 580 505 L 618 470 L 672 462 L 724 480 L 764 472 L 812 490 L 860 486 L 912 505 Z" fill="#c8c6e5" stroke="#5c5887" stroke-width="1.5"/>
+    <path d="M 22 472 L 70 460 L 118 474 M 636 462 L 690 456 L 736 470 M 1108 478 L 1160 462 L 1214 472 L 1256 488 L 1280 486 L 1280 505 L 1096 505 Z" fill="#cfcce8" stroke="#5c5887" stroke-width="1.4"/>
+    <path d="M 86 478 L 150 484 M 196 472 L 232 480 M 654 468 L 700 472 M 740 476 L 786 484 M 1150 470 L 1190 476" fill="none" stroke="#7d78a8" stroke-width="1.2"/>
+
+    <g fill="none" stroke="#4a4573" stroke-width="1.8">
+      <path d="M 1108 505 A 22 20 0 0 1 1152 505"/>
+      <path d="M 1160 505 A 20 18 0 0 1 1200 505"/>
+      <path d="M 1208 505 A 18 16 0 0 1 1244 505"/>
+      <path d="M 1250 505 A 16 14 0 0 1 1280 505"/>
+    </g>
+    <g fill="none" stroke="#4a4573" stroke-width="1.8">
+      <line x1="1152" y1="505" x2="1152" y2="482"/>
+      <line x1="1160" y1="505" x2="1160" y2="484"/>
+      <line x1="1200" y1="505" x2="1200" y2="486"/>
+      <line x1="1208" y1="505" x2="1208" y2="488"/>
+      <line x1="1244" y1="505" x2="1244" y2="490"/>
+      <line x1="1250" y1="505" x2="1250" y2="492"/>
+    </g>
+
+    <g transform="rotate(9 1004 364)">
+      <path d="M 834 364 a 170 62 0 1 0 340 0 a 170 62 0 1 0 -340 0 Z M 862 364 a 142 44 0 1 0 284 0 a 142 44 0 1 0 -284 0 Z" fill="#eee7dc" fill-rule="evenodd" opacity="0.92" stroke="#3f3a66" stroke-width="2"/>
+      <path d="M 858 386 q 60 26 142 28 q 84 -2 146 -30" fill="none" stroke="#6a6594" stroke-width="1.4"/>
+      <g fill="none" stroke="#5a5584" stroke-width="1.2">
+        <path d="M 880 394 l 5 -13 M 908 404 l 5 -13 M 940 410 l 5 -13 M 974 412 l 5 -13 M 1008 410 l 5 -13 M 1040 404 l 5 -13 M 1072 396 l 5 -13 M 1100 384 l 5 -13"/>
+      </g>
+    </g>
+
+    <g transform="rotate(-6 900 386)">
+      <path d="M 660 386 a 240 90 0 1 0 480 0 a 240 90 0 1 0 -480 0 Z M 694 382 a 206 64 0 1 0 412 0 a 206 64 0 1 0 -412 0 Z" fill="url(#ringFill)" fill-rule="evenodd" opacity="0.96" stroke="#3f3a66" stroke-width="2.2"/>
+      <path d="M 686 410 q 68 48 214 48 q 148 0 214 -48" fill="none" stroke="#5a5584" stroke-width="1.8"/>
+      <path d="M 742 466 q 46 22 92 30 M 1066 462 q -44 24 -92 34" fill="none" stroke="#7d78a8" stroke-width="1.3"/>
+      <g fill="none" stroke="#5a5584" stroke-width="1.3">
+        <path d="M 764 456 l 7 -15 M 794 466 l 7 -15 M 828 474 l 7 -15 M 864 478 l 7 -15 M 902 480 l 7 -15 M 940 477 l 7 -15 M 976 472 l 7 -15 M 1010 463 l 7 -15 M 1044 452 l 7 -15"/>
+      </g>
+    </g>
+    <g stroke="#4a4573" stroke-width="1.8" stroke-linejoin="round">
+      <polygon points="762,470 771,470 775,507 757,507" fill="#f1e9de"/>
+      <polygon points="904,473 913,473 917,507 900,507" fill="#f1e9de"/>
+      <polygon points="1052,441 1061,441 1068,507 1048,507" fill="#f1e9de"/>
+      <path d="M 775 490 L 802 507 M 802 488 L 775 507 M 917 490 L 944 507 M 944 486 L 917 507" fill="none" stroke-width="1.3" opacity="0.75"/>
+    </g>
+
+    <line x1="0" y1="505" x2="1280" y2="505" stroke="#38335c" stroke-width="1.6" opacity="0.85"/>
+
+    <g>
+      <rect x="366" y="424" width="10" height="82" fill="#f0e8dd" stroke="#3f3a66" stroke-width="1.8"/>
+      <path d="M 360 430 L 371 408 L 382 430 Z" fill="#f0e8dd" stroke="#3f3a66" stroke-width="1.8"/>
+      <line x1="360" y1="442" x2="382" y2="442" stroke="#3f3a66" stroke-width="1.6"/>
+      <rect x="426" y="402" width="8" height="104" fill="#ece5ef" stroke="#3f3a66" stroke-width="1.7"/>
+      <circle cx="430" cy="398" r="5" fill="#fbf5e8" stroke="#3f3a66" stroke-width="1.6"/>
+      <path d="M 578 448 L 584 505 L 594 505 L 602 448 Z" fill="#eee6e0" stroke="#3f3a66" stroke-width="1.8"/>
+      <path d="M 576 448 L 590 424 L 604 448 Z" fill="#f6efe2" stroke="#3f3a66" stroke-width="1.8"/>
+      <line x1="572" y1="466" x2="606" y2="466" stroke="#3f3a66" stroke-width="1.6"/>
+    </g>
+    <path d="M 388 505 A 64 64 0 0 1 516 505 Z" fill="url(#domeFill)" stroke="#3f3a66" stroke-width="2.2"/>
+    <path d="M 452 441 L 452 505 M 418 462 Q 452 470 486 462 M 400 486 Q 452 496 504 486" fill="none" stroke="#5a5584" stroke-width="1.4"/>
+    <path d="M 434 458 L 434 505 M 470 458 L 470 505" fill="none" stroke="#8a85b2" stroke-width="1.1"/>
+    <circle cx="440" cy="500" r="3.2" fill="#4a4573"/>
+    <circle cx="462" cy="500" r="3.2" fill="#4a4573"/>
+    <circle cx="428" cy="490" r="2.4" fill="#4a4573"/>
+    <circle cx="474" cy="490" r="2.4" fill="#4a4573"/>
+    <path d="M 508 505 A 36 36 0 0 1 580 505 Z" fill="url(#domeFill)" stroke="#3f3a66" stroke-width="2"/>
+    <path d="M 544 469 L 544 505 M 524 482 Q 544 488 564 482" fill="none" stroke="#5a5584" stroke-width="1.3"/>
+    <g fill="none" stroke="#5a5584" stroke-width="1.2">
+      <path d="M 398 492 l 8 10 M 408 496 l 7 9 M 420 500 l 6 5 M 508 494 l 7 10 M 520 498 l 6 7"/>
+    </g>
+    <line x1="352" y1="505" x2="612" y2="505" stroke="#3f3a66" stroke-width="1.8"/>
+
+    <rect x="0" y="505" width="1280" height="215" fill="url(#groundFill)"/>
+
+    <defs>
+      <clipPath id="flatClip">
+        <rect x="0" y="505" width="1280" height="215"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#flatClip)">
+      <path d="M 0 520 Q 170 500 340 516 T 660 514 T 980 506 T 1280 524 L 1280 562 L 0 562 Z" fill="#f5eddf" stroke="#45406b" stroke-width="1.8"/>
+      <path d="M 0 600 Q 180 542 372 566 Q 556 590 760 556 Q 980 526 1280 572 L 1280 646 L 0 646 Z" fill="#e7e0ef" stroke="#45406b" stroke-width="1.9"/>
+      <path d="M 0 600 Q 180 542 372 566 Q 520 586 664 574 Q 520 600 380 586 Q 190 566 0 618 Z" fill="#f8f1e4" opacity="0.9"/>
+      <path d="M 0 652 Q 260 612 540 648 Q 820 678 1280 640 L 1280 720 L 0 720 Z" fill="#d6d0e8" stroke="#38335c" stroke-width="2.2"/>
+
+      <g fill="none" stroke="#9c96bf" stroke-width="1.1" opacity="0.85">
+        <path d="M 120 540 l 34 4 l 20 -3 l 26 5 M 420 536 l 28 3 l 22 -2 l 30 4 M 690 534 l 32 3 l 24 -2 l 26 4 M 906 546 l 30 4 l 22 -2 l 28 5 M 236 552 l 24 3 l 18 -2 M 560 548 l 26 3 l 20 -2 M 1150 552 l 26 3 l 20 -2"/>
+      </g>
+
+      <g fill="none" stroke="#5a5584" stroke-width="1.3" opacity="0.62">
+        <path d="M 166 590 l 14 17 M 196 592 l 13 17 M 228 596 l 12 16 M 262 601 l 11 15 M 296 606 l 10 14 M 332 610 l 9 13"/>
+        <path d="M 690 600 l 11 15 M 720 605 l 10 14 M 752 610 l 10 13 M 784 614 l 9 13"/>
+        <path d="M 92 664 l 19 15 M 124 660 l 18 16 M 158 656 l 17 16 M 192 656 l 16 15 M 228 658 l 15 14"/>
+        <path d="M 1004 664 l 16 17 M 1038 660 l 15 17 M 1074 656 l 14 16 M 1110 652 l 13 15 M 1146 648 l 12 14 M 1182 644 l 12 13"/>
+      </g>
+
+      <g stroke="#3f3a66" stroke-width="1.8" stroke-linejoin="round">
+        <polygon points="1074,592 1082,540 1098,532 1106,588" fill="#eee8f8"/>
+        <polygon points="1098,532 1106,588 1118,582 1108,548" fill="#cfd7f0"/>
+        <polygon points="1104,590 1112,548 1124,556 1130,590" fill="#e3ddf4"/>
+        <polygon points="1120,592 1128,564 1138,560 1142,590" fill="#d8d3ef"/>
+        <polygon points="1052,596 1058,566 1068,562 1072,594" fill="#e8e2f6"/>
+      </g>
+      <g fill="none" stroke="#fdf8ec" stroke-width="1.2" opacity="0.85">
+        <path d="M 1084 546 L 1092 584 M 1108 554 L 1114 584 M 1060 568 L 1066 590"/>
+      </g>
+      <g fill="none" stroke="#5a5584" stroke-width="1.2" opacity="0.6">
+        <path d="M 1114 594 l 12 4 M 1128 596 l 12 3 M 1140 594 l 10 4 M 1066 598 l 10 3"/>
+      </g>
+    </g>
+
+    <g>
+      <path d="M 288 584 q -15 22 -13 52 l 46 0 q 6 -32 -9 -52 q -12 6 -24 0 z" fill="#c45a44" stroke="#2c2846" stroke-width="2"/>
+      <path d="M 292 592 q 4 20 2 42 M 306 590 q 8 22 6 44" fill="none" stroke="#7e3226" stroke-width="1.5"/>
+      <g fill="none" stroke="#5b241c" stroke-width="1.2">
+        <path d="M 284 606 l 8 4 M 282 616 l 9 4 M 282 626 l 9 4 M 310 612 l 8 -3 M 314 622 l 8 -3"/>
+      </g>
+      <path d="M 296 566 q 0 -22 16 -24 q 17 4 15 26 q -1 10 -9 14 l -16 0 z" fill="#f4e8d8" stroke="#2c2846" stroke-width="1.9"/>
+      <path d="M 296 550 q 10 -14 26 -8 q 8 6 6 16 q -14 -8 -32 -8 z" fill="#f4e8d8" stroke="#2c2846" stroke-width="1.8"/>
+      <path d="M 308 578 q 8 2 14 0" fill="none" stroke="#2c2846" stroke-width="1.4"/>
+      <path d="M 312 596 q 10 4 14 12 l -4 8 q -8 -8 -14 -10 z" fill="#c45a44" stroke="#2c2846" stroke-width="1.6"/>
+      <line x1="340" y1="560" x2="348" y2="636" stroke="#2c2846" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="339" cy="556" r="5" fill="#f8f1e4" stroke="#2c2846" stroke-width="1.8"/>
+      <path d="M 336 568 q 6 14 8 26" fill="none" stroke="#2c2846" stroke-width="1.5"/>
+      <path d="M 288 636 l -6 8 l 16 0 l 2 -8 z M 310 636 l 0 8 l 18 0 l -4 -8 z" fill="#2c2846"/>
+      <path d="M 270 646 q 46 8 92 -2" fill="none" stroke="#45406b" stroke-width="1.4" opacity="0.7"/>
+    </g>
+  </svg>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="label">086 · 莫比斯式科幻漫画 / Moebius-style sci-fi comics</div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    var el = document.getElementById('stage');
+    el.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>

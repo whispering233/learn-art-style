@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">082 极简主义</title>
+  <desc id="st-desc">白色展厅中，五件同尺寸镀锌钢方盒以等距上下堆叠贴墙成列，浅灰抛光地面向右后方依次排开五块同尺寸钢板，顶光斜落在墙面与地面并投出柔和明暗。</desc>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcfdfd"/>
+      <stop offset="0.6" stop-color="#eff2f5"/>
+      <stop offset="1" stop-color="#e3e8eb"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe4e7"/>
+      <stop offset="0.45" stop-color="#c9d0d5"/>
+      <stop offset="1" stop-color="#afb8be"/>
+    </linearGradient>
+    <linearGradient id="ao" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c343a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2c343a" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="gz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f6f8"/>
+      <stop offset="0.4" stop-color="#d8dfe4"/>
+      <stop offset="0.78" stop-color="#c0c8ce"/>
+      <stop offset="1" stop-color="#aeb7be"/>
+    </linearGradient>
+    <linearGradient id="gzSheen" x1="0" y1="0" x2="1" y2="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="0.54" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="plateTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6ebee"/>
+      <stop offset="0.55" stop-color="#cfd7dc"/>
+      <stop offset="1" stop-color="#bcc5cb"/>
+    </linearGradient>
+    <linearGradient id="plateFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ba5ac"/>
+      <stop offset="1" stop-color="#7c868d"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="0.34" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.7" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#eaf3f7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="floorPool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="reflMask">
+      <rect x="0" y="440" width="1280" height="280" fill="url(#fade)"/>
+    </mask>
+    <filter id="soft" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="softWide" x="-30%" y="-120%" width="160%" height="340%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <g id="slab">
+      <rect x="0" y="0" width="240" height="56" fill="url(#gz)"/>
+      <rect x="0" y="0" width="240" height="56" fill="url(#gzSheen)"/>
+      <rect x="0" y="0" width="240" height="9" fill="#ffffff" opacity="0.45"/>
+      <line x1="0" y1="9.5" x2="240" y2="9.5" stroke="#6c767d" stroke-width="1.5" opacity="0.5"/>
+      <rect x="0" y="0" width="240" height="2" fill="#ffffff" opacity="0.9"/>
+      <rect x="0" y="0" width="2" height="56" fill="#ffffff" opacity="0.55"/>
+      <rect x="238" y="0" width="2" height="56" fill="#2a3238" opacity="0.32"/>
+      <rect x="0" y="53" width="240" height="3" fill="#2a3238" opacity="0.35"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="440" fill="url(#wall)"/>
+  <ellipse cx="760" cy="40" rx="520" ry="300" fill="url(#glow)"/>
+  <rect x="0" y="424" width="1280" height="16" fill="url(#ao)"/>
+
+  <rect x="0" y="440" width="1280" height="280" fill="url(#floor)"/>
+  <line x1="0" y1="440" x2="1280" y2="440" stroke="#aab3b9" stroke-width="2"/>
+  <g stroke="#8f999f" stroke-width="1.5" opacity="0.28">
+    <line x1="0" y1="596" x2="1280" y2="596"/>
+    <line x1="0" y1="672" x2="1280" y2="672"/>
+  </g>
+  <ellipse cx="770" cy="486" rx="470" ry="128" fill="url(#floorPool)"/>
+
+  <g filter="url(#soft)" opacity="0.24">
+    <rect x="182" y="66" width="240" height="56" fill="#2c343a"/>
+    <rect x="182" y="148" width="240" height="56" fill="#2c343a"/>
+    <rect x="182" y="230" width="240" height="56" fill="#2c343a"/>
+    <rect x="182" y="312" width="240" height="56" fill="#2c343a"/>
+    <rect x="182" y="394" width="240" height="56" fill="#2c343a"/>
+  </g>
+  <ellipse cx="290" cy="446" rx="160" ry="14" fill="#2c343a" opacity="0.28" filter="url(#softWide)"/>
+
+  <g mask="url(#reflMask)">
+    <g transform="translate(0,880) scale(1,-1)" opacity="0.46">
+      <use href="#slab" transform="translate(170 56)"/>
+      <use href="#slab" transform="translate(170 138)"/>
+      <use href="#slab" transform="translate(170 220)"/>
+      <use href="#slab" transform="translate(170 302)"/>
+      <use href="#slab" transform="translate(170 384)"/>
+    </g>
+  </g>
+
+  <g>
+    <use href="#slab" transform="translate(170 56)"/>
+    <use href="#slab" transform="translate(170 138)"/>
+    <use href="#slab" transform="translate(170 220)"/>
+    <use href="#slab" transform="translate(170 302)"/>
+    <use href="#slab" transform="translate(170 384)"/>
+  </g>
+
+  <g>
+    <polygon points="537.7,709 831.3,709 831.3,720 537.7,720" fill="#2c343a" opacity="0.24"/>
+    <polygon points="656.3,649 906.5,649 906.5,658 656.3,658" fill="#2c343a" opacity="0.22"/>
+    <polygon points="770.9,591 979.1,591 979.1,598 770.9,598" fill="#2c343a" opacity="0.2"/>
+    <polygon points="861.8,545 1036.8,545 1036.8,550 861.8,550" fill="#2c343a" opacity="0.18"/>
+    <polygon points="936.9,507 1084.4,507 1084.4,511 936.9,511" fill="#2c343a" opacity="0.16"/>
+  </g>
+
+  <g>
+    <polygon points="537.7,718 831.3,718 831.3,706 537.7,706" fill="url(#plateFront)"/>
+    <polygon points="537.7,706 831.3,706 881.4,666 616.8,666" fill="url(#plateTop)"/>
+    <line x1="616.8" y1="666" x2="881.4" y2="666" stroke="#ffffff" stroke-width="1.5" opacity="0.7"/>
+    <line x1="537.7" y1="706" x2="831.3" y2="706" stroke="#ffffff" stroke-width="1.5" opacity="0.55"/>
+
+    <polygon points="656.3,656 906.5,656 906.5,646 656.3,646" fill="url(#plateFront)"/>
+    <polygon points="656.3,646 906.5,646 951.6,610 727.4,610" fill="url(#plateTop)"/>
+    <line x1="727.4" y1="610" x2="951.6" y2="610" stroke="#ffffff" stroke-width="1.4" opacity="0.7"/>
+    <line x1="656.3" y1="646" x2="906.5" y2="646" stroke="#ffffff" stroke-width="1.4" opacity="0.55"/>
+
+    <polygon points="770.9,596 979.1,596 979.1,588 770.9,588" fill="url(#plateFront)"/>
+    <polygon points="770.9,588 979.1,588 1014.2,560 826.2,560" fill="url(#plateTop)"/>
+    <line x1="826.2" y1="560" x2="1014.2" y2="560" stroke="#ffffff" stroke-width="1.3" opacity="0.7"/>
+    <line x1="770.9" y1="588" x2="979.1" y2="588" stroke="#ffffff" stroke-width="1.3" opacity="0.55"/>
+
+    <polygon points="861.8,548 1036.8,548 1036.8,542 861.8,542" fill="url(#plateFront)"/>
+    <polygon points="861.8,542 1036.8,542 1064.3,520 905.3,520" fill="url(#plateTop)"/>
+    <line x1="905.3" y1="520" x2="1064.3" y2="520" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+    <line x1="861.8" y1="542" x2="1036.8" y2="542" stroke="#ffffff" stroke-width="1.2" opacity="0.55"/>
+
+    <polygon points="936.9,509 1084.4,509 1084.4,504 936.9,504" fill="url(#plateFront)"/>
+    <polygon points="936.9,504 1084.4,504 1106.9,486 972.5,486" fill="url(#plateTop)"/>
+    <line x1="972.5" y1="486" x2="1106.9" y2="486" stroke="#ffffff" stroke-width="1.1" opacity="0.7"/>
+    <line x1="936.9" y1="504" x2="1084.4" y2="504" stroke="#ffffff" stroke-width="1.1" opacity="0.55"/>
+  </g>
+</svg>
