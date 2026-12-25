@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+<title id="st-title">016 拜占庭镶嵌画</title>
+<desc id="st-desc">原创拜占庭镶嵌画构图：深青金石蓝底上，金底花环奖章环绕一枚镶宝石的金色十字，四角配圆形花窗，满幅小方块镶嵌与棕榈叶边框构成庄严对称的符号画面。</desc>
+  <defs>
+  <pattern id="gGold" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#3b2a12"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#d9a521"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#e6b93c"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#c9921b"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#f0cd5f"/>
+  </pattern>
+  <pattern id="gGoldHi" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#4a3414"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#f3d678"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#ffe89a"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#e6b93c"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#f7df8a"/>
+  </pattern>
+  <pattern id="gGoldDark" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#33230e"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#a87414"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#96650f"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#b98418"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#8a5e10"/>
+  </pattern>
+  <pattern id="gCrimson" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#2e1611"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#8e2620"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#a3332a"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#741c18"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#b74036"/>
+  </pattern>
+  <pattern id="gBlue" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#101f3a"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#1d3f7d"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#2a55a0"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#16305f"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#3565b8"/>
+  </pattern>
+  <pattern id="gGreen" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#0f241d"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#1f5c4a"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#2b7560"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#164438"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#3a8a70"/>
+  </pattern>
+  <pattern id="gPurple" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#241128"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#5b2a62"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#70357a"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#43204a"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#82408c"/>
+  </pattern>
+  <pattern id="gPurpleLight" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#2c1630"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#7a4384"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#8c5296"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#66356e"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#9a5fa3"/>
+  </pattern>
+  <pattern id="gPurpleDark" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#1e0e21"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#43204a"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#35193c"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#522756"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#2e1634"/>
+  </pattern>
+  <pattern id="gSkin" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#5a3a22"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#d7a97c"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#c4935f"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#e3bd93"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#b98a5c"/>
+  </pattern>
+  <pattern id="gSkinDark" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#452c19"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#b98a5c"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#a9774d"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#c4935f"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#96663f"/>
+  </pattern>
+  <pattern id="gBrown" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#1a0f08"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#3a2416"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#4a3020"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#2c1a10"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#553a26"/>
+  </pattern>
+  <pattern id="gCream" width="20" height="20" patternUnits="userSpaceOnUse">
+  <rect x="0" y="0" width="20" height="20" fill="#6b5a3a"/>
+  <rect x="0.8" y="0.8" width="8.6" height="8.6" fill="#efe0bd"/>
+  <rect x="10.6" y="0.95" width="8.6" height="8.6" fill="#e4d2a8"/>
+  <rect x="0.95" y="10.6" width="8.6" height="8.6" fill="#f6ebd2"/>
+  <rect x="10.6" y="10.6" width="8.6" height="8.6" fill="#d9c69b"/>
+  </pattern>
+  <pattern id="pSpark" width="140" height="140" patternUnits="userSpaceOnUse">
+  <rect x="10.8" y="20.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="50.8" y="0.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="90.8" y="30.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="120.8" y="60.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="30.8" y="80.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="70.8" y="110.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="0.8" y="120.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="110.8" y="130.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="130.8" y="20.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="20.8" y="130.8" width="8.6" height="8.6" fill="#ffeaa8"/>
+  <rect x="30.8" y="10.8" width="8.6" height="8.6" fill="#7a4e12"/>
+  <rect x="100.8" y="10.8" width="8.6" height="8.6" fill="#7a4e12"/>
+  <rect x="10.8" y="60.8" width="8.6" height="8.6" fill="#7a4e12"/>
+  <rect x="80.8" y="70.8" width="8.6" height="8.6" fill="#7a4e12"/>
+  <rect x="50.8" y="130.8" width="8.6" height="8.6" fill="#7a4e12"/>
+  <rect x="130.8" y="100.8" width="8.6" height="8.6" fill="#7a4e12"/>
+  <rect x="60.8" y="50.8" width="8.6" height="8.6" fill="#7a4e12"/>
+  <rect x="100.8" y="120.8" width="8.6" height="8.6" fill="#7a4e12"/>
+  </pattern>
+  <pattern id="pPearl" width="12" height="12" patternUnits="userSpaceOnUse">
+    <polygon points="6,1 11,6 6,11 1,6" fill="#f3e9d0"/>
+  </pattern>
+  <pattern id="pDots" width="100" height="100" patternUnits="userSpaceOnUse">
+    <polygon points="20,15 25,20 20,25 15,20" fill="#e6b93c"/>
+    <polygon points="70,55 75,60 70,65 65,60" fill="#f3d678"/>
+    <polygon points="42,82 46,86 42,90 38,86" fill="#c9921b"/>
+    <polygon points="86,18 90,22 86,26 82,22" fill="#f3d678"/>
+  </pattern>
+  <g id="star8">
+    <polygon points="0,-24 7,-7 24,0 7,7 0,24 -7,7 -24,0 -7,-7" fill="url(#gGoldHi)"/>
+    <circle cx="0" cy="0" r="7" fill="url(#gCrimson)"/>
+  </g>
+  <g id="crosslet">
+    <rect x="-4" y="-18" width="8" height="36" fill="url(#gGoldHi)"/>
+    <rect x="-13" y="-9" width="26" height="8" fill="url(#gGoldHi)"/>
+  </g>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="url(#gBlue)"/>
+<rect x="0" y="0" width="1280" height="720" fill="url(#pDots)"/>
+<rect x="0" y="0" width="1280" height="720" fill="url(#pSpark)" opacity="0.35"/>
+<rect x="0" y="0" width="1280" height="44" fill="url(#gCrimson)"/>
+<rect x="0" y="676" width="1280" height="44" fill="url(#gCrimson)"/>
+<rect x="0" y="0" width="44" height="720" fill="url(#gGreen)"/>
+<rect x="1236" y="0" width="44" height="720" fill="url(#gGreen)"/>
+<rect x="0" y="0" width="60" height="60" fill="url(#gGoldHi)"/>
+<rect x="1220" y="0" width="60" height="60" fill="url(#gGoldHi)"/>
+<rect x="0" y="660" width="60" height="60" fill="url(#gGoldHi)"/>
+<rect x="1220" y="660" width="60" height="60" fill="url(#gGoldHi)"/>
+<rect x="60" y="10" width="1160" height="26" fill="url(#pPearl)"/>
+<rect x="60" y="684" width="1160" height="26" fill="url(#pPearl)"/>
+<rect x="10" y="60" width="26" height="600" fill="url(#pPearl)"/>
+<rect x="1244" y="60" width="26" height="600" fill="url(#pPearl)"/>
+<rect x="44" y="50" width="1192" height="8" fill="url(#gGoldHi)"/>
+<rect x="44" y="662" width="1192" height="8" fill="url(#gGoldHi)"/>
+<rect x="50" y="44" width="8" height="632" fill="url(#gGoldHi)"/>
+<rect x="1222" y="44" width="8" height="632" fill="url(#gGoldHi)"/>
+<rect x="0" y="38" width="1280" height="4" fill="url(#gGoldDark)"/>
+<rect x="0" y="678" width="1280" height="4" fill="url(#gGoldDark)"/>
+<circle cx="640" cy="360" r="272" fill="url(#gCrimson)"/>
+<circle cx="640" cy="360" r="254" fill="url(#gGoldHi)"/>
+<circle cx="640" cy="360" r="240" fill="url(#gBlue)"/>
+<circle cx="640" cy="360" r="222" fill="url(#gGold)"/>
+<circle cx="640" cy="360" r="170" fill="url(#gCrimson)"/>
+<polygon points="883.0,451.6 892.0,460.6 883.0,469.6 874.0,460.6" fill="url(#gBlue)"/>
+<polygon points="740.6,594.0 749.6,603.0 740.6,612.0 731.6,603.0" fill="url(#gBlue)"/>
+<polygon points="539.4,594.0 548.4,603.0 539.4,612.0 530.4,603.0" fill="url(#gBlue)"/>
+<polygon points="397.0,451.6 406.0,460.6 397.0,469.6 388.0,460.6" fill="url(#gBlue)"/>
+<polygon points="397.0,250.4 406.0,259.4 397.0,268.4 388.0,259.4" fill="url(#gBlue)"/>
+<polygon points="539.4,108.0 548.4,117.0 539.4,126.0 530.4,117.0" fill="url(#gBlue)"/>
+<polygon points="740.6,108.0 749.6,117.0 740.6,126.0 731.6,117.0" fill="url(#gBlue)"/>
+<polygon points="883.0,250.4 892.0,259.4 883.0,268.4 874.0,259.4" fill="url(#gBlue)"/>
+<ellipse cx="840.0" cy="360.0" rx="13" ry="25" transform="rotate(110.0 840.0 360.0)" fill="url(#gGreen)"/>
+<ellipse cx="837.0" cy="394.7" rx="13" ry="25" transform="rotate(80.0 837.0 394.7)" fill="url(#gGoldHi)"/>
+<ellipse cx="827.9" cy="428.4" rx="13" ry="25" transform="rotate(130.0 827.9 428.4)" fill="url(#gGreen)"/>
+<ellipse cx="813.2" cy="460.0" rx="13" ry="25" transform="rotate(100.0 813.2 460.0)" fill="url(#gGoldHi)"/>
+<ellipse cx="793.2" cy="488.6" rx="13" ry="25" transform="rotate(150.0 793.2 488.6)" fill="url(#gGreen)"/>
+<ellipse cx="768.6" cy="513.2" rx="13" ry="25" transform="rotate(120.0 768.6 513.2)" fill="url(#gGoldHi)"/>
+<ellipse cx="740.0" cy="533.2" rx="13" ry="25" transform="rotate(170.0 740.0 533.2)" fill="url(#gGreen)"/>
+<ellipse cx="708.4" cy="547.9" rx="13" ry="25" transform="rotate(140.0 708.4 547.9)" fill="url(#gGoldHi)"/>
+<ellipse cx="674.7" cy="557.0" rx="13" ry="25" transform="rotate(190.0 674.7 557.0)" fill="url(#gGreen)"/>
+<ellipse cx="640.0" cy="560.0" rx="13" ry="25" transform="rotate(160.0 640.0 560.0)" fill="url(#gGoldHi)"/>
+<ellipse cx="605.3" cy="557.0" rx="13" ry="25" transform="rotate(210.0 605.3 557.0)" fill="url(#gGreen)"/>
+<ellipse cx="571.6" cy="547.9" rx="13" ry="25" transform="rotate(180.0 571.6 547.9)" fill="url(#gGoldHi)"/>
+<ellipse cx="540.0" cy="533.2" rx="13" ry="25" transform="rotate(230.0 540.0 533.2)" fill="url(#gGreen)"/>
+<ellipse cx="511.4" cy="513.2" rx="13" ry="25" transform="rotate(200.0 511.4 513.2)" fill="url(#gGoldHi)"/>
+<ellipse cx="486.8" cy="488.6" rx="13" ry="25" transform="rotate(250.0 486.8 488.6)" fill="url(#gGreen)"/>
+<ellipse cx="466.8" cy="460.0" rx="13" ry="25" transform="rotate(220.0 466.8 460.0)" fill="url(#gGoldHi)"/>
+<ellipse cx="452.1" cy="428.4" rx="13" ry="25" transform="rotate(270.0 452.1 428.4)" fill="url(#gGreen)"/>
+<ellipse cx="443.0" cy="394.7" rx="13" ry="25" transform="rotate(240.0 443.0 394.7)" fill="url(#gGoldHi)"/>
+<ellipse cx="440.0" cy="360.0" rx="13" ry="25" transform="rotate(290.0 440.0 360.0)" fill="url(#gGreen)"/>
+<ellipse cx="443.0" cy="325.3" rx="13" ry="25" transform="rotate(260.0 443.0 325.3)" fill="url(#gGoldHi)"/>
+<ellipse cx="452.1" cy="291.6" rx="13" ry="25" transform="rotate(310.0 452.1 291.6)" fill="url(#gGreen)"/>
+<ellipse cx="466.8" cy="260.0" rx="13" ry="25" transform="rotate(280.0 466.8 260.0)" fill="url(#gGoldHi)"/>
+<ellipse cx="486.8" cy="231.4" rx="13" ry="25" transform="rotate(330.0 486.8 231.4)" fill="url(#gGreen)"/>
+<ellipse cx="511.4" cy="206.8" rx="13" ry="25" transform="rotate(300.0 511.4 206.8)" fill="url(#gGoldHi)"/>
+<ellipse cx="540.0" cy="186.8" rx="13" ry="25" transform="rotate(350.0 540.0 186.8)" fill="url(#gGreen)"/>
+<ellipse cx="571.6" cy="172.1" rx="13" ry="25" transform="rotate(320.0 571.6 172.1)" fill="url(#gGoldHi)"/>
+<ellipse cx="605.3" cy="163.0" rx="13" ry="25" transform="rotate(370.0 605.3 163.0)" fill="url(#gGreen)"/>
+<ellipse cx="640.0" cy="160.0" rx="13" ry="25" transform="rotate(340.0 640.0 160.0)" fill="url(#gGoldHi)"/>
+<ellipse cx="674.7" cy="163.0" rx="13" ry="25" transform="rotate(390.0 674.7 163.0)" fill="url(#gGreen)"/>
+<ellipse cx="708.4" cy="172.1" rx="13" ry="25" transform="rotate(360.0 708.4 172.1)" fill="url(#gGoldHi)"/>
+<ellipse cx="740.0" cy="186.8" rx="13" ry="25" transform="rotate(410.0 740.0 186.8)" fill="url(#gGreen)"/>
+<ellipse cx="768.6" cy="206.8" rx="13" ry="25" transform="rotate(380.0 768.6 206.8)" fill="url(#gGoldHi)"/>
+<ellipse cx="793.2" cy="231.4" rx="13" ry="25" transform="rotate(430.0 793.2 231.4)" fill="url(#gGreen)"/>
+<ellipse cx="813.2" cy="260.0" rx="13" ry="25" transform="rotate(400.0 813.2 260.0)" fill="url(#gGoldHi)"/>
+<ellipse cx="827.9" cy="291.6" rx="13" ry="25" transform="rotate(450.0 827.9 291.6)" fill="url(#gGreen)"/>
+<ellipse cx="837.0" cy="325.3" rx="13" ry="25" transform="rotate(420.0 837.0 325.3)" fill="url(#gGoldHi)"/>
+<polygon points="548,257 559,268 548,279 537,268" fill="url(#gGoldHi)"/>
+<polygon points="732,257 743,268 732,279 721,268" fill="url(#gGoldHi)"/>
+<polygon points="548,441 559,452 548,463 537,452" fill="url(#gGoldHi)"/>
+<polygon points="732,441 743,452 732,463 721,452" fill="url(#gGoldHi)"/>
+<path d="M604,196 H676 V326 H768 V394 H676 V524 H604 V394 H512 V326 H604 Z" fill="url(#gGoldHi)" stroke="#2a1c0c" stroke-width="7"/>
+<path d="M612,206 H668 V334 H760 V386 H668 V514 H612 V386 H520 V334 H612 Z" fill="none" stroke="#4a3414" stroke-width="4" stroke-dasharray="8.6 1.4"/>
+<polygon points="640,326 678,360 640,394 602,360" fill="url(#gGreen)" stroke="#2a1c0c" stroke-width="4"/>
+<polygon points="640,344 656,360 640,376 624,360" fill="url(#gCrimson)"/>
+<polygon points="640,242 658,261 640,280 622,261" fill="url(#gCrimson)" stroke="#2a1c0c" stroke-width="3"/>
+<polygon points="558,341 576,360 558,379 540,360" fill="url(#gBlue)" stroke="#2a1c0c" stroke-width="3"/>
+<polygon points="722,341 740,360 722,379 704,360" fill="url(#gCrimson)" stroke="#2a1c0c" stroke-width="3"/>
+<polygon points="640,440 658,459 640,478 622,459" fill="url(#gBlue)" stroke="#2a1c0c" stroke-width="3"/>
+<polygon points="640,199 648,207 640,215 632,207" fill="url(#gGoldDark)"/>
+<polygon points="640,505 648,513 640,521 632,513" fill="url(#gGoldDark)"/>
+<polygon points="522,352 530,360 522,368 514,360" fill="url(#gGoldDark)"/>
+<polygon points="758,352 766,360 758,368 750,360" fill="url(#gGoldDark)"/>
+<circle cx="640" cy="230" r="6" fill="#f3e9d0"/>
+<circle cx="640" cy="298" r="6" fill="#f3e9d0"/>
+<circle cx="640" cy="420" r="6" fill="#f3e9d0"/>
+<circle cx="640" cy="492" r="6" fill="#f3e9d0"/>
+<rect x="519" y="398" width="10" height="12" fill="url(#gGoldHi)"/>
+<rect x="519" y="411" width="10" height="12" fill="url(#gGoldDark)"/>
+<polygon points="524,425 536,442 524,459 512,442" fill="url(#gCrimson)" stroke="#2a1c0c" stroke-width="3"/>
+<rect x="751" y="398" width="10" height="12" fill="url(#gGoldHi)"/>
+<rect x="751" y="411" width="10" height="12" fill="url(#gGoldDark)"/>
+<polygon points="756,425 768,442 756,459 744,442" fill="url(#gCrimson)" stroke="#2a1c0c" stroke-width="3"/>
+<circle cx="146" cy="146" r="74" fill="url(#gCrimson)"/>
+<circle cx="146" cy="146" r="62" fill="url(#gGoldHi)"/>
+<circle cx="146" cy="146" r="46" fill="url(#gGreen)"/>
+<circle cx="146" cy="146" r="32" fill="url(#gGold)"/>
+<polygon points="146,126 166,146 146,166 126,146" fill="url(#gBlue)"/>
+<circle cx="146" cy="146" r="8" fill="url(#gCrimson)"/>
+<polygon points="200.0,140.0 206.0,146.0 200.0,152.0 194.0,146.0" fill="url(#gBlue)"/>
+<polygon points="184.2,178.2 190.2,184.2 184.2,190.2 178.2,184.2" fill="url(#gBlue)"/>
+<polygon points="146.0,194.0 152.0,200.0 146.0,206.0 140.0,200.0" fill="url(#gBlue)"/>
+<polygon points="107.8,178.2 113.8,184.2 107.8,190.2 101.8,184.2" fill="url(#gBlue)"/>
+<polygon points="92.0,140.0 98.0,146.0 92.0,152.0 86.0,146.0" fill="url(#gBlue)"/>
+<polygon points="107.8,101.8 113.8,107.8 107.8,113.8 101.8,107.8" fill="url(#gBlue)"/>
+<polygon points="146.0,86.0 152.0,92.0 146.0,98.0 140.0,92.0" fill="url(#gBlue)"/>
+<polygon points="184.2,101.8 190.2,107.8 184.2,113.8 178.2,107.8" fill="url(#gBlue)"/>
+<circle cx="1134" cy="146" r="74" fill="url(#gCrimson)"/>
+<circle cx="1134" cy="146" r="62" fill="url(#gGoldHi)"/>
+<circle cx="1134" cy="146" r="46" fill="url(#gGreen)"/>
+<circle cx="1134" cy="146" r="32" fill="url(#gGold)"/>
+<polygon points="1134,126 1154,146 1134,166 1114,146" fill="url(#gBlue)"/>
+<circle cx="1134" cy="146" r="8" fill="url(#gCrimson)"/>
+<polygon points="1188.0,140.0 1194.0,146.0 1188.0,152.0 1182.0,146.0" fill="url(#gBlue)"/>
+<polygon points="1172.2,178.2 1178.2,184.2 1172.2,190.2 1166.2,184.2" fill="url(#gBlue)"/>
+<polygon points="1134.0,194.0 1140.0,200.0 1134.0,206.0 1128.0,200.0" fill="url(#gBlue)"/>
+<polygon points="1095.8,178.2 1101.8,184.2 1095.8,190.2 1089.8,184.2" fill="url(#gBlue)"/>
+<polygon points="1080.0,140.0 1086.0,146.0 1080.0,152.0 1074.0,146.0" fill="url(#gBlue)"/>
+<polygon points="1095.8,101.8 1101.8,107.8 1095.8,113.8 1089.8,107.8" fill="url(#gBlue)"/>
+<polygon points="1134.0,86.0 1140.0,92.0 1134.0,98.0 1128.0,92.0" fill="url(#gBlue)"/>
+<polygon points="1172.2,101.8 1178.2,107.8 1172.2,113.8 1166.2,107.8" fill="url(#gBlue)"/>
+<circle cx="146" cy="574" r="74" fill="url(#gCrimson)"/>
+<circle cx="146" cy="574" r="62" fill="url(#gGoldHi)"/>
+<circle cx="146" cy="574" r="46" fill="url(#gGreen)"/>
+<circle cx="146" cy="574" r="32" fill="url(#gGold)"/>
+<polygon points="146,554 166,574 146,594 126,574" fill="url(#gBlue)"/>
+<circle cx="146" cy="574" r="8" fill="url(#gCrimson)"/>
+<polygon points="200.0,568.0 206.0,574.0 200.0,580.0 194.0,574.0" fill="url(#gBlue)"/>
+<polygon points="184.2,606.2 190.2,612.2 184.2,618.2 178.2,612.2" fill="url(#gBlue)"/>
+<polygon points="146.0,622.0 152.0,628.0 146.0,634.0 140.0,628.0" fill="url(#gBlue)"/>
+<polygon points="107.8,606.2 113.8,612.2 107.8,618.2 101.8,612.2" fill="url(#gBlue)"/>
+<polygon points="92.0,568.0 98.0,574.0 92.0,580.0 86.0,574.0" fill="url(#gBlue)"/>
+<polygon points="107.8,529.8 113.8,535.8 107.8,541.8 101.8,535.8" fill="url(#gBlue)"/>
+<polygon points="146.0,514.0 152.0,520.0 146.0,526.0 140.0,520.0" fill="url(#gBlue)"/>
+<polygon points="184.2,529.8 190.2,535.8 184.2,541.8 178.2,535.8" fill="url(#gBlue)"/>
+<circle cx="1134" cy="574" r="74" fill="url(#gCrimson)"/>
+<circle cx="1134" cy="574" r="62" fill="url(#gGoldHi)"/>
+<circle cx="1134" cy="574" r="46" fill="url(#gGreen)"/>
+<circle cx="1134" cy="574" r="32" fill="url(#gGold)"/>
+<polygon points="1134,554 1154,574 1134,594 1114,574" fill="url(#gBlue)"/>
+<circle cx="1134" cy="574" r="8" fill="url(#gCrimson)"/>
+<polygon points="1188.0,568.0 1194.0,574.0 1188.0,580.0 1182.0,574.0" fill="url(#gBlue)"/>
+<polygon points="1172.2,606.2 1178.2,612.2 1172.2,618.2 1166.2,612.2" fill="url(#gBlue)"/>
+<polygon points="1134.0,622.0 1140.0,628.0 1134.0,634.0 1128.0,628.0" fill="url(#gBlue)"/>
+<polygon points="1095.8,606.2 1101.8,612.2 1095.8,618.2 1089.8,612.2" fill="url(#gBlue)"/>
+<polygon points="1080.0,568.0 1086.0,574.0 1080.0,580.0 1074.0,574.0" fill="url(#gBlue)"/>
+<polygon points="1095.8,529.8 1101.8,535.8 1095.8,541.8 1089.8,535.8" fill="url(#gBlue)"/>
+<polygon points="1134.0,514.0 1140.0,520.0 1134.0,526.0 1128.0,520.0" fill="url(#gBlue)"/>
+<polygon points="1172.2,529.8 1178.2,535.8 1172.2,541.8 1166.2,535.8" fill="url(#gBlue)"/>
+<use href="#star8" transform="translate(300,116) scale(0.85)"/>
+<use href="#star8" transform="translate(980,116) scale(0.85)"/>
+<use href="#star8" transform="translate(300,604) scale(0.85)"/>
+<use href="#star8" transform="translate(980,604) scale(0.85)"/>
+<use href="#crosslet" transform="translate(640,90)"/>
+<use href="#crosslet" transform="translate(640,630)"/>
+<use href="#star8" transform="translate(238,360) scale(0.7)"/>
+<use href="#star8" transform="translate(1042,360) scale(0.7)"/>
+<rect x="0" y="0" width="1280" height="720" fill="url(#pSpark)" opacity="0.22"/>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">019 包豪斯</title>
+  <desc id="st-desc">模块网格上的几何静物：蓝色竖块、红圆、黄圆与红黄条带构成非对称构图，黄色圆盘前摆放半球形金属茶壶与直嘴弧柄，右侧悬垂黑色圆顶灯与蓝白织样，红色桌面落在黑色地基之上。</desc>
+
+  <rect x="0" y="0" width="1280" height="720" fill="#f3eee1"/>
+
+  <g stroke="#151515" stroke-width="1.5" opacity="0.12">
+    <line x1="160" y1="0" x2="160" y2="632"/>
+    <line x1="320" y1="0" x2="320" y2="632"/>
+    <line x1="480" y1="0" x2="480" y2="632"/>
+    <line x1="640" y1="0" x2="640" y2="632"/>
+    <line x1="800" y1="0" x2="800" y2="632"/>
+    <line x1="960" y1="0" x2="960" y2="632"/>
+    <line x1="1120" y1="0" x2="1120" y2="632"/>
+    <line x1="0" y1="120" x2="1280" y2="120"/>
+    <line x1="0" y1="240" x2="1280" y2="240"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="480" x2="1280" y2="480"/>
+  </g>
+
+  <rect x="0" y="0" width="300" height="632" fill="#1b4b95"/>
+  <circle cx="260" cy="236" r="156" fill="#d6291b"/>
+  <circle cx="150" cy="520" r="64" fill="#f0c020"/>
+
+  <rect x="736" y="72" width="64" height="176" fill="#1b4b95"/>
+  <rect x="1112" y="32" width="136" height="256" fill="#f0c020"/>
+  <rect x="1112" y="288" width="136" height="24" fill="#151515"/>
+  <rect x="1132" y="332" width="116" height="116" fill="#d6291b"/>
+
+  <circle cx="520" cy="390" r="148" fill="#f0c020"/>
+
+  <rect x="110" y="520" width="1060" height="30" fill="#d6291b"/>
+  <rect x="182" y="550" width="28" height="82" fill="#151515"/>
+  <rect x="1070" y="550" width="28" height="82" fill="#151515"/>
+
+  <g>
+    <path d="M470,374 A52,52 0 1 0 470,482" fill="none" stroke="#151515" stroke-width="15" stroke-linecap="round"/>
+    <polygon points="588,392 664,356 674,376 596,420" fill="#151515"/>
+    <circle cx="520" cy="428" r="72" fill="#f3eee1" stroke="#151515" stroke-width="9"/>
+    <path d="M448,428 A72,72 0 0 0 592,428 Z" fill="#151515" stroke="#151515" stroke-width="9"/>
+    <rect x="490" y="344" width="60" height="12" fill="#151515"/>
+    <circle cx="520" cy="334" r="11" fill="#151515"/>
+    <rect x="486" y="500" width="68" height="12" fill="#151515"/>
+    <rect x="508" y="512" width="24" height="8" fill="#151515"/>
+  </g>
+
+  <rect x="820" y="506" width="118" height="112" fill="#1b4b95"/>
+  <rect x="848" y="506" width="8" height="112" fill="#f3eee1"/>
+  <rect x="876" y="506" width="8" height="112" fill="#f3eee1"/>
+  <rect x="904" y="506" width="8" height="112" fill="#f3eee1"/>
+  <rect x="820" y="610" width="118" height="8" fill="#151515"/>
+
+  <rect x="1012" y="0" width="8" height="94" fill="#151515"/>
+  <path d="M954,152 A62,62 0 0 1 1078,152 Z" fill="#151515"/>
+  <circle cx="1016" cy="154" r="20" fill="#f0c020"/>
+
+  <rect x="0" y="632" width="1280" height="88" fill="#151515"/>
+  <rect x="0" y="632" width="1280" height="5" fill="#f0c020"/>
+  <rect x="40" y="664" width="200" height="12" fill="#f3eee1"/>
+  <rect x="40" y="686" width="120" height="12" fill="#f3eee1" opacity="0.72"/>
+  <g fill="#f3eee1">
+    <rect x="940" y="668" width="14" height="14"/>
+    <rect x="980" y="668" width="14" height="14"/>
+    <rect x="1020" y="668" width="14" height="14"/>
+    <rect x="1060" y="668" width="14" height="14"/>
+    <rect x="1100" y="668" width="14" height="14"/>
+    <rect x="1140" y="668" width="14" height="14"/>
+    <rect x="1180" y="668" width="14" height="14"/>
+    <rect x="1220" y="668" width="14" height="14"/>
+  </g>
+</svg>

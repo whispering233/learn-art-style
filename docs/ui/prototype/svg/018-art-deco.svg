@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">018 装饰艺术</title>
+  <desc id="st-desc">深墨蓝底上的中轴对称构图：放射日纹从中心向外扩散，正面流线邮轮与退台甲板、朱红烟囱立于折线海浪之上，四角扇形饰与古金边框构成装饰艺术的几何装饰语言。</desc>
+  <defs>
+    <radialGradient id="gSky" gradientUnits="userSpaceOnUse" cx="640" cy="400" r="820">
+      <stop offset="0" stop-color="#2c8088"/>
+      <stop offset="0.32" stop-color="#14505c"/>
+      <stop offset="0.66" stop-color="#0b2c3c"/>
+      <stop offset="1" stop-color="#071120"/>
+    </radialGradient>
+    <radialGradient id="gRay" gradientUnits="userSpaceOnUse" cx="640" cy="400" r="880">
+      <stop offset="0" stop-color="#f9ecc0"/>
+      <stop offset="0.4" stop-color="#dcb663"/>
+      <stop offset="0.78" stop-color="#b08a3e"/>
+      <stop offset="1" stop-color="#8a6a2f"/>
+    </radialGradient>
+    <linearGradient id="gIvory" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf3df"/>
+      <stop offset="0.55" stop-color="#eadcbb"/>
+      <stop offset="1" stop-color="#c9b183"/>
+    </linearGradient>
+    <linearGradient id="gHull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4ead2"/>
+      <stop offset="0.5" stop-color="#dfd0ac"/>
+      <stop offset="1" stop-color="#a8905f"/>
+    </linearGradient>
+    <linearGradient id="gFunnel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e05a3c"/>
+      <stop offset="0.55" stop-color="#c8452f"/>
+      <stop offset="1" stop-color="#8e2a1c"/>
+    </linearGradient>
+    <linearGradient id="gWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d3b45"/>
+      <stop offset="1" stop-color="#05101c"/>
+    </linearGradient>
+    <linearGradient id="gFan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a6a72"/>
+      <stop offset="1" stop-color="#082530"/>
+    </linearGradient>
+    <clipPath id="skyClip">
+      <rect x="0" y="0" width="1280" height="600"/>
+    </clipPath>
+    <clipPath id="hullClip">
+      <path d="M400 470 L880 470 L862 522 Q822 572 702 602 L640 614 L578 602 Q458 572 418 522 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="720" fill="#071120"/>
+
+  <g clip-path="url(#skyClip)">
+    <rect x="0" y="0" width="1280" height="600" fill="url(#gSky)"/>
+    <g>
+    <path d="M640 400 L-339.6 370.9 L-336.0 311.2 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L-328.9 253.1 L-318.1 194.2 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L-304.1 137.3 L-286.4 80.2 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L-265.6 25.5 L-241.1 -29.1 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L-213.9 -81.0 L-182.9 -132.2 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L-149.7 -180.4 L-112.8 -227.5 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L-73.9 -271.3 L-31.6 -313.7 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L12.2 -352.5 L59.3 -389.4 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L107.5 -422.7 L158.7 -453.7 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L210.5 -480.9 L265.1 -505.4 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L319.8 -526.2 L377.0 -544.0 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L433.8 -558.1 L492.7 -568.9 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L550.8 -575.9 L610.5 -579.6 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L669.1 -579.6 L728.8 -576.0 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L786.9 -568.9 L845.8 -558.1 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L902.6 -544.2 L959.8 -526.4 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1014.5 -505.6 L1069.1 -481.1 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1121.0 -453.9 L1172.2 -422.9 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1220.4 -389.7 L1267.5 -352.8 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1311.3 -314.0 L1353.7 -271.6 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1392.5 -227.8 L1429.4 -180.7 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1462.7 -132.6 L1493.6 -81.3 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1520.9 -29.5 L1545.4 25.1 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1566.2 79.8 L1584.0 136.9 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1598.1 193.8 L1608.9 252.6 Z" fill="url(#gRay)" opacity="0.9"/>
+    <path d="M640 400 L1615.9 310.8 L1619.6 370.5 Z" fill="url(#gRay)" opacity="0.9"/>
+    </g>
+    <circle cx="640" cy="400" r="238" fill="none" stroke="#e8c877" stroke-width="2" opacity="0.45"/>
+    <circle cx="640" cy="400" r="206" fill="none" stroke="#e8c877" stroke-width="1.6" opacity="0.35"/>
+    <circle cx="640" cy="400" r="176" fill="none" stroke="#f9ecc0" stroke-width="2.4" opacity="0.7"/>
+    <circle cx="640" cy="400" r="148" fill="none" stroke="#f9ecc0" stroke-width="1.6" opacity="0.5"/>
+  </g>
+
+  <rect x="22" y="22" width="1236" height="676" fill="none" stroke="#c9a24a" stroke-width="2" opacity="0.85"/>
+  <rect x="32" y="32" width="1216" height="656" fill="none" stroke="#c9a24a" stroke-width="1" opacity="0.5"/>
+
+  <g>
+    <path d="M0 0 L150 0 A150 150 0 0 1 0 150 Z" fill="url(#gFan)"/>
+    <g stroke="#e8c877" stroke-width="2" fill="none">
+      <line x1="0" y1="0" x2="147.7" y2="26.0"/>
+      <line x1="0" y1="0" x2="141.0" y2="51.3"/>
+      <line x1="0" y1="0" x2="129.9" y2="75.0"/>
+      <line x1="0" y1="0" x2="114.9" y2="96.4"/>
+      <line x1="0" y1="0" x2="96.4" y2="114.9"/>
+      <line x1="0" y1="0" x2="75.0" y2="129.9"/>
+      <line x1="0" y1="0" x2="51.3" y2="141.0"/>
+      <line x1="0" y1="0" x2="26.0" y2="147.7"/>
+    </g>
+    <g stroke="#e8c877" stroke-width="2.4" fill="none">
+      <path d="M54.0 0 A54.0 54.0 0 0 1 0 54.0"/>
+      <path d="M102.0 0 A102.0 102.0 0 0 1 0 102.0"/>
+      <path d="M150.0 0 A150.0 150.0 0 0 1 0 150.0"/>
+    </g>
+    <circle cx="0" cy="0" r="26" fill="#0a2f3a" stroke="#e8c877" stroke-width="2.4"/>
+  </g>
+  <g>
+    <path d="M1280 0 L1130 0 A150 150 0 0 0 1280 150 Z" fill="url(#gFan)"/>
+    <g stroke="#e8c877" stroke-width="2" fill="none">
+      <line x1="1280" y1="0" x2="1132.3" y2="26.0"/>
+      <line x1="1280" y1="0" x2="1139.0" y2="51.3"/>
+      <line x1="1280" y1="0" x2="1150.1" y2="75.0"/>
+      <line x1="1280" y1="0" x2="1165.1" y2="96.4"/>
+      <line x1="1280" y1="0" x2="1183.6" y2="114.9"/>
+      <line x1="1280" y1="0" x2="1205.0" y2="129.9"/>
+      <line x1="1280" y1="0" x2="1228.7" y2="141.0"/>
+      <line x1="1280" y1="0" x2="1254.0" y2="147.7"/>
+    </g>
+    <g stroke="#e8c877" stroke-width="2.4" fill="none">
+      <path d="M1226.0 0 A54.0 54.0 0 0 0 1280 54.0"/>
+      <path d="M1178.0 0 A102.0 102.0 0 0 0 1280 102.0"/>
+      <path d="M1130.0 0 A150.0 150.0 0 0 0 1280 150.0"/>
+    </g>
+    <circle cx="1280" cy="0" r="26" fill="#0a2f3a" stroke="#e8c877" stroke-width="2.4"/>
+  </g>
+
+  <g>
+    <rect x="637" y="188" width="6" height="146" fill="#e8c877"/>
+    <rect x="618" y="212" width="44" height="4" fill="#e8c877"/>
+    <rect x="626" y="232" width="28" height="3" fill="#e8c877" opacity="0.8"/>
+    <path d="M640 168 L648 188 L640 200 L632 188 Z" fill="#f9ecc0"/>
+  </g>
+
+  <g>
+    <polygon points="552,250 596,250 600,348 556,348" fill="url(#gFunnel)"/>
+    <polygon points="684,250 728,250 724,348 680,348" fill="url(#gFunnel)"/>
+    <polygon points="552,250 596,250 596,264 552,264" fill="#1c1c22"/>
+    <polygon points="684,250 728,250 728,264 684,264" fill="#1c1c22"/>
+    <polygon points="554,286 598,286 598,300 554,300" fill="#e8c877"/>
+    <polygon points="682,286 726,286 726,300 682,300" fill="#e8c877"/>
+    <polygon points="556,336 600,336 600,348 556,348" fill="#e8c877" opacity="0.85"/>
+    <polygon points="680,336 724,336 724,348 680,348" fill="#e8c877" opacity="0.85"/>
+  </g>
+
+  <g fill="#071120" stroke="#071120" stroke-width="10" opacity="0.5">
+    <rect x="610" y="330" width="60" height="20"/>
+    <rect x="580" y="348" width="120" height="24"/>
+    <rect x="530" y="372" width="220" height="28"/>
+    <rect x="500" y="400" width="280" height="30"/>
+    <rect x="470" y="430" width="340" height="40"/>
+    <path d="M400 470 L880 470 L862 522 Q822 572 702 602 L640 614 L578 602 Q458 572 418 522 Z"/>
+  </g>
+
+  <g>
+    <rect x="610" y="330" width="60" height="20" fill="url(#gIvory)" stroke="#6b4f1e" stroke-width="2"/>
+    <rect x="580" y="348" width="120" height="24" fill="url(#gIvory)" stroke="#6b4f1e" stroke-width="2"/>
+    <rect x="530" y="372" width="220" height="28" fill="url(#gIvory)" stroke="#6b4f1e" stroke-width="2"/>
+    <rect x="500" y="400" width="280" height="30" fill="url(#gIvory)" stroke="#6b4f1e" stroke-width="2"/>
+    <rect x="470" y="430" width="340" height="40" fill="url(#gIvory)" stroke="#6b4f1e" stroke-width="2"/>
+    <rect x="592" y="354" width="96" height="11" fill="#0b2c3c"/>
+    <g fill="#0b2c3c">
+      <rect x="548" y="380" width="9" height="12"/>
+      <rect x="574" y="380" width="9" height="12"/>
+      <rect x="600" y="380" width="9" height="12"/>
+      <rect x="626" y="380" width="9" height="12"/>
+      <rect x="652" y="380" width="9" height="12"/>
+      <rect x="678" y="380" width="9" height="12"/>
+      <rect x="704" y="380" width="9" height="12"/>
+    </g>
+    <g fill="#0b2c3c">
+      <rect x="522" y="408" width="10" height="14"/>
+      <rect x="550" y="408" width="10" height="14"/>
+      <rect x="578" y="408" width="10" height="14"/>
+      <rect x="606" y="408" width="10" height="14"/>
+      <rect x="634" y="408" width="10" height="14"/>
+      <rect x="662" y="408" width="10" height="14"/>
+      <rect x="690" y="408" width="10" height="14"/>
+      <rect x="718" y="408" width="10" height="14"/>
+      <rect x="746" y="408" width="10" height="14"/>
+    </g>
+    <g fill="#0b2c3c" stroke="#c9a24a" stroke-width="1.4">
+      <circle cx="492" cy="450" r="5.5"/>
+      <circle cx="521.6" cy="450" r="5.5"/>
+      <circle cx="551.2" cy="450" r="5.5"/>
+      <circle cx="580.8000000000001" cy="450" r="5.5"/>
+      <circle cx="610.4000000000001" cy="450" r="5.5"/>
+      <circle cx="640.0000000000001" cy="450" r="5.5"/>
+      <circle cx="669.6000000000001" cy="450" r="5.5"/>
+      <circle cx="699.2000000000002" cy="450" r="5.5"/>
+      <circle cx="728.8000000000002" cy="450" r="5.5"/>
+      <circle cx="758.4000000000002" cy="450" r="5.5"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M400 470 L880 470 L862 522 Q822 572 702 602 L640 614 L578 602 Q458 572 418 522 Z" fill="url(#gHull)"/>
+    <g clip-path="url(#hullClip)">
+      <rect x="400" y="492" width="480" height="20" fill="#0b2c3c"/>
+      <rect x="400" y="516" width="480" height="5" fill="#c9a24a"/>
+      <rect x="400" y="560" width="480" height="4" fill="#c9a24a" opacity="0.7"/>
+    </g>
+    <path d="M400 470 L880 470 L862 522 Q822 572 702 602 L640 614 L578 602 Q458 572 418 522 Z" fill="none" stroke="#6b4f1e" stroke-width="2.6"/>
+    <path d="M600 534 L640 566 L680 534" fill="none" stroke="#c9a24a" stroke-width="4"/>
+    <path d="M614 534 L640 556 L666 534" fill="none" stroke="#c9a24a" stroke-width="2.4" opacity="0.8"/>
+    <path d="M640 574 L650 586 L640 598 L630 586 Z" fill="#c8452f"/>
+  </g>
+
+  <rect x="0" y="600" width="1280" height="120" fill="url(#gWater)"/>
+  <rect x="0" y="600" width="1280" height="2" fill="#c9a24a"/>
+  <g>
+    <polyline points="0,608 20,628 40,608 60,628 80,608 100,628 120,608 140,628 160,608 180,628 200,608 220,628 240,608 260,628 280,608 300,628 320,608 340,628 360,608 380,628 400,608 420,628 440,608 460,628 480,608 500,628 520,608 540,628 560,608 580,628 600,608 620,628 640,608 660,628 680,608 700,628 720,608 740,628 760,608 780,628 800,608 820,628 840,608 860,628 880,608 900,628 920,608 940,628 960,608 980,628 1000,608 1020,628 1040,608 1060,628 1080,608 1100,628 1120,608 1140,628 1160,608 1180,628 1200,608 1220,628 1240,608 1260,628 1280,608" fill="none" stroke="#d8b25c" stroke-width="2.2" opacity="0.95"/>
+    <polyline points="0,631 24,649 48,631 72,649 96,631 120,649 144,631 168,649 192,631 216,649 240,631 264,649 288,631 312,649 336,631 360,649 384,631 408,649 432,631 456,649 480,631 504,649 528,631 552,649 576,631 600,649 624,631 648,649 672,631 696,649 720,631 744,649 768,631 792,649 816,631 840,649 864,631 888,649 912,631 936,649 960,631 984,649 1008,631 1032,649 1056,631 1080,649 1104,631 1128,649 1152,631 1176,649 1200,631 1224,649 1248,631 1272,649" fill="none" stroke="#d8b25c" stroke-width="2.2" opacity="0.75"/>
+    <polyline points="0,654 28,670 56,654 84,670 112,654 140,670 168,654 196,670 224,654 252,670 280,654 308,670 336,654 364,670 392,654 420,670 448,654 476,670 504,654 532,670 560,654 588,670 616,654 644,670 672,654 700,670 728,654 756,670 784,654 812,670 840,654 868,670 896,654 924,670 952,654 980,670 1008,654 1036,670 1064,654 1092,670 1120,654 1148,670 1176,654 1204,670 1232,654 1260,670" fill="none" stroke="#d8b25c" stroke-width="2.2" opacity="0.55"/>
+    <polyline points="0,677 32,691 64,677 96,691 128,677 160,691 192,677 224,691 256,677 288,691 320,677 352,691 384,677 416,691 448,677 480,691 512,677 544,691 576,677 608,691 640,677 672,691 704,677 736,691 768,677 800,691 832,677 864,691 896,677 928,691 960,677 992,691 1024,677 1056,691 1088,677 1120,691 1152,677 1184,691 1216,677 1248,691 1280,677" fill="none" stroke="#d8b25c" stroke-width="2.2" opacity="0.4"/>
+    <polyline points="0,698 36,710 72,698 108,710 144,698 180,710 216,698 252,710 288,698 324,710 360,698 396,710 432,698 468,710 504,698 540,710 576,698 612,710 648,698 684,710 720,698 756,710 792,698 828,710 864,698 900,710 936,698 972,710 1008,698 1044,710 1080,698 1116,710 1152,698 1188,710 1224,698 1260,710" fill="none" stroke="#d8b25c" stroke-width="2.2" opacity="0.28"/>
+  </g>
+</svg>
