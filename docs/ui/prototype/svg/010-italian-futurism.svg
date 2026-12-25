@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">010 意大利未来主义</title>
+  <desc id="st-desc">原创未来主义构图：砖红米白藏蓝放射楔形从左上偏心爆点炸开，一列蒸汽机车以五个递增相位沿斜线疾驰，伴随分色点彩、同心机械环与速度力线。</desc>
+  <defs>
+    <pattern id="dabs" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="2.6" fill="#f3e8cc"/>
+      <circle cx="17" cy="4" r="2.1" fill="#c2412a"/>
+      <circle cx="23" cy="15" r="2.4" fill="#e8d9b8"/>
+      <circle cx="9" cy="18" r="2.2" fill="#d7a13c"/>
+      <circle cx="20" cy="23" r="1.8" fill="#3f6fb5"/>
+      <circle cx="3" cy="24" r="1.6" fill="#e8d9b8"/>
+    </pattern>
+    <g id="loco">
+      <polygon points="200,-78 296,-108 296,-34 200,-62" fill="#f3e8cc" opacity="0.5"/>
+      <polygon points="20,-44 236,-36 236,-14 20,-20" fill="#101c33"/>
+      <polygon points="36,-92 190,-84 190,-36 36,-44" fill="#b23a24"/>
+      <polygon points="36,-92 190,-84 190,-72 36,-80" fill="#e8d9b8"/>
+      <polygon points="36,-52 190,-44 190,-36 36,-44" fill="#7e2415"/>
+      <polygon points="8,-120 62,-118 62,-40 8,-42" fill="#17243f"/>
+      <polygon points="20,-108 48,-106 48,-78 20,-80" fill="#e8d9b8"/>
+      <polygon points="148,-86 170,-86 174,-118 148,-118" fill="#17243f"/>
+      <polygon points="144,-124 178,-124 176,-112 146,-112" fill="#101c33"/>
+      <polygon points="190,-40 236,-8 236,0 190,0" fill="#e8d9b8"/>
+      <polygon points="190,-40 214,-22 190,-22" fill="#c8b48c"/>
+      <circle cx="60" cy="-26" r="26" fill="#101c33"/>
+      <circle cx="60" cy="-26" r="9" fill="#e8d9b8"/>
+      <circle cx="128" cy="-26" r="26" fill="#101c33"/>
+      <circle cx="128" cy="-26" r="9" fill="#d7a13c"/>
+      <circle cx="192" cy="-22" r="22" fill="#101c33"/>
+      <circle cx="192" cy="-22" r="8" fill="#e8d9b8"/>
+      <line x1="60" y1="-26" x2="128" y2="-26" stroke="#c8b48c" stroke-width="5"/>
+      <line x1="128" y1="-26" x2="192" y2="-22" stroke="#c8b48c" stroke-width="5"/>
+      <circle cx="196" cy="-70" r="11" fill="#f3e8cc"/>
+      <circle cx="196" cy="-70" r="5" fill="#d7a13c"/>
+    </g>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1280" height="720" fill="#17243f"/>
+  <g>
+    <polygon points="250,130 562.6,-1642.7 1150.0,-1428.8" fill="#e8d9b8"/>
+    <polygon points="250,130 1150.0,-1428.8 1628.9,-1027.0" fill="#17243f"/>
+    <polygon points="250,130 1628.9,-1027.0 1941.4,-485.6" fill="#b23a24"/>
+    <polygon points="250,130 1941.4,-485.6 2050.0,130.0" fill="#e8d9b8"/>
+    <polygon points="250,130 2050.0,130.0 1941.4,745.6" fill="#3f6fb5"/>
+    <polygon points="250,130 1941.4,745.6 1628.9,1287.0" fill="#17243f"/>
+    <polygon points="250,130 1628.9,1287.0 1150.0,1688.8" fill="#e8d9b8"/>
+    <polygon points="250,130 1150.0,1688.8 562.6,1902.7" fill="#b23a24"/>
+    <polygon points="250,130 562.6,1902.7 -62.6,1902.7" fill="#17243f"/>
+    <polygon points="250,130 -62.6,1902.7 -650.0,1688.8" fill="#d7a13c"/>
+  </g>
+  
+  <g>
+    <polygon points="250,130 1561.1,-1103.3 1613.6,-1045.0" fill="#f3e8cc"/>
+    <polygon points="250,130 2002.1,-282.6 2018.4,-205.7" fill="#b23a24"/>
+    <polygon points="250,130 1973.6,648.8 1949.4,723.4" fill="#f3e8cc"/>
+    <polygon points="250,130 1388.9,1523.9 1327.0,1572.3" fill="#3f6fb5"/>
+    <polygon points="250,130 414.7,1922.4 336.4,1927.9" fill="#f3e8cc"/>
+    <polygon points="250,130 1003.6,-1504.7 1074.2,-1470.2" fill="#d7a13c"/>
+    <polygon points="250,130 -387.7,1813.2 -460.5,1783.8" fill="#17243f"/>
+  </g>
+
+  
+  <polygon points="0,0 273,0 250,130 0,130" fill="url(#dabs)" opacity="0.9"/>
+  <polygon points="700,0 1280,0 1280,128 1010,128 830,72" fill="url(#dabs)" opacity="0.65"/>
+  <polyline points="640,86 780,40 900,74 1040,22 1180,52 1280,16" fill="none" stroke="#b23a24" stroke-width="7" stroke-linecap="square" opacity="0.85"/>
+
+  
+  <g fill="none">
+    <circle cx="250" cy="130" r="158" stroke="#e8d9b8" stroke-width="15" opacity="0.92"/>
+    <circle cx="250" cy="130" r="128" stroke="#17243f" stroke-width="11"/>
+    <circle cx="250" cy="130" r="100" stroke="#b23a24" stroke-width="13"/>
+    <circle cx="250" cy="130" r="72" stroke="#e8d9b8" stroke-width="10"/>
+    <circle cx="250" cy="130" r="44" stroke="#d7a13c" stroke-width="11"/>
+  </g>
+  <circle cx="250" cy="130" r="18" fill="#e8d9b8"/>
+  <g fill="none">
+    <line x1="250" y1="130" x2="520" y2="20" stroke="#17243f" stroke-width="8"/>
+    <line x1="250" y1="130" x2="560" y2="170" stroke="#b23a24" stroke-width="8"/>
+    <line x1="250" y1="130" x2="470" y2="286" stroke="#17243f" stroke-width="8"/>
+    <line x1="250" y1="130" x2="330" y2="360" stroke="#b23a24" stroke-width="7"/>
+  </g>
+
+  
+  <polygon points="0,649 1280,379 1280,720 0,720" fill="#101c33"/>
+  <polygon points="0,678 1280,408 1280,436 0,706" fill="#17243f"/>
+  <polygon points="0,714 1280,444 1280,452 0,722" fill="#d7a13c" opacity="0.85"/>
+  <g stroke="#0b1424" stroke-width="9" stroke-linecap="square">
+    <line x1="40" y1="619" x2="26" y2="651"/>
+    <line x1="118" y1="602" x2="104" y2="634"/>
+    <line x1="196" y1="586" x2="182" y2="618"/>
+    <line x1="274" y1="570" x2="260" y2="602"/>
+    <line x1="352" y1="554" x2="338" y2="586"/>
+    <line x1="430" y1="537" x2="416" y2="569"/>
+    <line x1="508" y1="521" x2="494" y2="553"/>
+    <line x1="586" y1="505" x2="572" y2="537"/>
+    <line x1="664" y1="488" x2="650" y2="520"/>
+    <line x1="742" y1="472" x2="728" y2="504"/>
+    <line x1="820" y1="455" x2="806" y2="487"/>
+    <line x1="898" y1="439" x2="884" y2="471"/>
+    <line x1="976" y1="422" x2="962" y2="454"/>
+    <line x1="1054" y1="406" x2="1040" y2="438"/>
+    <line x1="1132" y1="389" x2="1118" y2="421"/>
+    <line x1="1210" y1="373" x2="1196" y2="405"/>
+  </g>
+  <g fill="none" stroke-linecap="square">
+    <line x1="0" y1="633" x2="1280" y2="363" stroke="#e8d9b8" stroke-width="6"/>
+    <line x1="0" y1="651" x2="1280" y2="381" stroke="#c8b48c" stroke-width="6"/>
+  </g>
+
+  
+  <g>
+    <circle cx="628" cy="340" r="10" fill="#e8d9b8" opacity="0.32"/>
+    <circle cx="792" cy="304" r="13" fill="#e8d9b8" opacity="0.42"/>
+    <circle cx="972" cy="262" r="17" fill="#e8d9b8" opacity="0.9"/>
+    <circle cx="1004" cy="232" r="23" fill="#e8d9b8" opacity="0.78"/>
+    <circle cx="1042" cy="204" r="29" fill="#e8d9b8" opacity="0.62"/>
+    <circle cx="1086" cy="180" r="35" fill="#e8d9b8" opacity="0.44"/>
+    <circle cx="1132" cy="164" r="40" fill="#e8d9b8" opacity="0.28"/>
+    <polygon points="984,248 1010,226 1004,256 980,268" fill="#b23a24" opacity="0.8"/>
+    <polygon points="1030,212 1062,186 1052,222 1022,232" fill="#c2412a" opacity="0.65"/>
+  </g>
+
+  
+  <g>
+    <use href="#loco" transform="translate(110,610) rotate(-12) scale(0.72)" opacity="0.3"/>
+    <use href="#loco" transform="translate(270,576) rotate(-12) scale(0.82)" opacity="0.46"/>
+    <use href="#loco" transform="translate(440,540) rotate(-12) scale(0.92)" opacity="0.64"/>
+    <use href="#loco" transform="translate(620,502) rotate(-12) scale(1.02)" opacity="0.82"/>
+    <use href="#loco" transform="translate(810,462) rotate(-12) scale(1.14)"/>
+  </g>
+
+  
+  <g fill="none" stroke-linecap="square">
+    <path d="M84 520 L336 468 M60 574 L286 524 M740 610 L1010 552 M790 660 L1060 602" stroke="#e8d9b8" stroke-width="6" opacity="0.7"/>
+    <path d="M420 250 L640 196 M470 312 L676 262 M540 366 L724 322" stroke="#c2412a" stroke-width="7" opacity="0.85"/>
+    <path d="M880 470 L1128 416 M920 520 L1170 466 M960 566 L1214 512" stroke="#17243f" stroke-width="8" opacity="0.7"/>
+    <path d="M300 644 L560 588 M610 700 L900 636" stroke="#d7a13c" stroke-width="6" opacity="0.75"/>
+  </g>
+  <g>
+    <polygon points="680,150 692,160 684,176 668,164" fill="#d7a13c"/>
+    <polygon points="836,118 848,128 840,144 824,132" fill="#f3e8cc"/>
+    <polygon points="558,114 568,122 562,136 548,126" fill="#d7a13c"/>
+    <polygon points="1180,300 1192,310 1184,326 1168,314" fill="#d7a13c"/>
+  </g>
+  <polygon points="0,720 0,660 132,690 220,664 330,720" fill="#0b1424"/>
+  <polygon points="1280,720 1280,520 1180,566 1108,530 1032,610 960,584 900,720" fill="#0b1424"/>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">001 德国表现主义</title>
+  <desc id="st-desc">原创表现主义街景：两侧倾斜挤压的房屋、酸绿天幕与朱红残阳、硬边窗格投影，以及街心一名锯齿斗篷独行者。</desc>
+  <defs>
+    <clipPath id="skyClip">
+      <polygon points="0,0 1280,0 1280,470 0,560"/>
+    </clipPath>
+    <clipPath id="streetClip">
+      <polygon points="340,470 978,436 1280,720 0,720"/>
+    </clipPath>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1280" height="720" fill="#100d16"/>
+  <g clip-path="url(#skyClip)">
+    <polygon points="0,0 700,0 486,360 0,452" fill="#9fb52b"/>
+    <polygon points="0,0 384,0 262,336 0,384" fill="#c2d24a"/>
+    <polygon points="486,0 1280,0 1280,430 400,470" fill="#2c2438"/>
+    <polygon points="812,44 1280,0 1280,300 880,236" fill="#3a2f52"/>
+    <circle cx="962" cy="176" r="92" fill="#d9381e"/>
+    <polygon points="858,142 1088,96 1052,176 892,204" fill="#100d16"/>
+    <polygon points="906,236 1128,196 1090,258 930,282" fill="#2c2438"/>
+  </g>
+
+  
+  <polygon points="0,64 438,196 486,720 0,720" fill="#0a0810"/>
+  <polygon points="0,64 438,196 452,320 0,206" fill="#5d5870"/>
+  <polygon points="0,206 276,282 252,372 0,318" fill="#b9b19c"/>
+  <polygon points="252,372 452,320 486,720 214,720" fill="#14111e"/>
+  <polygon points="1280,96 846,224 772,720 1280,720" fill="#1d1829"/>
+  <polygon points="1280,96 846,224 862,318 1280,214" fill="#4a4359"/>
+  <polygon points="1010,282 1280,214 1280,372 1002,398" fill="#8f8a7c"/>
+  <polygon points="860,318 1002,398 960,720 772,720" fill="#100d16"/>
+
+  
+  <polygon points="86,300 196,334 190,452 72,414" fill="#0a0810"/>
+  <polygon points="86,300 196,334 192,380 82,346" fill="#c2d24a"/>
+  <polygon points="268,404 372,376 374,506 260,540" fill="#0a0810"/>
+  <polygon points="268,404 322,390 316,470 262,486" fill="#e8e1cc"/>
+  <polygon points="1012,330 1122,300 1128,430 1016,462" fill="#0a0810"/>
+  <polygon points="1012,330 1122,300 1124,356 1014,388" fill="#d9381e"/>
+  <polygon points="1152,286 1246,258 1254,368 1160,398" fill="#0a0810"/>
+  <polygon points="1152,286 1196,274 1200,340 1156,352" fill="#9fb52b"/>
+  <polygon points="344,470 442,464 446,720 312,720" fill="#050409"/>
+
+  
+  <polygon points="340,470 978,436 1280,720 0,720" fill="#0c0a12"/>
+  <g clip-path="url(#streetClip)">
+    <polygon points="360,486 916,458 878,548 286,580" fill="#2a2338"/>
+    <polygon points="456,540 986,506 1120,588 372,640" fill="#cfc7b2"/>
+    <polygon points="512,556 952,528 1000,568 452,606" fill="#9fb52b"/>
+    <polygon points="600,498 660,496 596,608 534,612" fill="#0c0a12"/>
+    <polygon points="774,490 826,488 752,586 700,592" fill="#0c0a12"/>
+    <polygon points="372,640 1120,588 1280,720 128,720" fill="#08070d"/>
+    <polygon points="470,660 940,628 1010,690 396,720" fill="#1c2a3a"/>
+    <polygon points="240,676 700,652 742,690 196,720" fill="#d9381e" opacity="0.55"/>
+
+    
+    <polygon points="560,586 636,580 300,720 74,720" fill="#040307"/>
+  </g>
+
+  
+  <g>
+    <polygon points="520,268 566,244 632,262 664,334 686,452 706,596 636,608 602,520 566,612 474,594 504,470 488,378" fill="#040307"/>
+    <polygon points="566,244 632,262 644,292 578,272" fill="#16121f"/>
+    <polygon points="520,268 552,254 536,340 500,352" fill="#9fb52b"/>
+    <polygon points="632,262 664,334 686,452 706,596 682,600 658,464 622,340 610,282" fill="#cfc7b2"/>
+    <polygon points="642,330 656,420 672,574 654,578 636,432 624,344" fill="#1c1829"/>
+    <polygon points="544,468 580,498 576,572 540,560" fill="#16121f"/>
+    
+    <polygon points="566,182 630,166 646,218 606,252 558,228" fill="#e8e1cc"/>
+    <polygon points="566,182 606,252 558,228" fill="#9a937f"/>
+    <polygon points="574,202 598,192 594,208 578,216" fill="#050408"/>
+    <polygon points="612,190 636,182 630,198 616,206" fill="#050408"/>
+    <polygon points="580,230 618,216 616,226 582,240" fill="#050408"/>
+    
+    <polygon points="684,454 720,440 736,478 704,502 676,488" fill="#d9381e"/>
+    <polygon points="706,502 736,478 740,510 712,530" fill="#8f1f12"/>
+    <polygon points="720,440 740,470 722,478" fill="#e8e1cc"/>
+  </g>
+
+  
+  <polygon points="0,720 0,640 92,668 156,612 232,676 310,644 374,720" fill="#040307"/>
+  <polygon points="1280,720 1280,620 1178,664 1108,596 1036,672 962,632 904,720" fill="#040307"/>
+  <g fill="none" stroke-linecap="square">
+    <path d="M26 108 L214 164 M44 188 L292 262 M70 236 L198 274" stroke="#040307" stroke-width="7" opacity="0.6"/>
+    <path d="M420 132 L462 232 M398 320 L436 430 M372 500 L356 596" stroke="#040307" stroke-width="8" opacity="0.65"/>
+    <path d="M880 250 L834 380 M912 330 L872 452 M1200 330 L1214 452" stroke="#040307" stroke-width="8" opacity="0.6"/>
+    <path d="M1020 606 L1200 656 M420 664 L720 640 M160 680 L320 668" stroke="#040307" stroke-width="7" opacity="0.55"/>
+    <path d="M116 140 L348 204 M904 348 L952 438 M520 690 L664 682" stroke="#e8e1cc" stroke-width="4" opacity="0.2"/>
+  </g>
+</svg>
