@@ -1,5 +1,7 @@
 # learn-art-style
 
+当前版本：`v0.1.0`（变更记录见 [CHANGELOG.md](CHANGELOG.md)）。
+
 以 100 种艺术风格为对象的调研与视觉演示内容库。风格索引来自 B 站视频《100种艺术风格 × AI娘》（BV1iV1jzqEM5）的 100 张参考图与画面标签；每种风格交付：
 
 - 1 篇深度研究文档（12 节，约 2000–3000 字，带来源与证据核验）
@@ -18,15 +20,15 @@
 | 读某一风格的研究 | `docs/research/styles/NNN-slug.md` |
 | 看某一风格的低保真原型 | `docs/ui/prototype/lowfi/NNN-slug/index.html` |
 | 看某一风格的 SVG 示例 | `docs/ui/prototype/svg/NNN-slug.svg` |
-| 了解方法与外部参考 | `docs/research/10-research-method.md`、`docs/research/20-reference-projects.md` |
-| 查看规范与任务 | `docs/docs-map.md` |
+| 了解调研方法与外部参考 | `docs/research/10-research-method.md`、`docs/research/20-reference-projects.md` |
+| 查看文档地图、规范与设计 | `docs/docs-map.md` |
 
 ## 目录结构
 
 ```text
 docs/
   docs-map.md                 # 文档地图
-  design/                     # 设计文档与任务卡
+  design/                     # 设计、规范与验证文档
   research/                   # 调研方法、参考调研、100 篇风格研究
     styles/                   # 100 篇 NNN-slug.md
   ui/
@@ -35,6 +37,8 @@ docs/
       index.html              # 离线汇总画廊
       lowfi/NNN-slug/         # index.html + preview.png
       svg/NNN-slug.svg        # 100 张 SVG 示例
+scripts/
+  validate.py                 # 交付物自动校验
 references/
   art-styles/                 # 本地参考原图，.gitignore 忽略，不提交
 ```
@@ -52,4 +56,4 @@ references/
 python scripts/validate.py
 ```
 
-说明见 `docs/design/test.md`；维护操作见 `docs/design/build.md`。
+全量校验 100 个风格的文档、原型、预览图、SVG、画廊与参考原图忽略状态；说明见 `docs/design/test.md`，维护操作见 `docs/design/build.md`。

@@ -1,13 +1,18 @@
 # Changelog
+
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
 ## [Unreleased]
 
+## [v0.1.0] - 2026-12-26
+
 ### Highlights
-- 完成 100 种艺术风格的深度调研文档、低保真 HTML 视觉原型与 SVG 图片示例，并提供可离线浏览的汇总画廊。
+
+- 首个版本：完成 100 种艺术风格的深度调研文档、低保真 HTML 视觉原型与 SVG 图片示例，并提供可离线浏览的汇总画廊。
 
 ### Added
+
 - 100 篇 12 节深度研究文档（`docs/research/styles/`），每篇含参考原图精读、跨文化比较与分层 AI 绘图提示词，标注来源与证据核验。
 - 100 个 1280×720 单文件 HTML 低保真视觉原型（`docs/ui/prototype/lowfi/`），各附 `preview.png`。
 - 100 张独立 SVG 图片示例（`docs/ui/prototype/svg/`）。

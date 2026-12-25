@@ -50,7 +50,7 @@
 2. **原创视觉**：HTML 原型与 SVG 全部用代码原创绘制；不复制参考原图画面、第三方插画、Logo 或受版权保护角色。
 3. **可核对**：研究文档的来源必须真实可访问并标注核实状态；未核实内容显式标注，不把推断写成事实。
 4. **离线可用**：画廊、原型、SVG 不依赖 CDN、外部字体、网络接口或构建产物。
-5. **质量优先于铺量**：每张任务卡完成 10 个风格并独立验收，未通过不合并。
+5. **质量优先于铺量**：批量产出按每批 10 个风格独立验收，未通过不合并。
 
 ## 范围与非目标
 
@@ -73,7 +73,7 @@
 - 命名与索引：文件路径 `NNN-slug` 与 `docs/research/00-overview.md` 完全一致。
 - 规格符合：`10-style-doc-spec.md`、`20-prototype-spec.md`、`30-gallery-spec.md` 的强制项全部通过。
 - 离线与合规：画廊无网络请求；仓库不跟踪 `references/art-styles/`；HTML/SVG 无外链、无位图、无第三方素材。
-- 验证方式与子代理样本上限见 `test.md`。
+- 验证方式与验收项见 `test.md`。
 
 ## 文档地图
 
@@ -84,4 +84,4 @@
 | 研究文档模板 | `docs/design/10-style-doc-spec.md` |
 | 原型、SVG 与画廊规范 | `docs/design/20-prototype-spec.md`、`docs/design/30-gallery-spec.md` |
 | 技术架构、构建与验证 | `docs/design/architecture.md`、`docs/design/build.md`、`docs/design/test.md` |
-| 当前任务卡 | `docs/design/tasks.md` |
+| 任务卡与维护约定 | `docs/design/tasks.md` |

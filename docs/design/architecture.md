@@ -27,7 +27,7 @@
 | 画廊 | 原生 HTML + 内联 CSS/JS/JSON | 单文件离线、无网络请求 |
 | 渲染 | Chrome headless（本机已安装） | 1280×720 预览与校验，无需安装 Playwright |
 | 校验/构建脚本 | Python 3 标准库 + 校验期可用本机已装 defusedxml（XML 解析）、PIL/numpy（像素方差） | 均为校验期依赖，非运行时依赖；环境已有 Python 3.13、defusedxml、PIL/numpy |
-| 子代理调度 | pi-subagents 内置 researcher / worker / reviewer / evidence-auditor | 工具边界清晰，最大并发 8 |
+| 制作期辅助 | pi-subagents 内置 researcher / worker / reviewer / evidence-auditor | 非运行时依赖；批量调研、制作与复核时使用，单次最大并发 8 |
 
 ## 约束
 
@@ -39,12 +39,12 @@
 
 ## 产物与数据流
 
-1. **索引**：`docs/research/00-overview.md` 维护 100 行唯一清单；`styles_index.json`（脚本可读形式可由索引生成或内置于画廊）不是独立事实源。
+1. **索引**：`docs/research/00-overview.md` 维护 100 行唯一清单；画廊内联数据由该索引生成，不是独立事实源。
 2. **研究文档**：按 `10-style-doc-spec.md` 撰写；第 12 节来源与证据核验可被证据审计子代理抽查。
 3. **HTML 原型与 SVG**：worker 依据研究文档第 4、5 节创作；依赖本地参考原图观察（路径由索引给出），不复制原图。
 4. **预览图**：Chrome headless 将 `index.html` 渲染为 `preview.png`。
 5. **画廊**：从索引生成 100 条内联记录，引用各原型的 `preview.png` 与 SVG 文件。
-6. **校验**：自动化脚本 + reviewer 抽样 + evidence-auditor 抽检 + 主会话目视复核。
+6. **校验**：`scripts/validate.py` 自动化校验 + 独立复核抽样 + 主会话目视复核。
 
 ## 存储与命名
 
@@ -64,9 +64,9 @@
 
 ## 风险与应对
 
-- **子代理幻觉（艺术家/作品/来源）**：强制 ≥2 权威来源、已核实/未核实标记、evidence-auditor 抽查、主会话抽查与自动 URL 计数。
-- **100 篇文档质量波动**：固定 12 节模板 + 字数/来源自动校验 + 每卡独立 reviewer。
-- **视觉产物同质/敷衍**：每卡 reviewer 逐张看 `preview.png` 与 SVG 源码/渲染；主会话做 100 张联系表目视复核；不合格退回重做。
-- **Provider 限流/超时**：并发上限 8，失败重试与必要时降并发。
-- **文件体积**：SVG ≤300 KB；画廊 lazy loading；预览 PNG 单张约 100–300 KB。
+- **来源失真或幻觉**：强制 ≥2 权威来源、已核实/未核实标记、证据审计抽查、主会话抽查与自动 URL 校验。
+- **100 篇文档质量波动**：固定 12 节模板 + 字数/来源自动校验 + 独立 reviewer 抽查。
+- **视觉产物同质或敷衍**：独立 reviewer 逐张检查 `preview.png` 与 SVG 源码；主会话做 100 张联系表目视复核；不合格退回重做。
+- **网络取证失败**：外部来源访问失败标注【未核实】；同一 URL 连续失败 2 次即停止探测。
+- **文件体积**：SVG ≤300 KB；画廊 lazy loading；预览 PNG 单张约 100 KB–2 MB。
 - **许可合规**：不复制任何外部素材；文档只做原创转述与短引。

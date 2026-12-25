@@ -20,7 +20,7 @@
 | 技术架构与选型 | `design/architecture.md` |
 | 怎么预览、渲染预览图、校验 | `design/build.md`、`design/test.md` |
 | 画廊视觉规范 | `ui/DESIGN.md` |
-| 当前任务卡 | `design/tasks.md` |
+| 任务卡清单（当前为空）与维护约定 | `design/tasks.md` |
 
 ## 调研文档（`docs/research/`）
 
@@ -40,9 +40,9 @@
 | [20-prototype-spec.md](design/20-prototype-spec.md) | HTML 原型、`preview.png` 与 SVG 的规格与禁止项 |
 | [30-gallery-spec.md](design/30-gallery-spec.md) | 离线画廊的数据、结构、交互、可访问性与验收 |
 | [architecture.md](design/architecture.md) | 技术栈、目录职责、数据流、约束与风险 |
-| [build.md](design/build.md) | 环境、浏览方式、预览渲染、校验与临时 worktree |
-| [test.md](design/test.md) | 自动校验项、子代理验证上限、人工复核要点 |
-| [tasks.md](design/tasks.md) | 当前批次任务卡清单 |
+| [build.md](design/build.md) | 环境、浏览方式、预览渲染、校验与参考原图读图 |
+| [test.md](design/test.md) | 自动校验项、独立复核限量、人工复核要点 |
+| [tasks.md](design/tasks.md) | 任务卡清单（当前为空）与维护约定 |
 
 ## UI 文档（`docs/ui/`）
 

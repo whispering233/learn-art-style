@@ -67,4 +67,4 @@
 1. HTML 文件存在且单文件自包含；`<title>`、标签文字、1280×720 画板样式存在；无 `http(s)://`、无 `<img>`/`<canvas>`/`<iframe>`/`<video>`/`data:image`。
 2. `preview.png` 存在且为 1280×720，并非常见空白图（非单一颜色）。
 3. SVG 存在、XML 良构、`viewBox="0 0 1280 720"`、含 `<title>`/`<desc>`、无可见文字/位图/外链/脚本/`foreignObject`、≤300 KB。
-4. 上述项由 `test.md` 中的自动化校验与人工/子代理复查共同确认。
+4. 上述项由 `test.md` 中的自动化校验与独立复核共同确认。
