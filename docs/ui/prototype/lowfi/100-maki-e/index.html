@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 日本漆艺·莳绘 · 低保真风格原型</title>
+<meta name="description" content="黑漆地为空，金粉云带沿对角由密渐疏，银粉卷浪与螺钿折枝花、朱漆枫叶并置，以粉粒疏密而非明暗塑出光泽。">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #080402; }
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1280px; height: 720px;
+    overflow: hidden; transform-origin: center center;
+    background: #0a0503;
+  }
+  #stage svg { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; display: block; }
+  .label {
+    position: absolute; left: 44px; top: 32px; z-index: 10;
+    font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 20px; font-weight: 700; letter-spacing: 0.06em; line-height: 1.25;
+    color: #f7e4b2; background: rgba(7, 3, 1, 0.74);
+    border-left: 4px solid #d9a94c;
+    padding: 10px 18px 11px 14px;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="stage" role="img" aria-label="100 日本漆艺·莳绘 风格低保真原型">
+  <svg viewBox="0 0 1280 720" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="gLacquer" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#221209"/>
+        <stop offset="0.45" stop-color="#120a05"/>
+        <stop offset="1" stop-color="#060302"/>
+      </linearGradient>
+      <radialGradient id="gSheen" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#8a5526" stop-opacity="0.5"/>
+        <stop offset="0.55" stop-color="#5a3316" stop-opacity="0.16"/>
+        <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fbe7ac"/>
+        <stop offset="0.5" stop-color="#d9a94c"/>
+        <stop offset="1" stop-color="#9c6f26"/>
+      </linearGradient>
+      <linearGradient id="gGoldRich" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#a87a30"/>
+        <stop offset="0.35" stop-color="#dfb457"/>
+        <stop offset="0.6" stop-color="#f2cd77"/>
+        <stop offset="0.82" stop-color="#d6a548"/>
+        <stop offset="1" stop-color="#b08033"/>
+      </linearGradient>
+      <linearGradient id="gSilver" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#7f8fa0"/>
+        <stop offset="0.32" stop-color="#d9e2ea"/>
+        <stop offset="0.56" stop-color="#fbfdff"/>
+        <stop offset="0.78" stop-color="#c2ced9"/>
+        <stop offset="1" stop-color="#8d9dac"/>
+      </linearGradient>
+      <linearGradient id="gNacre" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fff4f9"/>
+        <stop offset="0.28" stop-color="#d9e6ff"/>
+        <stop offset="0.52" stop-color="#bdeee6"/>
+        <stop offset="0.76" stop-color="#f0d5f8"/>
+        <stop offset="1" stop-color="#fbf2cd"/>
+      </linearGradient>
+      <linearGradient id="gVermilion" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e8633a"/>
+        <stop offset="0.55" stop-color="#c23a22"/>
+        <stop offset="1" stop-color="#8d2516"/>
+      </linearGradient>
+      <pattern id="powDense" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+        <circle cx="1.6" cy="1.8" r="1.5" fill="#f7dd93"/>
+        <circle cx="5.4" cy="1.2" r="1.15" fill="#e4b658"/>
+        <circle cx="3.2" cy="5.0" r="1.35" fill="#f2ca72"/>
+        <circle cx="7.4" cy="5.6" r="1.5" fill="#fbe9b5"/>
+        <circle cx="1.0" cy="7.6" r="1.1" fill="#d7a44a"/>
+        <circle cx="5.6" cy="8.2" r="1.25" fill="#ecc167"/>
+      </pattern>
+      <pattern id="powMid" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+        <circle cx="2.2" cy="2.6" r="1.2" fill="#f2ca72"/>
+        <circle cx="7.8" cy="2.0" r="0.95" fill="#e0ae52"/>
+        <circle cx="5.0" cy="6.8" r="1.15" fill="#f7dd93"/>
+        <circle cx="10.6" cy="8.4" r="1.0" fill="#d7a44a"/>
+        <circle cx="1.4" cy="10.6" r="0.85" fill="#ecc167"/>
+      </pattern>
+      <pattern id="powSparse" width="21" height="21" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+        <circle cx="3.4" cy="4.2" r="1.05" fill="#edc36a"/>
+        <circle cx="13.2" cy="2.8" r="0.8" fill="#d9a94e"/>
+        <circle cx="9.0" cy="11.4" r="1.0" fill="#f6d98a"/>
+        <circle cx="17.6" cy="12.8" r="0.75" fill="#e4b658"/>
+        <circle cx="5.4" cy="17.8" r="0.9" fill="#d7a44a"/>
+        <circle cx="15.4" cy="18.4" r="0.7" fill="#f2ca72"/>
+      </pattern>
+      <pattern id="nashiji" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+        <circle cx="1.4" cy="1.6" r="0.7" fill="#e9c777" opacity="0.55"/>
+        <circle cx="4.2" cy="2.6" r="0.55" fill="#f3dd9e" opacity="0.5"/>
+        <circle cx="2.6" cy="5.2" r="0.6" fill="#d7ac58" opacity="0.5"/>
+        <circle cx="5.6" cy="5.8" r="0.65" fill="#e9c777" opacity="0.45"/>
+      </pattern>
+      <pattern id="silverDust" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+        <circle cx="2.0" cy="2.4" r="1.05" fill="#f4f8fb"/>
+        <circle cx="6.6" cy="1.8" r="0.8" fill="#cbd5de"/>
+        <circle cx="4.4" cy="6.6" r="0.95" fill="#e9eff5"/>
+        <circle cx="8.8" cy="8.2" r="0.85" fill="#aebbc8"/>
+      </pattern>
+      <clipPath id="innerClip">
+        <rect x="46" y="40" width="1188" height="640" rx="14"/>
+      </clipPath>
+      <g id="crest">
+        <path d="M -14 8 C -12 -8 0 -22 18 -29 C 8 -17 5 -3 8 10 C 0 5 -6 5 -14 8 Z" fill="url(#gSilver)" stroke="#f0d488" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M 2 8 C 3 -14 17 -34 40 -44 C 60 -52 82 -47 95 -31 C 80 -35 65 -30 56 -18 C 50 -9 47 0 46 10 C 39 3 30 -1 21 0 C 13 0 7 3 2 8 Z" fill="url(#gSilver)" stroke="#f0d488" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M 20 -2 C 26 -20 44 -34 64 -35 C 76 -36 86 -32 92 -24" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.85"/>
+        <path d="M 25 -8 C 33 -22 48 -30 62 -29" fill="none" stroke="#9fb0c0" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+        <circle cx="97" cy="-29" r="2.4" fill="#ffffff"/>
+        <circle cx="86" cy="-51" r="1.7" fill="#ffffff" opacity="0.9"/>
+        <circle cx="70" cy="-56" r="1.2" fill="#ffffff" opacity="0.75"/>
+      </g>
+      <g id="blossom">
+        <g fill="url(#gNacre)" stroke="#e7c26a" stroke-width="1.3">
+          <path d="M 0 0 C -10 -8 -14 -24 -5 -36 C 0 -40 5 -40 8 -36 C 16 -24 12 -8 0 0 Z"/>
+          <path d="M 0 0 C -10 -8 -14 -24 -5 -36 C 0 -40 5 -40 8 -36 C 16 -24 12 -8 0 0 Z" transform="rotate(72)"/>
+          <path d="M 0 0 C -10 -8 -14 -24 -5 -36 C 0 -40 5 -40 8 -36 C 16 -24 12 -8 0 0 Z" transform="rotate(144)"/>
+          <path d="M 0 0 C -10 -8 -14 -24 -5 -36 C 0 -40 5 -40 8 -36 C 16 -24 12 -8 0 0 Z" transform="rotate(216)"/>
+          <path d="M 0 0 C -10 -8 -14 -24 -5 -36 C 0 -40 5 -40 8 -36 C 16 -24 12 -8 0 0 Z" transform="rotate(288)"/>
+        </g>
+        <circle r="4" fill="url(#gGold)"/>
+        <circle r="1.6" fill="#b8301c"/>
+      </g>
+      <g id="momiji">
+        <path d="M 0 0 L -5 -8 L -15 -6 L -10 -15 L -19 -24 L -7 -22 L -2 -34 L 3 -22 L 15 -25 L 9 -15 L 16 -8 L 5 -8 Z" fill="url(#gVermilion)" stroke="#e8c670" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M 0 0 L -14 -20 M 0 0 L 11 -21 M 0 0 L 0 -27" fill="none" stroke="#f4d488" stroke-width="0.9" opacity="0.65"/>
+        <path d="M 0 0 L 1 8" stroke="#d8a94a" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <g id="plover">
+        <path d="M -30 2 C -16 -6 4 -8 22 -2 L 34 4 L 20 10 C 2 14 -14 10 -30 2 Z" fill="url(#gGold)" stroke="#8c6220" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M -30 2 L -44 0 L -32 5 Z" fill="#e6bc60" stroke="#8c6220" stroke-width="0.9"/>
+        <path d="M 0 -2 C 10 -24 38 -36 62 -32 C 44 -26 28 -14 16 4 Z" fill="#f8e3a6" stroke="#8c6220" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M 6 -1 C 22 -12 44 -14 60 -8 C 42 -8 24 0 12 10 Z" fill="url(#gGold)" stroke="#8c6220" stroke-width="1" stroke-linejoin="round"/>
+        <circle cx="-24" cy="0" r="1.6" fill="#2a1808"/>
+        <path d="M -14 4 C 0 6 12 6 22 4" fill="none" stroke="#fff3cf" stroke-width="1.2" opacity="0.7"/>
+      </g>
+    </defs>
+
+    <rect x="0" y="0" width="1280" height="720" fill="url(#gLacquer)"/>
+    <ellipse cx="400" cy="220" rx="540" ry="310" fill="url(#gSheen)"/>
+
+    <g clip-path="url(#innerClip)">
+      <ellipse cx="250" cy="612" rx="290" ry="74" transform="rotate(-24 250 612)" fill="#3d2b10" opacity="0.42"/>
+      <ellipse cx="250" cy="612" rx="290" ry="74" transform="rotate(-24 250 612)" fill="url(#nashiji)" opacity="0.7"/>
+
+      <path d="M 860 300 C 960 268 1070 226 1180 178 C 1216 162 1250 148 1280 136 L 1280 176 C 1220 204 1130 244 1040 280 C 975 306 908 320 860 300 Z" fill="url(#powSparse)" opacity="0.75"/>
+      <path d="M -10 592 C 92 556 154 528 222 502 C 316 468 396 430 472 398 C 556 364 646 324 720 283 C 808 236 888 192 968 156 C 1056 122 1142 84 1235 52 L 1310 206 C 1226 244 1134 282 1054 312 C 970 348 884 392 802 432 C 714 476 630 514 548 540 C 452 574 372 608 298 636 C 200 670 120 692 58 708 Z" fill="url(#powSparse)"/>
+
+      <path d="M -1 609 C 100 574 160 548 226 524 C 320 491 400 452 475 422 C 560 389 650 350 723 309 C 810 262 890 218 972 182 C 1060 148 1145 108 1231 75 L 1289 185 C 1200 220 1110 258 1028 288 C 945 322 860 368 777 411 C 690 452 606 490 525 518 C 430 550 350 584 274 616 C 180 648 90 676 43 691 Z" fill="#3a290f" opacity="0.55"/>
+      <path d="M -1 609 C 100 574 160 548 226 524 C 320 491 400 452 475 422 C 560 389 650 350 723 309 C 810 262 890 218 972 182 C 1060 148 1145 108 1231 75 L 1289 185 C 1200 220 1110 258 1028 288 C 945 322 860 368 777 411 C 690 452 606 490 525 518 C 430 550 350 584 274 616 C 180 648 90 676 43 691 Z" fill="url(#powMid)"/>
+
+      <path d="M 18 632 C 105 602 170 578 246 549 C 335 516 415 480 498 448 C 580 415 670 374 748 336 C 835 292 915 248 998 212 C 1085 178 1170 138 1258 107 L 1284 160 C 1200 192 1110 234 1026 262 C 940 296 855 340 772 383 C 686 426 600 462 520 491 C 425 524 345 558 270 590 C 175 626 95 656 46 671 Z" fill="url(#gGoldRich)"/>
+      <path d="M 18 632 C 105 602 170 578 246 549 C 335 516 415 480 498 448 C 580 415 670 374 748 336 C 835 292 915 248 998 212 C 1085 178 1170 138 1258 107 L 1284 160 C 1200 192 1110 234 1026 262 C 940 296 855 340 772 383 C 686 426 600 462 520 491 C 425 524 345 558 270 590 C 175 626 95 656 46 671 Z" fill="url(#powDense)"/>
+
+      <path d="M -1 609 C 100 574 160 548 226 524 C 320 491 400 452 475 422 C 560 389 650 350 723 309 C 810 262 890 218 972 182 C 1060 148 1145 108 1231 75" fill="none" stroke="#ecc875" stroke-width="2" opacity="0.85"/>
+      <path d="M 43 691 C 90 676 180 648 274 616 C 350 584 430 550 525 518 C 606 490 690 452 777 411 C 860 368 945 322 1028 288 C 1110 258 1200 220 1289 185" fill="none" stroke="#d8b25a" stroke-width="1.6" opacity="0.7"/>
+
+      <path d="M 52 676 C 150 648 220 626 292 606 C 380 582 460 550 532 516 C 610 484 690 444 772 406 C 850 370 930 330 1012 286 C 1100 246 1190 212 1272 181 L 1248 229 C 1170 260 1080 296 988 334 C 905 370 825 412 748 454 C 668 492 588 528 508 564 C 425 598 345 626 268 654 C 180 684 100 706 28 724 Z" fill="url(#gSilver)" opacity="0.95"/>
+      <path d="M 52 676 C 150 648 220 626 292 606 C 380 582 460 550 532 516 C 610 484 690 444 772 406 C 850 370 930 330 1012 286 C 1100 246 1190 212 1272 181 L 1248 229 C 1170 260 1080 296 988 334 C 905 370 825 412 748 454 C 668 492 588 528 508 564 C 425 598 345 626 268 654 C 180 684 100 706 28 724 Z" fill="url(#silverDust)" opacity="0.72"/>
+      <path d="M 52 676 C 150 648 220 626 292 606 C 380 582 460 550 532 516 C 610 484 690 444 772 406 C 850 370 930 330 1012 286 C 1100 246 1190 212 1272 181" fill="none" stroke="#efd284" stroke-width="2.2"/>
+      <path d="M 28 724 C 100 706 180 684 268 654 C 345 626 425 598 508 564 C 588 528 668 492 748 454 C 825 412 905 370 988 334 C 1080 296 1170 260 1248 229" fill="none" stroke="#c9a04e" stroke-width="1.5" opacity="0.75"/>
+
+      <use href="#crest" transform="translate(240 620) rotate(-10) scale(0.86)"/>
+      <use href="#crest" transform="translate(462 550) rotate(-6) scale(0.96)"/>
+      <use href="#crest" transform="translate(686 440) rotate(-12) scale(0.9)"/>
+      <use href="#crest" transform="translate(884 350) rotate(-8) scale(1)"/>
+      <use href="#crest" transform="translate(1078 270) rotate(-6) scale(0.86)"/>
+      <use href="#crest" transform="translate(1190 218) rotate(-9) scale(0.72)"/>
+
+      <circle cx="322" cy="590" r="1.8" fill="#f4f8fb"/>
+      <circle cx="340" cy="580" r="1.3" fill="#e9eff5"/>
+      <circle cx="566" cy="500" r="1.7" fill="#f4f8fb"/>
+      <circle cx="584" cy="488" r="1.2" fill="#e9eff5"/>
+      <circle cx="804" cy="382" r="1.9" fill="#f4f8fb"/>
+      <circle cx="822" cy="370" r="1.3" fill="#e9eff5"/>
+      <circle cx="1002" cy="292" r="1.6" fill="#f4f8fb"/>
+
+      <ellipse cx="438" cy="566" rx="13" ry="6" transform="rotate(-22 438 566)" fill="url(#gNacre)" stroke="#e8c670" stroke-width="1.1"/>
+      <ellipse cx="626" cy="480" rx="11" ry="5" transform="rotate(-24 626 480)" fill="url(#gNacre)" stroke="#e8c670" stroke-width="1.1"/>
+      <ellipse cx="834" cy="382" rx="15" ry="6.5" transform="rotate(-26 834 382)" fill="url(#gNacre)" stroke="#e8c670" stroke-width="1.1"/>
+      <ellipse cx="1066" cy="268" rx="12" ry="5.5" transform="rotate(-24 1066 268)" fill="url(#gNacre)" stroke="#e8c670" stroke-width="1.1"/>
+
+      <g fill="none" stroke="#e8c46f" stroke-linecap="round">
+        <path d="M 130 506 C 214 474 292 440 368 408 C 432 380 490 356 552 336 C 592 324 630 318 668 316" stroke-width="1.6" opacity="0.5"/>
+        <path d="M 96 668 C 150 646 196 624 250 600 C 300 578 348 560 396 542" stroke-width="1.5" opacity="0.45"/>
+      </g>
+
+      <g fill="none" stroke="url(#gGold)" stroke-linecap="round">
+        <path d="M 48 360 C 110 344 168 320 226 302 C 300 280 360 250 420 224 C 452 210 474 200 498 196" stroke-width="5.4"/>
+        <path d="M 226 302 C 250 322 278 336 314 338" stroke-width="3.2"/>
+        <path d="M 360 254 C 372 224 386 200 408 182" stroke-width="3"/>
+        <path d="M 150 334 C 170 358 196 374 228 378" stroke-width="2.8"/>
+        <path d="M 420 224 C 436 238 452 246 470 248" stroke-width="2.4"/>
+        <path d="M 262 286 C 276 274 292 268 308 270" stroke-width="2.2"/>
+      </g>
+
+      <g fill="url(#gVermilion)" stroke="#e8c670" stroke-width="1.2">
+        <ellipse cx="176" cy="312" rx="6" ry="9" transform="rotate(-32 176 312)"/>
+        <ellipse cx="356" cy="266" rx="6.5" ry="9.5" transform="rotate(18 356 266)"/>
+        <ellipse cx="470" cy="262" rx="5.5" ry="8" transform="rotate(48 470 262)"/>
+      </g>
+      <g fill="none" stroke="#e8c46f" stroke-width="1.8" stroke-linecap="round">
+        <path d="M 176 320 L 180 328 M 356 275 L 354 284 M 470 269 L 465 276"/>
+      </g>
+
+      <use href="#blossom" transform="translate(108 346) scale(0.86)"/>
+      <use href="#blossom" transform="translate(226 296) scale(1)"/>
+      <use href="#blossom" transform="translate(314 340) scale(0.76)"/>
+      <use href="#blossom" transform="translate(406 180) scale(0.92)"/>
+      <use href="#blossom" transform="translate(498 194) scale(0.8)"/>
+      <use href="#blossom" transform="translate(230 380) scale(0.68)"/>
+
+      <use href="#momiji" transform="translate(346 358) rotate(22) scale(1)"/>
+      <use href="#momiji" transform="translate(452 266) rotate(-14) scale(0.78)"/>
+
+      <use href="#plover" transform="translate(700 148) rotate(-8) scale(0.86)"/>
+      <use href="#plover" transform="translate(806 120) rotate(-14) scale(0.68)"/>
+      <use href="#plover" transform="translate(608 170) rotate(-3) scale(0.62)"/>
+
+      <g fill="#f2ca72">
+        <circle cx="560" cy="128" r="1.1" opacity="0.8"/>
+        <circle cx="866" cy="92" r="1.2" opacity="0.75"/>
+        <circle cx="900" cy="128" r="0.9" opacity="0.65"/>
+        <circle cx="486" cy="176" r="1.0" opacity="0.6"/>
+        <circle cx="740" cy="80" r="1.2" opacity="0.7"/>
+        <circle cx="640" cy="220" r="0.9" opacity="0.6"/>
+        <circle cx="1120" cy="360" r="1.0" opacity="0.5"/>
+        <circle cx="612" cy="622" r="1.1" opacity="0.5"/>
+      </g>
+    </g>
+
+    <rect x="34" y="28" width="1212" height="664" rx="20" fill="none" stroke="#b98c3f" stroke-width="1.6" opacity="0.55"/>
+    <rect x="46" y="40" width="1188" height="640" rx="14" fill="none" stroke="#d9b25e" stroke-width="1.3" opacity="0.5"/>
+    <rect x="53" y="47" width="1174" height="626" rx="10" fill="none" stroke="#a83a22" stroke-width="1" opacity="0.35"/>
+  </svg>
+  <div class="label">100 · 日本漆艺·莳绘 / Maki-e</div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    var el = document.getElementById('stage');
+    el.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>
