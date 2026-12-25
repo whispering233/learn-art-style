@@ -591,6 +591,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default=os.getcwd())
     parser.add_argument("--range", dest="rng", type=parse_range)
+    parser.add_argument("--docs-only", action="store_true")
     args = parser.parse_args()
     root = os.path.abspath(args.root)
     rows, errors = parse_overview(root)
@@ -601,9 +602,12 @@ def main():
         targets = rows
     for row in targets:
         errors.extend(check_doc(root, row))
-        errors.extend(check_html(root, row))
-        errors.extend(check_svg(root, row))
-    if not args.rng:
+        if not args.docs_only:
+            errors.extend(check_html(root, row))
+            errors.extend(check_svg(root, row))
+    if args.docs_only:
+        pass
+    elif not args.rng:
         errors.extend(check_gallery(root, rows))
         errors.extend(check_reference_images(root, True))
         errors.extend(check_extra_files(root, rows))
