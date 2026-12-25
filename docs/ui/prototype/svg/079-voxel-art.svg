@@ -1,0 +1,1822 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+<title id="st-title">079 体素</title>
+<desc id="st-desc">等距体素山巅天文台：同一网格的等大方块堆出雪山、观测厅与阶梯，穹顶望远镜指向星空，暖色窗灯与深蓝夜空形成冷暖对照。</desc>
+<defs>
+<linearGradient id="bSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060c20"/><stop offset="0.4" stop-color="#0f2046"/><stop offset="0.7" stop-color="#1a3a60"/><stop offset="1" stop-color="#28546f"/></linearGradient>
+<radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#dfeaff" stop-opacity="0.4"/><stop offset="0.5" stop-color="#9db9e6" stop-opacity="0.15"/><stop offset="1" stop-color="#9db9e6" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowWarmB" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffe29a" stop-opacity="0.55"/><stop offset="0.3" stop-color="#ffb24a" stop-opacity="0.32"/><stop offset="0.65" stop-color="#f08a32" stop-opacity="0.12"/><stop offset="1" stop-color="#f08a32" stop-opacity="0"/></radialGradient>
+<g id="m-rock_d"><polygon points="0,-10 20,0 0,10 -20,0" fill="#5c648a"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#454d72"/><polygon points="0,10 20,0 20,18 0,28" fill="#303656"/></g>
+<g id="m-rock_m"><polygon points="0,-10 20,0 0,10 -20,0" fill="#6e769d"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#555d84"/><polygon points="0,10 20,0 20,18 0,28" fill="#3d4466"/></g>
+<g id="m-rock_h"><polygon points="0,-10 20,0 0,10 -20,0" fill="#8892b4"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#6a7398"/><polygon points="0,10 20,0 20,18 0,28" fill="#4c5579"/></g>
+<g id="m-snow"><polygon points="0,-10 20,0 0,10 -20,0" fill="#e8effa"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#b9c7dd"/><polygon points="0,10 20,0 20,18 0,28" fill="#8b9cb8"/></g>
+<g id="m-snow2"><polygon points="0,-10 20,0 0,10 -20,0" fill="#d5e1f1"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#a9b9d1"/><polygon points="0,10 20,0 20,18 0,28" fill="#7e8fad"/></g>
+<g id="m-pathA"><polygon points="0,-10 20,0 0,10 -20,0" fill="#c9b89c"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#9b8b76"/><polygon points="0,10 20,0 20,18 0,28" fill="#6c6054"/></g>
+<g id="m-pathB"><polygon points="0,-10 20,0 0,10 -20,0" fill="#b6a789"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#897c6c"/><polygon points="0,10 20,0 20,18 0,28" fill="#5f554b"/></g>
+<g id="m-wall"><polygon points="0,-10 20,0 0,10 -20,0" fill="#ddcfb4"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#b7a58c"/><polygon points="0,10 20,0 20,18 0,28" fill="#8a7a6a"/></g>
+<g id="m-wall2"><polygon points="0,-10 20,0 0,10 -20,0" fill="#cfc0a5"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#a8957d"/><polygon points="0,10 20,0 20,18 0,28" fill="#7c6d5f"/></g>
+<g id="m-plinth"><polygon points="0,-10 20,0 0,10 -20,0" fill="#787896"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#5a5c7c"/><polygon points="0,10 20,0 20,18 0,28" fill="#3f4160"/></g>
+<g id="m-slate"><polygon points="0,-10 20,0 0,10 -20,0" fill="#46587a"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#36466a"/><polygon points="0,10 20,0 20,18 0,28" fill="#273354"/></g>
+<g id="m-slate2"><polygon points="0,-10 20,0 0,10 -20,0" fill="#566a8e"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#44557a"/><polygon points="0,10 20,0 20,18 0,28" fill="#324066"/></g>
+<g id="m-dome"><polygon points="0,-10 20,0 0,10 -20,0" fill="#6fbbab"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#4a9186"/><polygon points="0,10 20,0 20,18 0,28" fill="#316664"/></g>
+<g id="m-dome2"><polygon points="0,-10 20,0 0,10 -20,0" fill="#64ad9f"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#42857c"/><polygon points="0,10 20,0 20,18 0,28" fill="#2b5b59"/></g>
+<g id="m-slit"><polygon points="0,-10 20,0 0,10 -20,0" fill="#24344f"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#1e2c44"/><polygon points="0,10 20,0 20,18 0,28" fill="#161f33"/></g>
+<g id="m-tube"><polygon points="0,-10 20,0 0,10 -20,0" fill="#3b4160"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#2c314a"/><polygon points="0,10 20,0 20,18 0,28" fill="#1e2236"/></g>
+<g id="m-brass"><polygon points="0,-10 20,0 0,10 -20,0" fill="#cb964f"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#9c723a"/><polygon points="0,10 20,0 20,18 0,28" fill="#74532a"/></g>
+<g id="m-lens"><polygon points="0,-10 20,0 0,10 -20,0" fill="#fff6d8"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#ffe08a"/><polygon points="0,10 20,0 20,18 0,28" fill="#f0b452"/></g>
+<g id="m-lamp"><polygon points="0,-10 20,0 0,10 -20,0" fill="#fff0bd"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#ffd25e"/><polygon points="0,10 20,0 20,18 0,28" fill="#f0a233"/></g>
+<g id="m-lamp2"><polygon points="0,-10 20,0 0,10 -20,0" fill="#ffe49a"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#ffbe45"/><polygon points="0,10 20,0 20,18 0,28" fill="#e8932a"/></g>
+<g id="m-window"><polygon points="0,-10 20,0 0,10 -20,0" fill="#ffe7a0"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#ffb347"/><polygon points="0,10 20,0 20,18 0,28" fill="#f39c2e"/></g>
+<g id="m-door"><polygon points="0,-10 20,0 0,10 -20,0" fill="#5c3d2e"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#5a3a2a"/><polygon points="0,10 20,0 20,18 0,28" fill="#3d261c"/></g>
+<g id="m-wooddark"><polygon points="0,-10 20,0 0,10 -20,0" fill="#5c4030"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#4a3226"/><polygon points="0,10 20,0 20,18 0,28" fill="#33221a"/></g>
+<g id="m-trunk"><polygon points="0,-10 20,0 0,10 -20,0" fill="#74513a"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#5a3e2c"/><polygon points="0,10 20,0 20,18 0,28" fill="#3b281c"/></g>
+<g id="m-leaf"><polygon points="0,-10 20,0 0,10 -20,0" fill="#358277"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#276a62"/><polygon points="0,10 20,0 20,18 0,28" fill="#1b4b47"/></g>
+<g id="m-leaf2"><polygon points="0,-10 20,0 0,10 -20,0" fill="#43968a"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#2f7d72"/><polygon points="0,10 20,0 20,18 0,28" fill="#215a54"/></g>
+<g id="m-leaf3"><polygon points="0,-10 20,0 0,10 -20,0" fill="#2c7068"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#225b56"/><polygon points="0,10 20,0 20,18 0,28" fill="#183f3c"/></g>
+<g id="m-leafsnow"><polygon points="0,-10 20,0 0,10 -20,0" fill="#e8f0fa"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#3a897e"/><polygon points="0,10 20,0 20,18 0,28" fill="#29635e"/></g>
+<g id="m-cloud"><polygon points="0,-10 20,0 0,10 -20,0" fill="#dfe9f7" fill-opacity="0.84"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#b4c6de" fill-opacity="0.84"/><polygon points="0,10 20,0 20,18 0,28" fill="#8ba1bf" fill-opacity="0.84"/></g>
+<g id="m-cloud2"><polygon points="0,-10 20,0 0,10 -20,0" fill="#cbd9ee" fill-opacity="0.76"/><polygon points="-20,0 0,10 0,28 -20,18" fill="#a1b5d1" fill-opacity="0.76"/><polygon points="0,10 20,0 20,18 0,28" fill="#7b91af" fill-opacity="0.76"/></g>
+</defs>
+<rect x="0" y="0" width="1280" height="720" fill="url(#bSky)"/>
+<rect x="411" y="69" width="4" height="4" fill="#eef4ff" fill-opacity="0.88"/>
+<rect x="915" y="30" width="3" height="3" fill="#ffe9b0" fill-opacity="0.72"/>
+<rect x="1165" y="130" width="3" height="3" fill="#ffe9b0"/>
+<rect x="269" y="174" width="4" height="4" fill="#ffe9b0" fill-opacity="0.72"/>
+<rect x="366" y="105" width="4" height="4" fill="#ffe9b0" fill-opacity="0.5"/>
+<rect x="130" y="396" width="3" height="3" fill="#eef4ff" fill-opacity="0.5"/>
+<rect x="1096" y="365" width="3" height="3" fill="#eef4ff"/>
+<rect x="1090" y="294" width="3" height="3" fill="#d8e6ff" fill-opacity="0.88"/>
+<rect x="473" y="78" width="14" height="3" fill="#eef4ff" fill-opacity="0.72"/><rect x="478" y="73" width="3" height="14" fill="#eef4ff" fill-opacity="0.72"/>
+<rect x="202" y="317" width="3" height="3" fill="#bcd4ff" fill-opacity="0.5"/>
+<rect x="963" y="249" width="3" height="3" fill="#ffe9b0" fill-opacity="0.5"/>
+<rect x="1261" y="350" width="4" height="4" fill="#bcd4ff" fill-opacity="0.5"/>
+<rect x="157" y="15" width="4" height="4" fill="#d8e6ff" fill-opacity="0.5"/>
+<rect x="1150" y="130" width="4" height="4" fill="#ffe9b0" fill-opacity="0.72"/>
+<rect x="279" y="306" width="3" height="3" fill="#ffe9b0" fill-opacity="0.72"/>
+<rect x="536" y="85" width="4" height="4" fill="#d8e6ff"/>
+<rect x="1096" y="296" width="3" height="3" fill="#ffe9b0" fill-opacity="0.72"/>
+<rect x="443" y="399" width="4" height="4" fill="#d8e6ff" fill-opacity="0.72"/>
+<rect x="820" y="25" width="3" height="3" fill="#d8e6ff" fill-opacity="0.72"/>
+<rect x="742" y="275" width="3" height="3" fill="#eef4ff" fill-opacity="0.5"/>
+<rect x="1101" y="390" width="3" height="3" fill="#eef4ff" fill-opacity="0.72"/>
+<rect x="1222" y="35" width="3" height="3" fill="#eef4ff"/>
+<rect x="450" y="263" width="4" height="4" fill="#ffe9b0"/>
+<rect x="1264" y="412" width="4" height="4" fill="#d8e6ff" fill-opacity="0.88"/>
+<rect x="604" y="326" width="4" height="4" fill="#ffe9b0" fill-opacity="0.5"/>
+<rect x="697" y="272" width="3" height="3" fill="#ffe9b0" fill-opacity="0.72"/>
+<rect x="1228" y="226" width="3" height="3" fill="#bcd4ff"/>
+<rect x="922" y="291" width="3" height="3" fill="#d8e6ff"/>
+<rect x="286" y="100" width="4" height="4" fill="#eef4ff" fill-opacity="0.88"/>
+<rect x="417" y="323" width="3" height="3" fill="#d8e6ff"/>
+<rect x="1074" y="362" width="3" height="3" fill="#ffe9b0" fill-opacity="0.5"/>
+<rect x="346" y="289" width="14" height="3" fill="#d8e6ff" fill-opacity="0.72"/><rect x="351" y="284" width="3" height="14" fill="#d8e6ff" fill-opacity="0.72"/>
+<rect x="507" y="176" width="4" height="4" fill="#bcd4ff" fill-opacity="0.72"/>
+<rect x="284" y="374" width="4" height="4" fill="#ffe9b0"/>
+<rect x="827" y="249" width="3" height="3" fill="#ffe9b0"/>
+<rect x="247" y="81" width="14" height="3" fill="#eef4ff" fill-opacity="0.5"/><rect x="252" y="76" width="3" height="14" fill="#eef4ff" fill-opacity="0.5"/>
+<rect x="425" y="270" width="14" height="3" fill="#d8e6ff" fill-opacity="0.72"/><rect x="430" y="265" width="3" height="14" fill="#d8e6ff" fill-opacity="0.72"/>
+<rect x="973" y="373" width="4" height="4" fill="#d8e6ff" fill-opacity="0.72"/>
+<rect x="398" y="9" width="14" height="3" fill="#eef4ff" fill-opacity="0.72"/><rect x="403" y="4" width="3" height="14" fill="#eef4ff" fill-opacity="0.72"/>
+<rect x="1256" y="345" width="4" height="4" fill="#d8e6ff"/>
+<rect x="889" y="367" width="3" height="3" fill="#bcd4ff" fill-opacity="0.72"/>
+<rect x="370" y="180" width="3" height="3" fill="#d8e6ff" fill-opacity="0.72"/>
+<rect x="1242" y="388" width="3" height="3" fill="#bcd4ff" fill-opacity="0.72"/>
+<rect x="1190" y="34" width="4" height="4" fill="#eef4ff" fill-opacity="0.88"/>
+<rect x="1183" y="366" width="4" height="4" fill="#eef4ff" fill-opacity="0.88"/>
+<rect x="672" y="233" width="4" height="4" fill="#eef4ff" fill-opacity="0.72"/>
+<rect x="85" y="244" width="3" height="3" fill="#eef4ff" fill-opacity="0.5"/>
+<rect x="51" y="173" width="3" height="3" fill="#ffe9b0" fill-opacity="0.88"/>
+<rect x="506" y="323" width="3" height="3" fill="#d8e6ff" fill-opacity="0.88"/>
+<rect x="194" y="271" width="3" height="3" fill="#eef4ff" fill-opacity="0.72"/>
+<rect x="416" y="111" width="3" height="3" fill="#ffe9b0" fill-opacity="0.72"/>
+<rect x="209" y="161" width="4" height="4" fill="#eef4ff" fill-opacity="0.88"/>
+<rect x="181" y="230" width="3" height="3" fill="#eef4ff" fill-opacity="0.5"/>
+<rect x="1210" y="173" width="3" height="3" fill="#bcd4ff" fill-opacity="0.72"/>
+<rect x="637" y="293" width="3" height="3" fill="#bcd4ff"/>
+<rect x="378" y="241" width="14" height="3" fill="#d8e6ff" fill-opacity="0.5"/><rect x="383" y="236" width="3" height="14" fill="#d8e6ff" fill-opacity="0.5"/>
+<rect x="930" y="136" width="14" height="3" fill="#bcd4ff" fill-opacity="0.88"/><rect x="935" y="131" width="3" height="14" fill="#bcd4ff" fill-opacity="0.88"/>
+<rect x="463" y="57" width="4" height="4" fill="#bcd4ff" fill-opacity="0.5"/>
+<circle cx="170" cy="96" r="112" fill="url(#moonGlow)"/>
+<rect x="163" y="61" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="61" width="7" height="7" fill="#fff6d8"/><rect x="177" y="61" width="7" height="7" fill="#f7e9b4"/><rect x="149" y="68" width="7" height="7" fill="#f7e9b4"/><rect x="156" y="68" width="7" height="7" fill="#f7e9b4"/><rect x="163" y="68" width="7" height="7" fill="#fff6d8"/><rect x="170" y="68" width="7" height="7" fill="#f7e9b4"/><rect x="177" y="68" width="7" height="7" fill="#f7e9b4"/><rect x="184" y="68" width="7" height="7" fill="#f7e9b4"/><rect x="191" y="68" width="7" height="7" fill="#f7e9b4"/><rect x="142" y="75" width="7" height="7" fill="#f7e9b4"/><rect x="149" y="75" width="7" height="7" fill="#f7e9b4"/><rect x="156" y="75" width="7" height="7" fill="#fff6d8"/><rect x="163" y="75" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="75" width="7" height="7" fill="#f7e9b4"/><rect x="177" y="75" width="7" height="7" fill="#f7e9b4"/><rect x="184" y="75" width="7" height="7" fill="#f7e9b4"/><rect x="191" y="75" width="7" height="7" fill="#fff6d8"/><rect x="198" y="75" width="7" height="7" fill="#f7e9b4"/><rect x="142" y="82" width="7" height="7" fill="#f7e9b4"/><rect x="149" y="82" width="7" height="7" fill="#fff6d8"/><rect x="156" y="82" width="7" height="7" fill="#f7e9b4"/><rect x="163" y="82" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="82" width="7" height="7" fill="#f7e9b4"/><rect x="177" y="82" width="7" height="7" fill="#f7e9b4"/><rect x="184" y="82" width="7" height="7" fill="#fff6d8"/><rect x="191" y="82" width="7" height="7" fill="#f7e9b4"/><rect x="198" y="82" width="7" height="7" fill="#f7e9b4"/><rect x="135" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="142" y="89" width="7" height="7" fill="#fff6d8"/><rect x="149" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="156" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="163" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="177" y="89" width="7" height="7" fill="#fff6d8"/><rect x="184" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="191" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="198" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="205" y="89" width="7" height="7" fill="#f7e9b4"/><rect x="135" y="96" width="7" height="7" fill="#fff6d8"/><rect x="142" y="96" width="7" height="7" fill="#f7e9b4"/><rect x="149" y="96" width="7" height="7" fill="#f7e9b4"/><rect x="156" y="96" width="7" height="7" fill="#f7e9b4"/><rect x="163" y="96" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="96" width="7" height="7" fill="#fff6d8"/><rect x="177" y="96" width="7" height="7" fill="#e6d49c"/><rect x="184" y="96" width="7" height="7" fill="#e6d49c"/><rect x="191" y="96" width="7" height="7" fill="#e6d49c"/><rect x="198" y="96" width="7" height="7" fill="#e6d49c"/><rect x="205" y="96" width="7" height="7" fill="#fff6d8"/><rect x="135" y="103" width="7" height="7" fill="#f7e9b4"/><rect x="142" y="103" width="7" height="7" fill="#f7e9b4"/><rect x="149" y="103" width="7" height="7" fill="#f7e9b4"/><rect x="156" y="103" width="7" height="7" fill="#f7e9b4"/><rect x="163" y="103" width="7" height="7" fill="#fff6d8"/><rect x="170" y="103" width="7" height="7" fill="#f7e9b4"/><rect x="177" y="103" width="7" height="7" fill="#e6d49c"/><rect x="184" y="103" width="7" height="7" fill="#e6d49c"/><rect x="191" y="103" width="7" height="7" fill="#e6d49c"/><rect x="198" y="103" width="7" height="7" fill="#fff6d8"/><rect x="205" y="103" width="7" height="7" fill="#e6d49c"/><rect x="142" y="110" width="7" height="7" fill="#f7e9b4"/><rect x="149" y="110" width="7" height="7" fill="#f7e9b4"/><rect x="156" y="110" width="7" height="7" fill="#fff6d8"/><rect x="163" y="110" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="110" width="7" height="7" fill="#f7e9b4"/><rect x="177" y="110" width="7" height="7" fill="#e6d49c"/><rect x="184" y="110" width="7" height="7" fill="#e6d49c"/><rect x="191" y="110" width="7" height="7" fill="#fff6d8"/><rect x="198" y="110" width="7" height="7" fill="#e6d49c"/><rect x="142" y="117" width="7" height="7" fill="#f7e9b4"/><rect x="149" y="117" width="7" height="7" fill="#fff6d8"/><rect x="156" y="117" width="7" height="7" fill="#f7e9b4"/><rect x="163" y="117" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="117" width="7" height="7" fill="#f7e9b4"/><rect x="177" y="117" width="7" height="7" fill="#e6d49c"/><rect x="184" y="117" width="7" height="7" fill="#fff6d8"/><rect x="191" y="117" width="7" height="7" fill="#e6d49c"/><rect x="198" y="117" width="7" height="7" fill="#e6d49c"/><rect x="149" y="124" width="7" height="7" fill="#f7e9b4"/><rect x="156" y="124" width="7" height="7" fill="#f7e9b4"/><rect x="163" y="124" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="124" width="7" height="7" fill="#f7e9b4"/><rect x="177" y="124" width="7" height="7" fill="#fff6d8"/><rect x="184" y="124" width="7" height="7" fill="#e6d49c"/><rect x="191" y="124" width="7" height="7" fill="#e6d49c"/><rect x="163" y="131" width="7" height="7" fill="#f7e9b4"/><rect x="170" y="131" width="7" height="7" fill="#fff6d8"/><rect x="177" y="131" width="7" height="7" fill="#e6d49c"/>
+<rect x="156" y="76" width="21" height="7" fill="#dccb95" fill-opacity="0.7"/>
+<rect x="149" y="90" width="14" height="7" fill="#dccb95" fill-opacity="0.55"/>
+<rect x="177" y="104" width="14" height="7" fill="#dccb95" fill-opacity="0.6"/>
+<rect x="163" y="118" width="7" height="7" fill="#dccb95" fill-opacity="0.5"/>
+<rect x="1004" y="58" width="8" height="4" fill="#cfe0ff" fill-opacity="0.75"/>
+<rect x="1016" y="66" width="6" height="3" fill="#cfe0ff" fill-opacity="0.59"/>
+<rect x="1026" y="72" width="6" height="3" fill="#cfe0ff" fill-opacity="0.43"/>
+<rect x="1034" y="77" width="4" height="2" fill="#cfe0ff" fill-opacity="0.27"/>
+<rect x="1033" y="208" width="36" height="9" fill="#26466e" fill-opacity="0.9"/><rect x="1033" y="217" width="36" height="2" fill="#1b3558" fill-opacity="0.85"/><rect x="1042" y="199" width="27" height="9" fill="#26466e" fill-opacity="0.9"/><rect x="1042" y="208" width="27" height="2" fill="#1b3558" fill-opacity="0.85"/><rect x="1060" y="190" width="18" height="9" fill="#26466e" fill-opacity="0.9"/><rect x="1060" y="199" width="18" height="2" fill="#1b3558" fill-opacity="0.85"/><rect x="1078" y="208" width="18" height="9" fill="#26466e" fill-opacity="0.9"/><rect x="1078" y="217" width="18" height="2" fill="#1b3558" fill-opacity="0.85"/>
+<rect x="328" y="176" width="32" height="8" fill="#223f66" fill-opacity="0.9"/><rect x="328" y="184" width="32" height="2" fill="#182f52" fill-opacity="0.85"/><rect x="336" y="168" width="24" height="8" fill="#223f66" fill-opacity="0.9"/><rect x="336" y="176" width="24" height="2" fill="#182f52" fill-opacity="0.85"/><rect x="352" y="160" width="16" height="8" fill="#223f66" fill-opacity="0.9"/><rect x="352" y="168" width="16" height="2" fill="#182f52" fill-opacity="0.85"/><rect x="368" y="176" width="16" height="8" fill="#223f66" fill-opacity="0.9"/><rect x="368" y="184" width="16" height="2" fill="#182f52" fill-opacity="0.85"/>
+<rect x="809" y="86" width="28" height="7" fill="#1f3a60" fill-opacity="0.9"/><rect x="809" y="93" width="28" height="2" fill="#15294a" fill-opacity="0.85"/><rect x="816" y="79" width="21" height="7" fill="#1f3a60" fill-opacity="0.9"/><rect x="816" y="86" width="21" height="2" fill="#15294a" fill-opacity="0.85"/><rect x="830" y="72" width="14" height="7" fill="#1f3a60" fill-opacity="0.9"/><rect x="830" y="79" width="14" height="2" fill="#15294a" fill-opacity="0.85"/><rect x="844" y="86" width="14" height="7" fill="#1f3a60" fill-opacity="0.9"/><rect x="844" y="93" width="14" height="2" fill="#15294a" fill-opacity="0.85"/>
+<polygon points="0,470 0,444 48,444 48,428 96,428 96,412 140,412 140,428 188,428 188,446 260,446 260,470" fill="#122a4a"/>
+<polygon points="960,470 960,452 1004,452 1004,436 1052,436 1052,420 1096,420 1096,408 1136,408 1136,424 1184,424 1184,440 1232,440 1232,454 1280,454 1280,470" fill="#122a4a"/>
+<polygon points="0,520 0,486 64,486 64,476 132,476 132,486 220,486 220,502 340,502 340,520" fill="#163252"/>
+<polygon points="880,520 880,500 1000,500 1000,484 1088,484 1088,492 1176,492 1176,476 1244,476 1244,492 1280,492 1280,520" fill="#163252"/>
+<rect x="0" y="540" width="170" height="180" fill="#2a5478"/>
+<rect x="0" y="540" width="170" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="38" y="526" width="93" height="14" fill="#2f5c82"/>
+<rect x="38" y="526" width="93" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="150" y="524" width="130" height="196" fill="#254d72"/>
+<rect x="150" y="524" width="130" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="179" y="510" width="71" height="14" fill="#2f5c82"/>
+<rect x="179" y="510" width="71" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="270" y="544" width="160" height="176" fill="#2a5478"/>
+<rect x="270" y="544" width="160" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="306" y="530" width="88" height="14" fill="#2f5c82"/>
+<rect x="306" y="530" width="88" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="420" y="528" width="140" height="192" fill="#254d72"/>
+<rect x="420" y="528" width="140" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="451" y="514" width="77" height="14" fill="#2f5c82"/>
+<rect x="451" y="514" width="77" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="560" y="548" width="170" height="172" fill="#2a5478"/>
+<rect x="560" y="548" width="170" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="598" y="534" width="93" height="14" fill="#2f5c82"/>
+<rect x="598" y="534" width="93" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="720" y="522" width="150" height="198" fill="#254d72"/>
+<rect x="720" y="522" width="150" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="754" y="508" width="82" height="14" fill="#2f5c82"/>
+<rect x="754" y="508" width="82" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="860" y="544" width="160" height="176" fill="#2a5478"/>
+<rect x="860" y="544" width="160" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="896" y="530" width="88" height="14" fill="#2f5c82"/>
+<rect x="896" y="530" width="88" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="1010" y="528" width="150" height="192" fill="#254d72"/>
+<rect x="1010" y="528" width="150" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="1044" y="514" width="82" height="14" fill="#2f5c82"/>
+<rect x="1044" y="514" width="82" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="1150" y="548" width="130" height="172" fill="#2a5478"/>
+<rect x="1150" y="548" width="130" height="7" fill="#5d89af" fill-opacity="0.6"/>
+<rect x="1179" y="534" width="71" height="14" fill="#2f5c82"/>
+<rect x="1179" y="534" width="71" height="6" fill="#6b97bb" fill-opacity="0.55"/>
+<rect x="0" y="600" width="1280" height="120" fill="#1b3d5b"/>
+<g shape-rendering="crispEdges">
+<use href="#m-rock_d" x="580" y="282"/>
+<use href="#m-rock_d" x="620" y="282"/>
+<use href="#m-rock_m" x="520" y="292"/>
+<use href="#m-rock_m" x="560" y="292"/>
+<use href="#m-rock_m" x="600" y="292"/>
+<use href="#m-rock_m" x="640" y="292"/>
+<use href="#m-rock_m" x="680" y="292"/>
+<use href="#m-rock_m" x="720" y="292"/>
+<use href="#m-rock_m" x="600" y="274"/>
+<use href="#m-rock_d" x="500" y="302"/>
+<use href="#m-rock_d" x="540" y="302"/>
+<use href="#m-rock_d" x="580" y="302"/>
+<use href="#m-rock_d" x="620" y="302"/>
+<use href="#m-rock_d" x="660" y="302"/>
+<use href="#m-rock_d" x="700" y="302"/>
+<use href="#m-rock_d" x="740" y="302"/>
+<use href="#m-rock_d" x="540" y="284"/>
+<use href="#m-rock_d" x="580" y="284"/>
+<use href="#m-rock_d" x="620" y="284"/>
+<use href="#m-rock_d" x="660" y="284"/>
+<use href="#m-rock_m" x="480" y="312"/>
+<use href="#m-rock_m" x="520" y="312"/>
+<use href="#m-rock_m" x="560" y="312"/>
+<use href="#m-rock_m" x="600" y="312"/>
+<use href="#m-rock_m" x="640" y="312"/>
+<use href="#m-rock_m" x="680" y="312"/>
+<use href="#m-rock_m" x="720" y="312"/>
+<use href="#m-rock_m" x="760" y="312"/>
+<use href="#m-rock_m" x="520" y="294"/>
+<use href="#m-rock_d" x="560" y="294"/>
+<use href="#m-rock_d" x="600" y="294"/>
+<use href="#m-rock_d" x="640" y="294"/>
+<use href="#m-rock_d" x="680" y="294"/>
+<use href="#m-rock_m" x="720" y="294"/>
+<use href="#m-rock_d" x="460" y="322"/>
+<use href="#m-rock_d" x="500" y="322"/>
+<use href="#m-rock_d" x="540" y="322"/>
+<use href="#m-rock_d" x="580" y="322"/>
+<use href="#m-rock_d" x="620" y="322"/>
+<use href="#m-rock_d" x="660" y="322"/>
+<use href="#m-rock_d" x="700" y="322"/>
+<use href="#m-rock_d" x="740" y="322"/>
+<use href="#m-rock_d" x="780" y="322"/>
+<use href="#m-rock_m" x="560" y="276"/>
+<use href="#m-rock_m" x="600" y="276"/>
+<use href="#m-rock_m" x="640" y="276"/>
+<use href="#m-rock_m" x="680" y="276"/>
+<use href="#m-rock_d" x="500" y="304"/>
+<use href="#m-rock_m" x="540" y="304"/>
+<use href="#m-rock_m" x="580" y="304"/>
+<use href="#m-rock_m" x="620" y="304"/>
+<use href="#m-rock_m" x="660" y="304"/>
+<use href="#m-rock_m" x="700" y="304"/>
+<use href="#m-rock_m" x="740" y="304"/>
+<use href="#m-rock_m" x="440" y="332"/>
+<use href="#m-rock_m" x="480" y="332"/>
+<use href="#m-rock_m" x="520" y="332"/>
+<use href="#m-rock_m" x="560" y="332"/>
+<use href="#m-rock_m" x="600" y="332"/>
+<use href="#m-rock_m" x="640" y="332"/>
+<use href="#m-rock_m" x="680" y="332"/>
+<use href="#m-rock_m" x="720" y="332"/>
+<use href="#m-rock_m" x="760" y="332"/>
+<use href="#m-rock_m" x="800" y="332"/>
+<use href="#m-rock_d" x="540" y="286"/>
+<use href="#m-rock_m" x="580" y="286"/>
+<use href="#m-rock_m" x="620" y="286"/>
+<use href="#m-rock_m" x="660" y="286"/>
+<use href="#m-rock_m" x="700" y="286"/>
+<use href="#m-rock_d" x="740" y="286"/>
+<use href="#m-rock_m" x="480" y="314"/>
+<use href="#m-rock_d" x="520" y="314"/>
+<use href="#m-rock_d" x="560" y="314"/>
+<use href="#m-rock_d" x="600" y="314"/>
+<use href="#m-rock_d" x="640" y="314"/>
+<use href="#m-rock_d" x="680" y="314"/>
+<use href="#m-rock_d" x="720" y="314"/>
+<use href="#m-rock_m" x="760" y="314"/>
+<use href="#m-rock_d" x="420" y="342"/>
+<use href="#m-rock_d" x="460" y="342"/>
+<use href="#m-rock_d" x="500" y="342"/>
+<use href="#m-rock_d" x="540" y="342"/>
+<use href="#m-rock_d" x="580" y="342"/>
+<use href="#m-rock_d" x="620" y="342"/>
+<use href="#m-rock_d" x="660" y="342"/>
+<use href="#m-rock_d" x="700" y="342"/>
+<use href="#m-rock_d" x="740" y="342"/>
+<use href="#m-rock_d" x="780" y="342"/>
+<use href="#m-rock_d" x="820" y="342"/>
+<use href="#m-rock_h" x="580" y="268"/>
+<use href="#m-rock_h" x="620" y="268"/>
+<use href="#m-rock_h" x="660" y="268"/>
+<use href="#m-rock_h" x="700" y="268"/>
+<use href="#m-rock_m" x="520" y="296"/>
+<use href="#m-rock_h" x="560" y="296"/>
+<use href="#m-rock_m" x="600" y="296"/>
+<use href="#m-rock_m" x="640" y="296"/>
+<use href="#m-rock_h" x="680" y="296"/>
+<use href="#m-rock_h" x="720" y="296"/>
+<use href="#m-rock_d" x="460" y="324"/>
+<use href="#m-rock_m" x="500" y="324"/>
+<use href="#m-rock_m" x="540" y="324"/>
+<use href="#m-rock_m" x="580" y="324"/>
+<use href="#m-rock_m" x="620" y="324"/>
+<use href="#m-rock_m" x="660" y="324"/>
+<use href="#m-rock_m" x="700" y="324"/>
+<use href="#m-rock_m" x="740" y="324"/>
+<use href="#m-rock_m" x="780" y="324"/>
+<use href="#m-rock_d" x="820" y="324"/>
+<use href="#m-rock_m" x="400" y="352"/>
+<use href="#m-rock_m" x="440" y="352"/>
+<use href="#m-rock_m" x="480" y="352"/>
+<use href="#m-rock_m" x="520" y="352"/>
+<use href="#m-rock_m" x="560" y="352"/>
+<use href="#m-rock_m" x="600" y="352"/>
+<use href="#m-rock_m" x="640" y="352"/>
+<use href="#m-rock_m" x="680" y="352"/>
+<use href="#m-rock_m" x="720" y="352"/>
+<use href="#m-rock_m" x="760" y="352"/>
+<use href="#m-rock_m" x="800" y="352"/>
+<use href="#m-rock_m" x="840" y="352"/>
+<use href="#m-rock_m" x="560" y="278"/>
+<use href="#m-rock_m" x="600" y="278"/>
+<use href="#m-rock_m" x="640" y="278"/>
+<use href="#m-rock_m" x="680" y="278"/>
+<use href="#m-rock_m" x="720" y="278"/>
+<use href="#m-rock_m" x="500" y="306"/>
+<use href="#m-rock_d" x="540" y="306"/>
+<use href="#m-rock_d" x="580" y="306"/>
+<use href="#m-rock_d" x="620" y="306"/>
+<use href="#m-rock_d" x="660" y="306"/>
+<use href="#m-rock_d" x="700" y="306"/>
+<use href="#m-rock_m" x="740" y="306"/>
+<use href="#m-rock_d" x="780" y="306"/>
+<use href="#m-rock_m" x="440" y="334"/>
+<use href="#m-rock_d" x="480" y="334"/>
+<use href="#m-rock_d" x="520" y="334"/>
+<use href="#m-rock_d" x="560" y="334"/>
+<use href="#m-rock_d" x="600" y="334"/>
+<use href="#m-rock_d" x="640" y="334"/>
+<use href="#m-rock_d" x="680" y="334"/>
+<use href="#m-rock_d" x="720" y="334"/>
+<use href="#m-rock_d" x="760" y="334"/>
+<use href="#m-rock_d" x="800" y="334"/>
+<use href="#m-rock_d" x="420" y="362"/>
+<use href="#m-rock_d" x="460" y="362"/>
+<use href="#m-rock_d" x="500" y="362"/>
+<use href="#m-rock_d" x="540" y="362"/>
+<use href="#m-rock_d" x="580" y="362"/>
+<use href="#m-rock_d" x="620" y="362"/>
+<use href="#m-rock_d" x="660" y="362"/>
+<use href="#m-rock_d" x="700" y="362"/>
+<use href="#m-rock_d" x="740" y="362"/>
+<use href="#m-rock_d" x="780" y="362"/>
+<use href="#m-rock_d" x="820" y="362"/>
+<use href="#m-rock_d" x="860" y="362"/>
+<use href="#m-rock_m" x="600" y="260"/>
+<use href="#m-rock_m" x="640" y="260"/>
+<use href="#m-rock_m" x="500" y="288"/>
+<use href="#m-rock_h" x="540" y="288"/>
+<use href="#m-rock_m" x="580" y="288"/>
+<use href="#m-rock_m" x="620" y="288"/>
+<use href="#m-rock_m" x="660" y="288"/>
+<use href="#m-rock_h" x="700" y="288"/>
+<use href="#m-rock_m" x="740" y="288"/>
+<use href="#m-rock_h" x="480" y="316"/>
+<use href="#m-rock_m" x="520" y="316"/>
+<use href="#m-rock_m" x="560" y="316"/>
+<use href="#m-rock_m" x="600" y="316"/>
+<use href="#m-rock_m" x="640" y="316"/>
+<use href="#m-rock_m" x="680" y="316"/>
+<use href="#m-rock_m" x="720" y="316"/>
+<use href="#m-rock_h" x="760" y="316"/>
+<use href="#m-rock_m" x="800" y="316"/>
+<use href="#m-rock_d" x="420" y="344"/>
+<use href="#m-rock_m" x="460" y="344"/>
+<use href="#m-rock_m" x="500" y="344"/>
+<use href="#m-rock_m" x="540" y="344"/>
+<use href="#m-rock_m" x="580" y="344"/>
+<use href="#m-rock_m" x="620" y="344"/>
+<use href="#m-rock_m" x="660" y="344"/>
+<use href="#m-rock_m" x="700" y="344"/>
+<use href="#m-rock_m" x="740" y="344"/>
+<use href="#m-rock_m" x="780" y="344"/>
+<use href="#m-rock_d" x="820" y="344"/>
+<use href="#m-rock_m" x="400" y="372"/>
+<use href="#m-rock_m" x="440" y="372"/>
+<use href="#m-rock_m" x="480" y="372"/>
+<use href="#m-rock_m" x="520" y="372"/>
+<use href="#m-rock_m" x="560" y="372"/>
+<use href="#m-rock_m" x="600" y="372"/>
+<use href="#m-rock_m" x="640" y="372"/>
+<use href="#m-rock_m" x="680" y="372"/>
+<use href="#m-rock_m" x="720" y="372"/>
+<use href="#m-rock_m" x="760" y="372"/>
+<use href="#m-rock_m" x="800" y="372"/>
+<use href="#m-rock_m" x="840" y="372"/>
+<use href="#m-rock_m" x="880" y="372"/>
+<use href="#m-leaf2" x="500" y="214"/>
+<use href="#m-leaf2" x="420" y="270"/>
+<use href="#m-trunk" x="500" y="270"/>
+<use href="#m-rock_m" x="540" y="270"/>
+<use href="#m-rock_m" x="580" y="270"/>
+<use href="#m-rock_m" x="620" y="270"/>
+<use href="#m-rock_m" x="660" y="270"/>
+<use href="#m-rock_m" x="700" y="270"/>
+<use href="#m-rock_h" x="480" y="298"/>
+<use href="#m-rock_m" x="520" y="298"/>
+<use href="#m-rock_d" x="560" y="298"/>
+<use href="#m-rock_d" x="600" y="298"/>
+<use href="#m-rock_d" x="640" y="298"/>
+<use href="#m-rock_d" x="680" y="298"/>
+<use href="#m-rock_m" x="720" y="298"/>
+<use href="#m-rock_h" x="760" y="298"/>
+<use href="#m-trunk" x="420" y="326"/>
+<use href="#m-rock_m" x="460" y="326"/>
+<use href="#m-rock_d" x="500" y="326"/>
+<use href="#m-rock_d" x="540" y="326"/>
+<use href="#m-rock_d" x="580" y="326"/>
+<use href="#m-rock_d" x="620" y="326"/>
+<use href="#m-rock_d" x="660" y="326"/>
+<use href="#m-rock_d" x="700" y="326"/>
+<use href="#m-rock_d" x="740" y="326"/>
+<use href="#m-rock_m" x="780" y="326"/>
+<use href="#m-rock_d" x="440" y="354"/>
+<use href="#m-rock_d" x="480" y="354"/>
+<use href="#m-rock_d" x="520" y="354"/>
+<use href="#m-rock_d" x="560" y="354"/>
+<use href="#m-rock_d" x="600" y="354"/>
+<use href="#m-rock_d" x="640" y="354"/>
+<use href="#m-rock_d" x="680" y="354"/>
+<use href="#m-rock_d" x="720" y="354"/>
+<use href="#m-rock_d" x="760" y="354"/>
+<use href="#m-rock_d" x="800" y="354"/>
+<use href="#m-rock_m" x="840" y="354"/>
+<use href="#m-rock_d" x="380" y="382"/>
+<use href="#m-rock_d" x="420" y="382"/>
+<use href="#m-rock_d" x="460" y="382"/>
+<use href="#m-rock_d" x="500" y="382"/>
+<use href="#m-rock_d" x="540" y="382"/>
+<use href="#m-rock_d" x="580" y="382"/>
+<use href="#m-rock_d" x="620" y="382"/>
+<use href="#m-rock_d" x="660" y="382"/>
+<use href="#m-rock_d" x="700" y="382"/>
+<use href="#m-rock_d" x="740" y="382"/>
+<use href="#m-rock_d" x="780" y="382"/>
+<use href="#m-rock_d" x="820" y="382"/>
+<use href="#m-rock_d" x="860" y="382"/>
+<use href="#m-leaf" x="480" y="224"/>
+<use href="#m-leaf" x="520" y="224"/>
+<use href="#m-trunk" x="500" y="252"/>
+<use href="#m-rock_m" x="580" y="252"/>
+<use href="#m-rock_m" x="620" y="252"/>
+<use href="#m-rock_m" x="660" y="252"/>
+<use href="#m-leaf" x="400" y="280"/>
+<use href="#m-leaf" x="440" y="280"/>
+<use href="#m-rock_h" x="520" y="280"/>
+<use href="#m-rock_h" x="560" y="280"/>
+<use href="#m-rock_m" x="600" y="280"/>
+<use href="#m-rock_m" x="640" y="280"/>
+<use href="#m-rock_h" x="680" y="280"/>
+<use href="#m-rock_h" x="720" y="280"/>
+<use href="#m-trunk" x="420" y="308"/>
+<use href="#m-rock_m" x="460" y="308"/>
+<use href="#m-rock_h" x="500" y="308"/>
+<use href="#m-rock_m" x="540" y="308"/>
+<use href="#m-rock_m" x="580" y="308"/>
+<use href="#m-rock_m" x="620" y="308"/>
+<use href="#m-rock_m" x="660" y="308"/>
+<use href="#m-rock_m" x="700" y="308"/>
+<use href="#m-rock_m" x="740" y="308"/>
+<use href="#m-rock_m" x="780" y="308"/>
+<use href="#m-rock_m" x="440" y="336"/>
+<use href="#m-rock_h" x="480" y="336"/>
+<use href="#m-rock_m" x="520" y="336"/>
+<use href="#m-rock_m" x="560" y="336"/>
+<use href="#m-rock_m" x="600" y="336"/>
+<use href="#m-rock_m" x="640" y="336"/>
+<use href="#m-rock_m" x="680" y="336"/>
+<use href="#m-rock_m" x="720" y="336"/>
+<use href="#m-rock_m" x="760" y="336"/>
+<use href="#m-rock_h" x="800" y="336"/>
+<use href="#m-rock_d" x="420" y="364"/>
+<use href="#m-rock_m" x="460" y="364"/>
+<use href="#m-rock_m" x="500" y="364"/>
+<use href="#m-rock_m" x="540" y="364"/>
+<use href="#m-rock_m" x="580" y="364"/>
+<use href="#m-rock_m" x="620" y="364"/>
+<use href="#m-rock_m" x="660" y="364"/>
+<use href="#m-rock_m" x="700" y="364"/>
+<use href="#m-rock_m" x="740" y="364"/>
+<use href="#m-rock_m" x="780" y="364"/>
+<use href="#m-rock_m" x="820" y="364"/>
+<use href="#m-rock_m" x="400" y="392"/>
+<use href="#m-rock_m" x="440" y="392"/>
+<use href="#m-rock_m" x="480" y="392"/>
+<use href="#m-rock_m" x="520" y="392"/>
+<use href="#m-rock_m" x="560" y="392"/>
+<use href="#m-rock_m" x="600" y="392"/>
+<use href="#m-rock_m" x="640" y="392"/>
+<use href="#m-rock_m" x="680" y="392"/>
+<use href="#m-rock_m" x="720" y="392"/>
+<use href="#m-rock_m" x="760" y="392"/>
+<use href="#m-rock_m" x="800" y="392"/>
+<use href="#m-rock_m" x="840" y="392"/>
+<use href="#m-rock_m" x="880" y="392"/>
+<use href="#m-leaf2" x="480" y="206"/>
+<use href="#m-leaf2" x="520" y="206"/>
+<use href="#m-leaf2" x="460" y="234"/>
+<use href="#m-leaf2" x="500" y="234"/>
+<use href="#m-leaf2" x="540" y="234"/>
+<use href="#m-leaf2" x="400" y="262"/>
+<use href="#m-leaf2" x="440" y="262"/>
+<use href="#m-rock_h" x="560" y="262"/>
+<use href="#m-rock_m" x="600" y="262"/>
+<use href="#m-rock_m" x="640" y="262"/>
+<use href="#m-rock_h" x="680" y="262"/>
+<use href="#m-leaf2" x="380" y="290"/>
+<use href="#m-leaf2" x="420" y="290"/>
+<use href="#m-leaf2" x="460" y="290"/>
+<use href="#m-rock_m" x="500" y="290"/>
+<use href="#m-rock_m" x="540" y="290"/>
+<use href="#m-rock_d" x="580" y="290"/>
+<use href="#m-rock_d" x="620" y="290"/>
+<use href="#m-rock_d" x="660" y="290"/>
+<use href="#m-rock_d" x="700" y="290"/>
+<use href="#m-rock_m" x="740" y="290"/>
+<use href="#m-rock_m" x="480" y="318"/>
+<use href="#m-rock_d" x="520" y="318"/>
+<use href="#m-rock_d" x="560" y="318"/>
+<use href="#m-rock_d" x="600" y="318"/>
+<use href="#m-rock_d" x="640" y="318"/>
+<use href="#m-rock_d" x="680" y="318"/>
+<use href="#m-rock_d" x="720" y="318"/>
+<use href="#m-rock_m" x="760" y="318"/>
+<use href="#m-rock_m" x="800" y="318"/>
+<use href="#m-rock_m" x="460" y="346"/>
+<use href="#m-rock_d" x="500" y="346"/>
+<use href="#m-rock_d" x="540" y="346"/>
+<use href="#m-rock_d" x="580" y="346"/>
+<use href="#m-rock_d" x="620" y="346"/>
+<use href="#m-rock_d" x="660" y="346"/>
+<use href="#m-rock_d" x="700" y="346"/>
+<use href="#m-rock_d" x="740" y="346"/>
+<use href="#m-rock_d" x="780" y="346"/>
+<use href="#m-rock_d" x="820" y="346"/>
+<use href="#m-rock_d" x="440" y="374"/>
+<use href="#m-rock_d" x="480" y="374"/>
+<use href="#m-rock_d" x="520" y="374"/>
+<use href="#m-rock_d" x="560" y="374"/>
+<use href="#m-rock_d" x="600" y="374"/>
+<use href="#m-rock_d" x="640" y="374"/>
+<use href="#m-rock_d" x="680" y="374"/>
+<use href="#m-rock_d" x="720" y="374"/>
+<use href="#m-rock_d" x="760" y="374"/>
+<use href="#m-rock_d" x="800" y="374"/>
+<use href="#m-rock_d" x="840" y="374"/>
+<use href="#m-rock_d" x="380" y="402"/>
+<use href="#m-rock_d" x="420" y="402"/>
+<use href="#m-rock_d" x="460" y="402"/>
+<use href="#m-rock_d" x="500" y="402"/>
+<use href="#m-rock_d" x="540" y="402"/>
+<use href="#m-rock_d" x="580" y="402"/>
+<use href="#m-rock_d" x="620" y="402"/>
+<use href="#m-rock_d" x="660" y="402"/>
+<use href="#m-rock_d" x="700" y="402"/>
+<use href="#m-rock_d" x="740" y="402"/>
+<use href="#m-rock_d" x="780" y="402"/>
+<use href="#m-rock_d" x="820" y="402"/>
+<use href="#m-rock_d" x="860" y="402"/>
+<use href="#m-leaf3" x="500" y="216"/>
+<use href="#m-leaf" x="480" y="244"/>
+<use href="#m-leaf" x="520" y="244"/>
+<use href="#m-rock_h" x="600" y="244"/>
+<use href="#m-rock_h" x="640" y="244"/>
+<use href="#m-leaf3" x="420" y="272"/>
+<use href="#m-rock_m" x="540" y="272"/>
+<use href="#m-rock_h" x="580" y="272"/>
+<use href="#m-rock_m" x="620" y="272"/>
+<use href="#m-rock_h" x="660" y="272"/>
+<use href="#m-rock_h" x="700" y="272"/>
+<use href="#m-rock_m" x="740" y="272"/>
+<use href="#m-leaf" x="400" y="300"/>
+<use href="#m-leaf" x="440" y="300"/>
+<use href="#m-rock_h" x="520" y="300"/>
+<use href="#m-rock_m" x="560" y="300"/>
+<use href="#m-rock_m" x="600" y="300"/>
+<use href="#m-rock_m" x="640" y="300"/>
+<use href="#m-rock_m" x="680" y="300"/>
+<use href="#m-rock_m" x="720" y="300"/>
+<use href="#m-rock_m" x="760" y="300"/>
+<use href="#m-rock_h" x="460" y="328"/>
+<use href="#m-rock_h" x="500" y="328"/>
+<use href="#m-rock_m" x="540" y="328"/>
+<use href="#m-rock_m" x="580" y="328"/>
+<use href="#m-rock_m" x="620" y="328"/>
+<use href="#m-rock_m" x="660" y="328"/>
+<use href="#m-rock_m" x="700" y="328"/>
+<use href="#m-rock_m" x="740" y="328"/>
+<use href="#m-rock_h" x="780" y="328"/>
+<use href="#m-rock_m" x="440" y="356"/>
+<use href="#m-rock_m" x="480" y="356"/>
+<use href="#m-rock_m" x="520" y="356"/>
+<use href="#m-rock_m" x="560" y="356"/>
+<use href="#m-rock_m" x="600" y="356"/>
+<use href="#m-rock_m" x="640" y="356"/>
+<use href="#m-rock_m" x="680" y="356"/>
+<use href="#m-rock_m" x="720" y="356"/>
+<use href="#m-rock_m" x="760" y="356"/>
+<use href="#m-rock_h" x="800" y="356"/>
+<use href="#m-rock_m" x="840" y="356"/>
+<use href="#m-rock_d" x="420" y="384"/>
+<use href="#m-rock_m" x="460" y="384"/>
+<use href="#m-rock_m" x="500" y="384"/>
+<use href="#m-rock_m" x="540" y="384"/>
+<use href="#m-rock_m" x="580" y="384"/>
+<use href="#m-rock_m" x="620" y="384"/>
+<use href="#m-rock_m" x="660" y="384"/>
+<use href="#m-rock_m" x="700" y="384"/>
+<use href="#m-rock_m" x="740" y="384"/>
+<use href="#m-rock_m" x="780" y="384"/>
+<use href="#m-rock_m" x="820" y="384"/>
+<use href="#m-rock_d" x="860" y="384"/>
+<use href="#m-rock_m" x="400" y="412"/>
+<use href="#m-rock_m" x="440" y="412"/>
+<use href="#m-rock_m" x="480" y="412"/>
+<use href="#m-rock_m" x="520" y="412"/>
+<use href="#m-rock_m" x="560" y="412"/>
+<use href="#m-rock_m" x="600" y="412"/>
+<use href="#m-rock_m" x="640" y="412"/>
+<use href="#m-rock_m" x="680" y="412"/>
+<use href="#m-rock_m" x="720" y="412"/>
+<use href="#m-rock_m" x="760" y="412"/>
+<use href="#m-rock_m" x="800" y="412"/>
+<use href="#m-rock_m" x="840" y="412"/>
+<use href="#m-rock_m" x="880" y="412"/>
+<use href="#m-leaf3" x="500" y="198"/>
+<use href="#m-leaf2" x="480" y="226"/>
+<use href="#m-leaf2" x="520" y="226"/>
+<use href="#m-leaf3" x="420" y="254"/>
+<use href="#m-leaf2" x="500" y="254"/>
+<use href="#m-rock_h" x="580" y="254"/>
+<use href="#m-rock_d" x="620" y="254"/>
+<use href="#m-rock_h" x="660" y="254"/>
+<use href="#m-rock_h" x="700" y="254"/>
+<use href="#m-leaf2" x="400" y="282"/>
+<use href="#m-leaf2" x="440" y="282"/>
+<use href="#m-rock_m" x="520" y="282"/>
+<use href="#m-rock_m" x="560" y="282"/>
+<use href="#m-rock_d" x="600" y="282"/>
+<use href="#m-rock_d" x="640" y="282"/>
+<use href="#m-rock_d" x="680" y="282"/>
+<use href="#m-rock_m" x="720" y="282"/>
+<use href="#m-leaf2" x="420" y="310"/>
+<use href="#m-rock_h" x="500" y="310"/>
+<use href="#m-rock_d" x="540" y="310"/>
+<use href="#m-rock_d" x="580" y="310"/>
+<use href="#m-rock_d" x="620" y="310"/>
+<use href="#m-rock_d" x="660" y="310"/>
+<use href="#m-rock_d" x="700" y="310"/>
+<use href="#m-rock_d" x="740" y="310"/>
+<use href="#m-rock_h" x="780" y="310"/>
+<use href="#m-rock_m" x="480" y="338"/>
+<use href="#m-rock_d" x="520" y="338"/>
+<use href="#m-rock_d" x="560" y="338"/>
+<use href="#m-rock_d" x="600" y="338"/>
+<use href="#m-rock_d" x="640" y="338"/>
+<use href="#m-rock_d" x="680" y="338"/>
+<use href="#m-rock_d" x="720" y="338"/>
+<use href="#m-rock_d" x="760" y="338"/>
+<use href="#m-rock_m" x="800" y="338"/>
+<use href="#m-rock_m" x="460" y="366"/>
+<use href="#m-rock_d" x="500" y="366"/>
+<use href="#m-rock_d" x="540" y="366"/>
+<use href="#m-rock_d" x="580" y="366"/>
+<use href="#m-rock_d" x="620" y="366"/>
+<use href="#m-rock_d" x="660" y="366"/>
+<use href="#m-rock_d" x="700" y="366"/>
+<use href="#m-rock_d" x="740" y="366"/>
+<use href="#m-rock_d" x="780" y="366"/>
+<use href="#m-rock_m" x="820" y="366"/>
+<use href="#m-rock_m" x="400" y="394"/>
+<use href="#m-rock_d" x="440" y="394"/>
+<use href="#m-rock_d" x="480" y="394"/>
+<use href="#m-rock_d" x="520" y="394"/>
+<use href="#m-rock_d" x="560" y="394"/>
+<use href="#m-rock_d" x="600" y="394"/>
+<use href="#m-rock_d" x="640" y="394"/>
+<use href="#m-rock_d" x="680" y="394"/>
+<use href="#m-rock_d" x="720" y="394"/>
+<use href="#m-rock_d" x="760" y="394"/>
+<use href="#m-rock_d" x="800" y="394"/>
+<use href="#m-rock_d" x="840" y="394"/>
+<use href="#m-rock_d" x="420" y="422"/>
+<use href="#m-rock_d" x="460" y="422"/>
+<use href="#m-rock_d" x="500" y="422"/>
+<use href="#m-rock_d" x="540" y="422"/>
+<use href="#m-rock_d" x="580" y="422"/>
+<use href="#m-rock_d" x="620" y="422"/>
+<use href="#m-rock_d" x="660" y="422"/>
+<use href="#m-rock_d" x="700" y="422"/>
+<use href="#m-rock_d" x="740" y="422"/>
+<use href="#m-rock_d" x="780" y="422"/>
+<use href="#m-rock_d" x="820" y="422"/>
+<use href="#m-rock_d" x="860" y="422"/>
+<use href="#m-rock_d" x="900" y="422"/>
+<use href="#m-rock_m" x="620" y="236"/>
+<use href="#m-snow2" x="560" y="264"/>
+<use href="#m-rock_m" x="600" y="264"/>
+<use href="#m-rock_m" x="640" y="264"/>
+<use href="#m-rock_m" x="680" y="264"/>
+<use href="#m-snow2" x="720" y="264"/>
+<use href="#m-rock_h" x="540" y="292"/>
+<use href="#m-rock_m" x="580" y="292"/>
+<use href="#m-rock_m" x="620" y="292"/>
+<use href="#m-rock_m" x="660" y="292"/>
+<use href="#m-rock_m" x="700" y="292"/>
+<use href="#m-rock_h" x="740" y="292"/>
+<use href="#m-rock_m" x="480" y="320"/>
+<use href="#m-rock_m" x="520" y="320"/>
+<use href="#m-rock_m" x="560" y="320"/>
+<use href="#m-rock_m" x="600" y="320"/>
+<use href="#m-rock_m" x="640" y="320"/>
+<use href="#m-rock_m" x="680" y="320"/>
+<use href="#m-rock_m" x="720" y="320"/>
+<use href="#m-rock_h" x="760" y="320"/>
+<use href="#m-rock_m" x="460" y="348"/>
+<use href="#m-rock_m" x="500" y="348"/>
+<use href="#m-rock_m" x="540" y="348"/>
+<use href="#m-rock_m" x="580" y="348"/>
+<use href="#m-rock_m" x="620" y="348"/>
+<use href="#m-rock_m" x="660" y="348"/>
+<use href="#m-rock_m" x="700" y="348"/>
+<use href="#m-rock_m" x="740" y="348"/>
+<use href="#m-rock_m" x="780" y="348"/>
+<use href="#m-rock_m" x="820" y="348"/>
+<use href="#m-rock_m" x="440" y="376"/>
+<use href="#m-rock_m" x="480" y="376"/>
+<use href="#m-rock_m" x="520" y="376"/>
+<use href="#m-rock_m" x="560" y="376"/>
+<use href="#m-rock_m" x="600" y="376"/>
+<use href="#m-rock_m" x="640" y="376"/>
+<use href="#m-rock_m" x="680" y="376"/>
+<use href="#m-rock_m" x="720" y="376"/>
+<use href="#m-rock_m" x="760" y="376"/>
+<use href="#m-rock_m" x="800" y="376"/>
+<use href="#m-rock_m" x="840" y="376"/>
+<use href="#m-rock_d" x="420" y="404"/>
+<use href="#m-rock_m" x="460" y="404"/>
+<use href="#m-rock_m" x="500" y="404"/>
+<use href="#m-rock_m" x="540" y="404"/>
+<use href="#m-rock_m" x="580" y="404"/>
+<use href="#m-rock_m" x="620" y="404"/>
+<use href="#m-rock_m" x="660" y="404"/>
+<use href="#m-rock_m" x="700" y="404"/>
+<use href="#m-rock_m" x="740" y="404"/>
+<use href="#m-rock_m" x="780" y="404"/>
+<use href="#m-rock_m" x="820" y="404"/>
+<use href="#m-rock_d" x="860" y="404"/>
+<use href="#m-rock_m" x="400" y="432"/>
+<use href="#m-rock_m" x="440" y="432"/>
+<use href="#m-rock_m" x="480" y="432"/>
+<use href="#m-rock_m" x="520" y="432"/>
+<use href="#m-rock_m" x="560" y="432"/>
+<use href="#m-rock_m" x="600" y="432"/>
+<use href="#m-rock_m" x="640" y="432"/>
+<use href="#m-rock_m" x="680" y="432"/>
+<use href="#m-rock_m" x="720" y="432"/>
+<use href="#m-rock_m" x="760" y="432"/>
+<use href="#m-rock_m" x="800" y="432"/>
+<use href="#m-rock_m" x="840" y="432"/>
+<use href="#m-rock_m" x="880" y="432"/>
+<use href="#m-rock_m" x="620" y="218"/>
+<use href="#m-rock_d" x="600" y="246"/>
+<use href="#m-rock_d" x="640" y="246"/>
+<use href="#m-rock_m" x="680" y="246"/>
+<use href="#m-rock_h" x="540" y="274"/>
+<use href="#m-rock_d" x="580" y="274"/>
+<use href="#m-rock_d" x="620" y="274"/>
+<use href="#m-rock_d" x="660" y="274"/>
+<use href="#m-rock_m" x="700" y="274"/>
+<use href="#m-rock_h" x="740" y="274"/>
+<use href="#m-leaf2" x="440" y="302"/>
+<use href="#m-rock_m" x="520" y="302"/>
+<use href="#m-rock_d" x="560" y="302"/>
+<use href="#m-rock_d" x="600" y="302"/>
+<use href="#m-rock_d" x="640" y="302"/>
+<use href="#m-rock_d" x="680" y="302"/>
+<use href="#m-rock_d" x="720" y="302"/>
+<use href="#m-rock_m" x="760" y="302"/>
+<use href="#m-rock_m" x="500" y="330"/>
+<use href="#m-rock_d" x="540" y="330"/>
+<use href="#m-rock_d" x="580" y="330"/>
+<use href="#m-rock_d" x="620" y="330"/>
+<use href="#m-rock_d" x="660" y="330"/>
+<use href="#m-rock_d" x="700" y="330"/>
+<use href="#m-rock_d" x="740" y="330"/>
+<use href="#m-rock_m" x="780" y="330"/>
+<use href="#m-trunk" x="440" y="358"/>
+<use href="#m-rock_m" x="480" y="358"/>
+<use href="#m-rock_d" x="520" y="358"/>
+<use href="#m-rock_d" x="560" y="358"/>
+<use href="#m-rock_d" x="600" y="358"/>
+<use href="#m-rock_d" x="640" y="358"/>
+<use href="#m-rock_d" x="680" y="358"/>
+<use href="#m-rock_d" x="720" y="358"/>
+<use href="#m-rock_d" x="760" y="358"/>
+<use href="#m-rock_m" x="800" y="358"/>
+<use href="#m-rock_m" x="460" y="386"/>
+<use href="#m-rock_d" x="500" y="386"/>
+<use href="#m-rock_d" x="540" y="386"/>
+<use href="#m-rock_d" x="580" y="386"/>
+<use href="#m-rock_d" x="620" y="386"/>
+<use href="#m-rock_d" x="660" y="386"/>
+<use href="#m-rock_d" x="700" y="386"/>
+<use href="#m-rock_d" x="740" y="386"/>
+<use href="#m-rock_d" x="780" y="386"/>
+<use href="#m-rock_m" x="820" y="386"/>
+<use href="#m-rock_d" x="440" y="414"/>
+<use href="#m-rock_d" x="480" y="414"/>
+<use href="#m-rock_d" x="520" y="414"/>
+<use href="#m-rock_d" x="560" y="414"/>
+<use href="#m-rock_d" x="600" y="414"/>
+<use href="#m-rock_d" x="640" y="414"/>
+<use href="#m-rock_d" x="680" y="414"/>
+<use href="#m-rock_d" x="720" y="414"/>
+<use href="#m-rock_d" x="760" y="414"/>
+<use href="#m-rock_d" x="800" y="414"/>
+<use href="#m-rock_d" x="840" y="414"/>
+<use href="#m-rock_m" x="880" y="414"/>
+<use href="#m-rock_d" x="420" y="442"/>
+<use href="#m-rock_d" x="460" y="442"/>
+<use href="#m-rock_d" x="500" y="442"/>
+<use href="#m-rock_d" x="540" y="442"/>
+<use href="#m-rock_d" x="580" y="442"/>
+<use href="#m-rock_d" x="620" y="442"/>
+<use href="#m-rock_d" x="660" y="442"/>
+<use href="#m-rock_d" x="700" y="442"/>
+<use href="#m-rock_d" x="740" y="442"/>
+<use href="#m-rock_d" x="780" y="442"/>
+<use href="#m-rock_d" x="820" y="442"/>
+<use href="#m-rock_d" x="860" y="442"/>
+<use href="#m-rock_d" x="900" y="442"/>
+<use href="#m-snow" x="620" y="200"/>
+<use href="#m-rock_h" x="600" y="228"/>
+<use href="#m-rock_h" x="640" y="228"/>
+<use href="#m-snow2" x="680" y="228"/>
+<use href="#m-rock_m" x="580" y="256"/>
+<use href="#m-rock_m" x="620" y="256"/>
+<use href="#m-rock_m" x="660" y="256"/>
+<use href="#m-snow" x="700" y="256"/>
+<use href="#m-rock_h" x="520" y="284"/>
+<use href="#m-rock_m" x="560" y="284"/>
+<use href="#m-rock_m" x="600" y="284"/>
+<use href="#m-rock_m" x="640" y="284"/>
+<use href="#m-rock_m" x="680" y="284"/>
+<use href="#m-rock_h" x="720" y="284"/>
+<use href="#m-leaf" x="420" y="312"/>
+<use href="#m-leaf" x="460" y="312"/>
+<use href="#m-rock_m" x="500" y="312"/>
+<use href="#m-rock_m" x="540" y="312"/>
+<use href="#m-rock_m" x="580" y="312"/>
+<use href="#m-rock_m" x="620" y="312"/>
+<use href="#m-rock_m" x="660" y="312"/>
+<use href="#m-rock_m" x="700" y="312"/>
+<use href="#m-rock_m" x="740" y="312"/>
+<use href="#m-rock_m" x="780" y="312"/>
+<use href="#m-trunk" x="440" y="340"/>
+<use href="#m-rock_h" x="480" y="340"/>
+<use href="#m-rock_m" x="520" y="340"/>
+<use href="#m-rock_m" x="560" y="340"/>
+<use href="#m-rock_m" x="600" y="340"/>
+<use href="#m-rock_m" x="640" y="340"/>
+<use href="#m-rock_m" x="680" y="340"/>
+<use href="#m-rock_m" x="720" y="340"/>
+<use href="#m-rock_m" x="760" y="340"/>
+<use href="#m-rock_h" x="800" y="340"/>
+<use href="#m-rock_m" x="460" y="368"/>
+<use href="#m-rock_m" x="500" y="368"/>
+<use href="#m-rock_m" x="540" y="368"/>
+<use href="#m-rock_m" x="580" y="368"/>
+<use href="#m-rock_m" x="620" y="368"/>
+<use href="#m-rock_m" x="660" y="368"/>
+<use href="#m-rock_m" x="700" y="368"/>
+<use href="#m-rock_m" x="740" y="368"/>
+<use href="#m-rock_m" x="780" y="368"/>
+<use href="#m-rock_m" x="820" y="368"/>
+<use href="#m-rock_m" x="440" y="396"/>
+<use href="#m-rock_h" x="480" y="396"/>
+<use href="#m-rock_m" x="520" y="396"/>
+<use href="#m-rock_m" x="560" y="396"/>
+<use href="#m-rock_m" x="600" y="396"/>
+<use href="#m-rock_m" x="640" y="396"/>
+<use href="#m-rock_m" x="680" y="396"/>
+<use href="#m-rock_m" x="720" y="396"/>
+<use href="#m-rock_m" x="760" y="396"/>
+<use href="#m-rock_m" x="800" y="396"/>
+<use href="#m-rock_m" x="840" y="396"/>
+<use href="#m-rock_m" x="460" y="424"/>
+<use href="#m-rock_m" x="500" y="424"/>
+<use href="#m-rock_m" x="540" y="424"/>
+<use href="#m-rock_m" x="580" y="424"/>
+<use href="#m-rock_m" x="620" y="424"/>
+<use href="#m-rock_m" x="660" y="424"/>
+<use href="#m-rock_m" x="700" y="424"/>
+<use href="#m-rock_m" x="740" y="424"/>
+<use href="#m-rock_m" x="780" y="424"/>
+<use href="#m-rock_m" x="820" y="424"/>
+<use href="#m-rock_d" x="860" y="424"/>
+<use href="#m-rock_m" x="400" y="452"/>
+<use href="#m-rock_m" x="440" y="452"/>
+<use href="#m-rock_m" x="480" y="452"/>
+<use href="#m-rock_m" x="520" y="452"/>
+<use href="#m-rock_m" x="560" y="452"/>
+<use href="#m-rock_m" x="600" y="452"/>
+<use href="#m-rock_m" x="640" y="452"/>
+<use href="#m-rock_m" x="680" y="452"/>
+<use href="#m-rock_m" x="720" y="452"/>
+<use href="#m-rock_m" x="760" y="452"/>
+<use href="#m-rock_m" x="800" y="452"/>
+<use href="#m-rock_m" x="840" y="452"/>
+<use href="#m-rock_m" x="880" y="452"/>
+<use href="#m-snow" x="600" y="210"/>
+<use href="#m-snow" x="640" y="210"/>
+<use href="#m-rock_m" x="580" y="238"/>
+<use href="#m-rock_m" x="620" y="238"/>
+<use href="#m-rock_m" x="660" y="238"/>
+<use href="#m-rock_d" x="560" y="266"/>
+<use href="#m-rock_d" x="600" y="266"/>
+<use href="#m-rock_d" x="640" y="266"/>
+<use href="#m-rock_d" x="680" y="266"/>
+<use href="#m-snow" x="720" y="266"/>
+<use href="#m-leaf2" x="420" y="294"/>
+<use href="#m-leaf2" x="460" y="294"/>
+<use href="#m-rock_d" x="540" y="294"/>
+<use href="#m-rock_d" x="580" y="294"/>
+<use href="#m-rock_d" x="620" y="294"/>
+<use href="#m-rock_d" x="660" y="294"/>
+<use href="#m-rock_d" x="700" y="294"/>
+<use href="#m-rock_m" x="740" y="294"/>
+<use href="#m-leaf2" x="400" y="322"/>
+<use href="#m-leaf2" x="440" y="322"/>
+<use href="#m-leaf2" x="480" y="322"/>
+<use href="#m-rock_m" x="520" y="322"/>
+<use href="#m-rock_d" x="560" y="322"/>
+<use href="#m-rock_d" x="600" y="322"/>
+<use href="#m-rock_d" x="640" y="322"/>
+<use href="#m-rock_d" x="680" y="322"/>
+<use href="#m-rock_d" x="720" y="322"/>
+<use href="#m-rock_m" x="760" y="322"/>
+<use href="#m-rock_m" x="500" y="350"/>
+<use href="#m-rock_d" x="540" y="350"/>
+<use href="#m-rock_d" x="580" y="350"/>
+<use href="#m-rock_d" x="620" y="350"/>
+<use href="#m-rock_d" x="660" y="350"/>
+<use href="#m-rock_d" x="700" y="350"/>
+<use href="#m-rock_d" x="740" y="350"/>
+<use href="#m-rock_m" x="780" y="350"/>
+<use href="#m-rock_m" x="480" y="378"/>
+<use href="#m-rock_d" x="520" y="378"/>
+<use href="#m-rock_d" x="560" y="378"/>
+<use href="#m-rock_d" x="600" y="378"/>
+<use href="#m-rock_d" x="640" y="378"/>
+<use href="#m-rock_d" x="680" y="378"/>
+<use href="#m-rock_d" x="720" y="378"/>
+<use href="#m-rock_d" x="760" y="378"/>
+<use href="#m-rock_m" x="800" y="378"/>
+<use href="#m-rock_d" x="460" y="406"/>
+<use href="#m-rock_d" x="500" y="406"/>
+<use href="#m-rock_d" x="540" y="406"/>
+<use href="#m-rock_d" x="580" y="406"/>
+<use href="#m-rock_d" x="620" y="406"/>
+<use href="#m-rock_d" x="660" y="406"/>
+<use href="#m-rock_d" x="700" y="406"/>
+<use href="#m-rock_d" x="740" y="406"/>
+<use href="#m-rock_d" x="780" y="406"/>
+<use href="#m-rock_m" x="820" y="406"/>
+<use href="#m-rock_m" x="440" y="434"/>
+<use href="#m-rock_d" x="480" y="434"/>
+<use href="#m-rock_d" x="520" y="434"/>
+<use href="#m-rock_d" x="560" y="434"/>
+<use href="#m-rock_d" x="600" y="434"/>
+<use href="#m-rock_d" x="640" y="434"/>
+<use href="#m-rock_d" x="680" y="434"/>
+<use href="#m-rock_d" x="720" y="434"/>
+<use href="#m-rock_d" x="760" y="434"/>
+<use href="#m-rock_d" x="800" y="434"/>
+<use href="#m-rock_d" x="840" y="434"/>
+<use href="#m-rock_d" x="420" y="462"/>
+<use href="#m-rock_d" x="460" y="462"/>
+<use href="#m-rock_d" x="500" y="462"/>
+<use href="#m-rock_d" x="540" y="462"/>
+<use href="#m-rock_d" x="580" y="462"/>
+<use href="#m-rock_d" x="620" y="462"/>
+<use href="#m-rock_d" x="660" y="462"/>
+<use href="#m-rock_d" x="700" y="462"/>
+<use href="#m-rock_d" x="740" y="462"/>
+<use href="#m-rock_d" x="780" y="462"/>
+<use href="#m-rock_d" x="820" y="462"/>
+<use href="#m-rock_d" x="860" y="462"/>
+<use href="#m-plinth" x="640" y="192"/>
+<use href="#m-snow2" x="580" y="220"/>
+<use href="#m-snow" x="620" y="220"/>
+<use href="#m-snow" x="660" y="220"/>
+<use href="#m-rock_h" x="560" y="248"/>
+<use href="#m-rock_h" x="600" y="248"/>
+<use href="#m-rock_h" x="640" y="248"/>
+<use href="#m-rock_h" x="680" y="248"/>
+<use href="#m-rock_m" x="540" y="276"/>
+<use href="#m-rock_m" x="580" y="276"/>
+<use href="#m-rock_m" x="620" y="276"/>
+<use href="#m-rock_m" x="660" y="276"/>
+<use href="#m-rock_m" x="700" y="276"/>
+<use href="#m-snow" x="740" y="276"/>
+<use href="#m-leaf3" x="440" y="304"/>
+<use href="#m-snow2" x="520" y="304"/>
+<use href="#m-rock_m" x="560" y="304"/>
+<use href="#m-rock_m" x="600" y="304"/>
+<use href="#m-rock_m" x="640" y="304"/>
+<use href="#m-rock_m" x="680" y="304"/>
+<use href="#m-rock_m" x="720" y="304"/>
+<use href="#m-snow2" x="760" y="304"/>
+<use href="#m-leaf" x="420" y="332"/>
+<use href="#m-leaf" x="460" y="332"/>
+<use href="#m-rock_m" x="500" y="332"/>
+<use href="#m-rock_h" x="540" y="332"/>
+<use href="#m-rock_m" x="580" y="332"/>
+<use href="#m-rock_m" x="620" y="332"/>
+<use href="#m-rock_m" x="660" y="332"/>
+<use href="#m-rock_m" x="700" y="332"/>
+<use href="#m-rock_m" x="740" y="332"/>
+<use href="#m-rock_m" x="780" y="332"/>
+<use href="#m-rock_h" x="520" y="360"/>
+<use href="#m-rock_m" x="560" y="360"/>
+<use href="#m-rock_m" x="600" y="360"/>
+<use href="#m-rock_m" x="640" y="360"/>
+<use href="#m-rock_m" x="680" y="360"/>
+<use href="#m-rock_m" x="720" y="360"/>
+<use href="#m-rock_m" x="760" y="360"/>
+<use href="#m-rock_m" x="800" y="360"/>
+<use href="#m-rock_h" x="500" y="388"/>
+<use href="#m-rock_m" x="540" y="388"/>
+<use href="#m-rock_m" x="580" y="388"/>
+<use href="#m-rock_m" x="620" y="388"/>
+<use href="#m-rock_m" x="660" y="388"/>
+<use href="#m-rock_m" x="700" y="388"/>
+<use href="#m-rock_m" x="740" y="388"/>
+<use href="#m-rock_h" x="780" y="388"/>
+<use href="#m-rock_h" x="820" y="388"/>
+<use href="#m-leaf2" x="860" y="388"/>
+<use href="#m-rock_h" x="480" y="416"/>
+<use href="#m-rock_m" x="520" y="416"/>
+<use href="#m-rock_m" x="560" y="416"/>
+<use href="#m-rock_m" x="600" y="416"/>
+<use href="#m-rock_m" x="640" y="416"/>
+<use href="#m-rock_m" x="680" y="416"/>
+<use href="#m-rock_m" x="720" y="416"/>
+<use href="#m-rock_m" x="760" y="416"/>
+<use href="#m-rock_m" x="800" y="416"/>
+<use href="#m-rock_m" x="840" y="416"/>
+<use href="#m-rock_d" x="460" y="444"/>
+<use href="#m-rock_m" x="500" y="444"/>
+<use href="#m-rock_m" x="540" y="444"/>
+<use href="#m-rock_m" x="580" y="444"/>
+<use href="#m-rock_m" x="620" y="444"/>
+<use href="#m-rock_m" x="660" y="444"/>
+<use href="#m-rock_m" x="700" y="444"/>
+<use href="#m-rock_m" x="740" y="444"/>
+<use href="#m-rock_m" x="780" y="444"/>
+<use href="#m-rock_m" x="820" y="444"/>
+<use href="#m-trunk" x="860" y="444"/>
+<use href="#m-rock_m" x="440" y="472"/>
+<use href="#m-rock_m" x="480" y="472"/>
+<use href="#m-rock_m" x="520" y="472"/>
+<use href="#m-rock_m" x="560" y="472"/>
+<use href="#m-rock_m" x="600" y="472"/>
+<use href="#m-rock_m" x="640" y="472"/>
+<use href="#m-rock_m" x="680" y="472"/>
+<use href="#m-rock_m" x="720" y="472"/>
+<use href="#m-rock_m" x="760" y="472"/>
+<use href="#m-rock_m" x="800" y="472"/>
+<use href="#m-rock_m" x="840" y="472"/>
+<use href="#m-rock_m" x="880" y="472"/>
+<use href="#m-wall2" x="640" y="174"/>
+<use href="#m-plinth" x="620" y="202"/>
+<use href="#m-plinth" x="660" y="202"/>
+<use href="#m-snow" x="560" y="230"/>
+<use href="#m-snow2" x="600" y="230"/>
+<use href="#m-snow" x="640" y="230"/>
+<use href="#m-snow" x="680" y="230"/>
+<use href="#m-rock_m" x="540" y="258"/>
+<use href="#m-rock_m" x="580" y="258"/>
+<use href="#m-rock_m" x="620" y="258"/>
+<use href="#m-rock_m" x="660" y="258"/>
+<use href="#m-rock_m" x="700" y="258"/>
+<use href="#m-leaf3" x="440" y="286"/>
+<use href="#m-rock_d" x="560" y="286"/>
+<use href="#m-rock_d" x="600" y="286"/>
+<use href="#m-rock_d" x="640" y="286"/>
+<use href="#m-rock_d" x="680" y="286"/>
+<use href="#m-rock_d" x="720" y="286"/>
+<use href="#m-leaf2" x="420" y="314"/>
+<use href="#m-leaf2" x="460" y="314"/>
+<use href="#m-rock_h" x="540" y="314"/>
+<use href="#m-rock_d" x="580" y="314"/>
+<use href="#m-rock_d" x="620" y="314"/>
+<use href="#m-rock_d" x="660" y="314"/>
+<use href="#m-rock_d" x="700" y="314"/>
+<use href="#m-rock_d" x="740" y="314"/>
+<use href="#m-leaf2" x="440" y="342"/>
+<use href="#m-rock_m" x="520" y="342"/>
+<use href="#m-rock_d" x="560" y="342"/>
+<use href="#m-rock_d" x="600" y="342"/>
+<use href="#m-rock_d" x="640" y="342"/>
+<use href="#m-rock_d" x="680" y="342"/>
+<use href="#m-rock_d" x="720" y="342"/>
+<use href="#m-rock_m" x="760" y="342"/>
+<use href="#m-rock_h" x="500" y="370"/>
+<use href="#m-rock_d" x="540" y="370"/>
+<use href="#m-rock_d" x="580" y="370"/>
+<use href="#m-rock_d" x="620" y="370"/>
+<use href="#m-rock_d" x="660" y="370"/>
+<use href="#m-rock_d" x="700" y="370"/>
+<use href="#m-rock_d" x="740" y="370"/>
+<use href="#m-rock_h" x="780" y="370"/>
+<use href="#m-rock_m" x="480" y="398"/>
+<use href="#m-rock_d" x="520" y="398"/>
+<use href="#m-rock_d" x="560" y="398"/>
+<use href="#m-rock_d" x="600" y="398"/>
+<use href="#m-rock_d" x="640" y="398"/>
+<use href="#m-rock_d" x="680" y="398"/>
+<use href="#m-rock_d" x="720" y="398"/>
+<use href="#m-rock_d" x="760" y="398"/>
+<use href="#m-rock_m" x="800" y="398"/>
+<use href="#m-leaf" x="840" y="398"/>
+<use href="#m-leaf" x="880" y="398"/>
+<use href="#m-rock_m" x="500" y="426"/>
+<use href="#m-rock_d" x="540" y="426"/>
+<use href="#m-rock_d" x="580" y="426"/>
+<use href="#m-rock_d" x="620" y="426"/>
+<use href="#m-rock_d" x="660" y="426"/>
+<use href="#m-rock_d" x="700" y="426"/>
+<use href="#m-rock_d" x="740" y="426"/>
+<use href="#m-rock_d" x="780" y="426"/>
+<use href="#m-rock_d" x="820" y="426"/>
+<use href="#m-trunk" x="860" y="426"/>
+<use href="#m-rock_m" x="480" y="454"/>
+<use href="#m-rock_d" x="520" y="454"/>
+<use href="#m-rock_d" x="560" y="454"/>
+<use href="#m-rock_d" x="600" y="454"/>
+<use href="#m-rock_d" x="640" y="454"/>
+<use href="#m-rock_d" x="680" y="454"/>
+<use href="#m-rock_d" x="720" y="454"/>
+<use href="#m-rock_d" x="760" y="454"/>
+<use href="#m-rock_d" x="800" y="454"/>
+<use href="#m-rock_m" x="840" y="454"/>
+<use href="#m-rock_d" x="460" y="482"/>
+<use href="#m-rock_d" x="500" y="482"/>
+<use href="#m-rock_d" x="540" y="482"/>
+<use href="#m-rock_d" x="580" y="482"/>
+<use href="#m-rock_d" x="620" y="482"/>
+<use href="#m-rock_d" x="660" y="482"/>
+<use href="#m-rock_d" x="700" y="482"/>
+<use href="#m-rock_d" x="740" y="482"/>
+<use href="#m-rock_d" x="780" y="482"/>
+<use href="#m-rock_d" x="820" y="482"/>
+<use href="#m-rock_d" x="860" y="482"/>
+<use href="#m-wall2" x="640" y="156"/>
+<use href="#m-wall" x="620" y="184"/>
+<use href="#m-wall" x="660" y="184"/>
+<use href="#m-plinth" x="600" y="212"/>
+<use href="#m-plinth" x="640" y="212"/>
+<use href="#m-plinth" x="680" y="212"/>
+<use href="#m-snow" x="540" y="240"/>
+<use href="#m-snow" x="580" y="240"/>
+<use href="#m-snow2" x="620" y="240"/>
+<use href="#m-snow" x="660" y="240"/>
+<use href="#m-snow" x="700" y="240"/>
+<use href="#m-rock_h" x="560" y="268"/>
+<use href="#m-rock_h" x="600" y="268"/>
+<use href="#m-rock_h" x="640" y="268"/>
+<use href="#m-rock_h" x="680" y="268"/>
+<use href="#m-rock_h" x="720" y="268"/>
+<use href="#m-rock_m" x="580" y="296"/>
+<use href="#m-rock_m" x="620" y="296"/>
+<use href="#m-rock_m" x="660" y="296"/>
+<use href="#m-rock_m" x="700" y="296"/>
+<use href="#m-rock_m" x="740" y="296"/>
+<use href="#m-rock_m" x="560" y="324"/>
+<use href="#m-rock_m" x="600" y="324"/>
+<use href="#m-rock_m" x="640" y="324"/>
+<use href="#m-rock_m" x="680" y="324"/>
+<use href="#m-rock_m" x="720" y="324"/>
+<use href="#m-rock_h" x="760" y="324"/>
+<use href="#m-rock_h" x="540" y="352"/>
+<use href="#m-rock_m" x="580" y="352"/>
+<use href="#m-rock_m" x="620" y="352"/>
+<use href="#m-rock_m" x="660" y="352"/>
+<use href="#m-rock_m" x="700" y="352"/>
+<use href="#m-rock_h" x="740" y="352"/>
+<use href="#m-rock_h" x="520" y="380"/>
+<use href="#m-rock_m" x="560" y="380"/>
+<use href="#m-rock_m" x="600" y="380"/>
+<use href="#m-rock_m" x="640" y="380"/>
+<use href="#m-rock_m" x="680" y="380"/>
+<use href="#m-rock_m" x="720" y="380"/>
+<use href="#m-rock_h" x="760" y="380"/>
+<use href="#m-rock_m" x="800" y="380"/>
+<use href="#m-leaf2" x="840" y="380"/>
+<use href="#m-leaf2" x="880" y="380"/>
+<use href="#m-rock_m" x="500" y="408"/>
+<use href="#m-rock_h" x="540" y="408"/>
+<use href="#m-rock_m" x="580" y="408"/>
+<use href="#m-rock_m" x="620" y="408"/>
+<use href="#m-rock_m" x="660" y="408"/>
+<use href="#m-rock_m" x="700" y="408"/>
+<use href="#m-rock_m" x="740" y="408"/>
+<use href="#m-rock_h" x="780" y="408"/>
+<use href="#m-leaf2" x="820" y="408"/>
+<use href="#m-leaf2" x="860" y="408"/>
+<use href="#m-leaf2" x="900" y="408"/>
+<use href="#m-rock_h" x="520" y="436"/>
+<use href="#m-rock_m" x="560" y="436"/>
+<use href="#m-rock_m" x="600" y="436"/>
+<use href="#m-rock_m" x="640" y="436"/>
+<use href="#m-rock_m" x="680" y="436"/>
+<use href="#m-rock_m" x="720" y="436"/>
+<use href="#m-rock_m" x="760" y="436"/>
+<use href="#m-rock_m" x="800" y="436"/>
+<use href="#m-rock_m" x="500" y="464"/>
+<use href="#m-rock_m" x="540" y="464"/>
+<use href="#m-rock_m" x="580" y="464"/>
+<use href="#m-rock_m" x="620" y="464"/>
+<use href="#m-rock_m" x="660" y="464"/>
+<use href="#m-rock_m" x="700" y="464"/>
+<use href="#m-rock_m" x="740" y="464"/>
+<use href="#m-rock_m" x="780" y="464"/>
+<use href="#m-rock_d" x="820" y="464"/>
+<use href="#m-rock_m" x="480" y="492"/>
+<use href="#m-rock_m" x="520" y="492"/>
+<use href="#m-rock_m" x="560" y="492"/>
+<use href="#m-rock_m" x="600" y="492"/>
+<use href="#m-rock_m" x="640" y="492"/>
+<use href="#m-rock_m" x="680" y="492"/>
+<use href="#m-rock_m" x="720" y="492"/>
+<use href="#m-rock_m" x="760" y="492"/>
+<use href="#m-rock_m" x="800" y="492"/>
+<use href="#m-rock_m" x="840" y="492"/>
+<use href="#m-slate2" x="640" y="138"/>
+<use href="#m-wall" x="620" y="166"/>
+<use href="#m-wall" x="660" y="166"/>
+<use href="#m-wall2" x="600" y="194"/>
+<use href="#m-wall2" x="640" y="194"/>
+<use href="#m-wall2" x="680" y="194"/>
+<use href="#m-wooddark" x="540" y="222"/>
+<use href="#m-plinth" x="580" y="222"/>
+<use href="#m-plinth" x="620" y="222"/>
+<use href="#m-plinth" x="660" y="222"/>
+<use href="#m-plinth" x="700" y="222"/>
+<use href="#m-snow" x="560" y="250"/>
+<use href="#m-snow" x="600" y="250"/>
+<use href="#m-snow2" x="640" y="250"/>
+<use href="#m-snow" x="680" y="250"/>
+<use href="#m-snow" x="720" y="250"/>
+<use href="#m-rock_m" x="580" y="278"/>
+<use href="#m-rock_m" x="620" y="278"/>
+<use href="#m-rock_m" x="660" y="278"/>
+<use href="#m-rock_m" x="700" y="278"/>
+<use href="#m-rock_m" x="740" y="278"/>
+<use href="#m-rock_m" x="560" y="306"/>
+<use href="#m-rock_d" x="600" y="306"/>
+<use href="#m-rock_d" x="640" y="306"/>
+<use href="#m-rock_d" x="680" y="306"/>
+<use href="#m-rock_d" x="720" y="306"/>
+<use href="#m-rock_h" x="540" y="334"/>
+<use href="#m-rock_d" x="580" y="334"/>
+<use href="#m-rock_d" x="620" y="334"/>
+<use href="#m-rock_d" x="660" y="334"/>
+<use href="#m-rock_d" x="700" y="334"/>
+<use href="#m-rock_h" x="740" y="334"/>
+<use href="#m-rock_m" x="520" y="362"/>
+<use href="#m-rock_m" x="560" y="362"/>
+<use href="#m-rock_d" x="600" y="362"/>
+<use href="#m-rock_d" x="640" y="362"/>
+<use href="#m-rock_d" x="680" y="362"/>
+<use href="#m-rock_m" x="720" y="362"/>
+<use href="#m-rock_m" x="760" y="362"/>
+<use href="#m-rock_m" x="540" y="390"/>
+<use href="#m-rock_d" x="580" y="390"/>
+<use href="#m-rock_d" x="620" y="390"/>
+<use href="#m-rock_d" x="660" y="390"/>
+<use href="#m-rock_d" x="700" y="390"/>
+<use href="#m-rock_d" x="740" y="390"/>
+<use href="#m-rock_m" x="780" y="390"/>
+<use href="#m-leaf3" x="860" y="390"/>
+<use href="#m-rock_h" x="520" y="418"/>
+<use href="#m-rock_m" x="560" y="418"/>
+<use href="#m-rock_d" x="600" y="418"/>
+<use href="#m-rock_d" x="640" y="418"/>
+<use href="#m-rock_d" x="680" y="418"/>
+<use href="#m-rock_d" x="720" y="418"/>
+<use href="#m-rock_m" x="760" y="418"/>
+<use href="#m-leaf" x="840" y="418"/>
+<use href="#m-leaf" x="880" y="418"/>
+<use href="#m-rock_d" x="500" y="446"/>
+<use href="#m-rock_m" x="540" y="446"/>
+<use href="#m-rock_d" x="580" y="446"/>
+<use href="#m-rock_d" x="620" y="446"/>
+<use href="#m-rock_d" x="660" y="446"/>
+<use href="#m-rock_d" x="700" y="446"/>
+<use href="#m-rock_d" x="740" y="446"/>
+<use href="#m-rock_m" x="780" y="446"/>
+<use href="#m-rock_m" x="480" y="474"/>
+<use href="#m-rock_d" x="520" y="474"/>
+<use href="#m-rock_d" x="560" y="474"/>
+<use href="#m-rock_d" x="600" y="474"/>
+<use href="#m-rock_d" x="640" y="474"/>
+<use href="#m-rock_d" x="680" y="474"/>
+<use href="#m-rock_d" x="720" y="474"/>
+<use href="#m-rock_d" x="760" y="474"/>
+<use href="#m-rock_d" x="800" y="474"/>
+<use href="#m-rock_d" x="500" y="502"/>
+<use href="#m-rock_d" x="540" y="502"/>
+<use href="#m-rock_d" x="580" y="502"/>
+<use href="#m-rock_d" x="620" y="502"/>
+<use href="#m-rock_d" x="660" y="502"/>
+<use href="#m-rock_d" x="700" y="502"/>
+<use href="#m-rock_d" x="740" y="502"/>
+<use href="#m-rock_d" x="780" y="502"/>
+<use href="#m-rock_d" x="820" y="502"/>
+<use href="#m-slate" x="620" y="148"/>
+<use href="#m-slate" x="660" y="148"/>
+<use href="#m-wall2" x="600" y="176"/>
+<use href="#m-wall2" x="640" y="176"/>
+<use href="#m-wall2" x="680" y="176"/>
+<use href="#m-wooddark" x="540" y="204"/>
+<use href="#m-wall" x="580" y="204"/>
+<use href="#m-wall" x="620" y="204"/>
+<use href="#m-wall" x="660" y="204"/>
+<use href="#m-wall" x="700" y="204"/>
+<use href="#m-plinth" x="560" y="232"/>
+<use href="#m-plinth" x="600" y="232"/>
+<use href="#m-plinth" x="640" y="232"/>
+<use href="#m-plinth" x="680" y="232"/>
+<use href="#m-plinth" x="720" y="232"/>
+<use href="#m-snow" x="580" y="260"/>
+<use href="#m-snow" x="620" y="260"/>
+<use href="#m-snow2" x="660" y="260"/>
+<use href="#m-snow" x="700" y="260"/>
+<use href="#m-snow" x="740" y="260"/>
+<use href="#m-snow2" x="560" y="288"/>
+<use href="#m-rock_h" x="600" y="288"/>
+<use href="#m-rock_h" x="640" y="288"/>
+<use href="#m-rock_h" x="680" y="288"/>
+<use href="#m-rock_h" x="720" y="288"/>
+<use href="#m-rock_h" x="580" y="316"/>
+<use href="#m-rock_m" x="620" y="316"/>
+<use href="#m-rock_m" x="660" y="316"/>
+<use href="#m-rock_m" x="700" y="316"/>
+<use href="#m-snow2" x="560" y="344"/>
+<use href="#m-rock_h" x="600" y="344"/>
+<use href="#m-rock_m" x="640" y="344"/>
+<use href="#m-rock_m" x="680" y="344"/>
+<use href="#m-snow2" x="720" y="344"/>
+<use href="#m-rock_h" x="580" y="372"/>
+<use href="#m-rock_h" x="620" y="372"/>
+<use href="#m-rock_m" x="660" y="372"/>
+<use href="#m-rock_m" x="700" y="372"/>
+<use href="#m-rock_h" x="740" y="372"/>
+<use href="#m-leafsnow" x="860" y="372"/>
+<use href="#m-rock_h" x="560" y="400"/>
+<use href="#m-rock_m" x="600" y="400"/>
+<use href="#m-rock_m" x="640" y="400"/>
+<use href="#m-rock_m" x="680" y="400"/>
+<use href="#m-rock_h" x="720" y="400"/>
+<use href="#m-rock_h" x="760" y="400"/>
+<use href="#m-leaf2" x="840" y="400"/>
+<use href="#m-leaf2" x="880" y="400"/>
+<use href="#m-rock_m" x="540" y="428"/>
+<use href="#m-rock_h" x="580" y="428"/>
+<use href="#m-rock_m" x="620" y="428"/>
+<use href="#m-rock_m" x="660" y="428"/>
+<use href="#m-rock_h" x="700" y="428"/>
+<use href="#m-rock_h" x="740" y="428"/>
+<use href="#m-rock_m" x="780" y="428"/>
+<use href="#m-leaf2" x="860" y="428"/>
+<use href="#m-rock_m" x="520" y="456"/>
+<use href="#m-rock_h" x="560" y="456"/>
+<use href="#m-rock_h" x="600" y="456"/>
+<use href="#m-rock_m" x="640" y="456"/>
+<use href="#m-rock_m" x="680" y="456"/>
+<use href="#m-rock_h" x="720" y="456"/>
+<use href="#m-rock_m" x="760" y="456"/>
+<use href="#m-rock_m" x="800" y="456"/>
+<use href="#m-rock_d" x="500" y="484"/>
+<use href="#m-rock_d" x="540" y="484"/>
+<use href="#m-rock_m" x="580" y="484"/>
+<use href="#m-rock_m" x="620" y="484"/>
+<use href="#m-rock_m" x="660" y="484"/>
+<use href="#m-rock_m" x="700" y="484"/>
+<use href="#m-rock_m" x="740" y="484"/>
+<use href="#m-rock_m" x="780" y="484"/>
+<use href="#m-rock_d" x="820" y="484"/>
+<use href="#m-rock_m" x="520" y="512"/>
+<use href="#m-rock_m" x="560" y="512"/>
+<use href="#m-rock_m" x="600" y="512"/>
+<use href="#m-rock_m" x="640" y="512"/>
+<use href="#m-rock_m" x="680" y="512"/>
+<use href="#m-rock_m" x="720" y="512"/>
+<use href="#m-rock_m" x="760" y="512"/>
+<use href="#m-rock_m" x="800" y="512"/>
+<use href="#m-dome" x="620" y="130"/>
+<use href="#m-dome" x="660" y="130"/>
+<use href="#m-slate2" x="600" y="158"/>
+<use href="#m-slate2" x="640" y="158"/>
+<use href="#m-slate2" x="680" y="158"/>
+<use href="#m-lamp" x="540" y="186"/>
+<use href="#m-wall" x="580" y="186"/>
+<use href="#m-wall" x="620" y="186"/>
+<use href="#m-wall" x="660" y="186"/>
+<use href="#m-wall" x="700" y="186"/>
+<use href="#m-wall2" x="560" y="214"/>
+<use href="#m-wall2" x="600" y="214"/>
+<use href="#m-wall2" x="640" y="214"/>
+<use href="#m-wall2" x="680" y="214"/>
+<use href="#m-wall2" x="720" y="214"/>
+<use href="#m-plinth" x="580" y="242"/>
+<use href="#m-plinth" x="620" y="242"/>
+<use href="#m-plinth" x="660" y="242"/>
+<use href="#m-plinth" x="700" y="242"/>
+<use href="#m-snow" x="600" y="270"/>
+<use href="#m-snow" x="640" y="270"/>
+<use href="#m-snow2" x="680" y="270"/>
+<use href="#m-snow" x="720" y="270"/>
+<use href="#m-snow2" x="580" y="298"/>
+<use href="#m-rock_m" x="620" y="298"/>
+<use href="#m-rock_m" x="660" y="298"/>
+<use href="#m-rock_m" x="700" y="298"/>
+<use href="#m-rock_h" x="600" y="326"/>
+<use href="#m-rock_d" x="640" y="326"/>
+<use href="#m-rock_d" x="680" y="326"/>
+<use href="#m-rock_h" x="580" y="354"/>
+<use href="#m-rock_h" x="620" y="354"/>
+<use href="#m-rock_d" x="660" y="354"/>
+<use href="#m-rock_m" x="700" y="354"/>
+<use href="#m-rock_h" x="740" y="354"/>
+<use href="#m-rock_m" x="600" y="382"/>
+<use href="#m-rock_m" x="640" y="382"/>
+<use href="#m-rock_m" x="680" y="382"/>
+<use href="#m-rock_h" x="720" y="382"/>
+<use href="#m-rock_m" x="580" y="410"/>
+<use href="#m-rock_m" x="620" y="410"/>
+<use href="#m-rock_m" x="660" y="410"/>
+<use href="#m-rock_m" x="700" y="410"/>
+<use href="#m-rock_m" x="740" y="410"/>
+<use href="#m-rock_m" x="560" y="438"/>
+<use href="#m-rock_m" x="600" y="438"/>
+<use href="#m-rock_m" x="640" y="438"/>
+<use href="#m-rock_m" x="680" y="438"/>
+<use href="#m-rock_m" x="720" y="438"/>
+<use href="#m-rock_d" x="580" y="466"/>
+<use href="#m-rock_m" x="620" y="466"/>
+<use href="#m-rock_m" x="660" y="466"/>
+<use href="#m-rock_m" x="700" y="466"/>
+<use href="#m-rock_m" x="740" y="466"/>
+<use href="#m-rock_d" x="780" y="466"/>
+<use href="#m-rock_m" x="560" y="494"/>
+<use href="#m-rock_d" x="600" y="494"/>
+<use href="#m-rock_d" x="640" y="494"/>
+<use href="#m-rock_d" x="680" y="494"/>
+<use href="#m-rock_d" x="720" y="494"/>
+<use href="#m-rock_m" x="760" y="494"/>
+<use href="#m-rock_d" x="540" y="522"/>
+<use href="#m-rock_d" x="580" y="522"/>
+<use href="#m-rock_d" x="620" y="522"/>
+<use href="#m-rock_d" x="660" y="522"/>
+<use href="#m-rock_d" x="700" y="522"/>
+<use href="#m-rock_d" x="740" y="522"/>
+<use href="#m-rock_d" x="780" y="522"/>
+<use href="#m-dome2" x="620" y="112"/>
+<use href="#m-dome2" x="660" y="112"/>
+<use href="#m-dome2" x="600" y="140"/>
+<use href="#m-dome2" x="640" y="140"/>
+<use href="#m-dome2" x="680" y="140"/>
+<use href="#m-slate" x="540" y="168"/>
+<use href="#m-slate" x="580" y="168"/>
+<use href="#m-slate" x="620" y="168"/>
+<use href="#m-slate" x="660" y="168"/>
+<use href="#m-slate" x="700" y="168"/>
+<use href="#m-wall2" x="560" y="196"/>
+<use href="#m-wall2" x="600" y="196"/>
+<use href="#m-wall2" x="640" y="196"/>
+<use href="#m-wall2" x="680" y="196"/>
+<use href="#m-wall2" x="720" y="196"/>
+<use href="#m-window" x="580" y="224"/>
+<use href="#m-wall" x="620" y="224"/>
+<use href="#m-wall" x="660" y="224"/>
+<use href="#m-window" x="700" y="224"/>
+<use href="#m-door" x="600" y="252"/>
+<use href="#m-plinth" x="640" y="252"/>
+<use href="#m-plinth" x="680" y="252"/>
+<use href="#m-snow" x="620" y="280"/>
+<use href="#m-snow" x="660" y="280"/>
+<use href="#m-snow2" x="700" y="280"/>
+<use href="#m-wooddark" x="600" y="308"/>
+<use href="#m-rock_h" x="640" y="308"/>
+<use href="#m-rock_h" x="680" y="308"/>
+<use href="#m-rock_m" x="660" y="336"/>
+<use href="#m-snow" x="700" y="336"/>
+<use href="#m-leaf2" x="740" y="336"/>
+<use href="#m-rock_h" x="600" y="364"/>
+<use href="#m-rock_h" x="640" y="364"/>
+<use href="#m-rock_h" x="680" y="364"/>
+<use href="#m-rock_m" x="620" y="392"/>
+<use href="#m-rock_m" x="660" y="392"/>
+<use href="#m-rock_m" x="700" y="392"/>
+<use href="#m-trunk" x="740" y="392"/>
+<use href="#m-rock_m" x="640" y="420"/>
+<use href="#m-rock_m" x="680" y="420"/>
+<use href="#m-rock_h" x="620" y="448"/>
+<use href="#m-rock_h" x="660" y="448"/>
+<use href="#m-rock_h" x="700" y="448"/>
+<use href="#m-rock_h" x="740" y="448"/>
+<use href="#m-rock_m" x="600" y="476"/>
+<use href="#m-rock_m" x="640" y="476"/>
+<use href="#m-rock_m" x="680" y="476"/>
+<use href="#m-rock_m" x="720" y="476"/>
+<use href="#m-rock_d" x="620" y="504"/>
+<use href="#m-rock_m" x="660" y="504"/>
+<use href="#m-rock_d" x="700" y="504"/>
+<use href="#m-rock_m" x="560" y="532"/>
+<use href="#m-rock_m" x="600" y="532"/>
+<use href="#m-rock_m" x="640" y="532"/>
+<use href="#m-rock_m" x="680" y="532"/>
+<use href="#m-rock_m" x="720" y="532"/>
+<use href="#m-rock_m" x="760" y="532"/>
+<use href="#m-dome" x="600" y="122"/>
+<use href="#m-dome" x="640" y="122"/>
+<use href="#m-dome" x="680" y="122"/>
+<use href="#m-dome" x="580" y="150"/>
+<use href="#m-dome" x="620" y="150"/>
+<use href="#m-dome" x="660" y="150"/>
+<use href="#m-dome" x="700" y="150"/>
+<use href="#m-slate2" x="560" y="178"/>
+<use href="#m-slate2" x="600" y="178"/>
+<use href="#m-slate2" x="640" y="178"/>
+<use href="#m-slate2" x="680" y="178"/>
+<use href="#m-slate2" x="720" y="178"/>
+<use href="#m-wall" x="580" y="206"/>
+<use href="#m-wall" x="620" y="206"/>
+<use href="#m-wall" x="660" y="206"/>
+<use href="#m-wall" x="700" y="206"/>
+<use href="#m-window" x="600" y="234"/>
+<use href="#m-wall2" x="640" y="234"/>
+<use href="#m-wall2" x="680" y="234"/>
+<use href="#m-plinth" x="620" y="262"/>
+<use href="#m-plinth" x="660" y="262"/>
+<use href="#m-wooddark" x="600" y="290"/>
+<use href="#m-snow" x="640" y="290"/>
+<use href="#m-snow" x="680" y="290"/>
+<use href="#m-rock_m" x="660" y="318"/>
+<use href="#m-rock_d" x="700" y="318"/>
+<use href="#m-leaf" x="720" y="346"/>
+<use href="#m-leaf" x="760" y="346"/>
+<use href="#m-rock_d" x="660" y="374"/>
+<use href="#m-rock_d" x="700" y="374"/>
+<use href="#m-trunk" x="740" y="374"/>
+<use href="#m-rock_d" x="660" y="430"/>
+<use href="#m-rock_d" x="700" y="430"/>
+<use href="#m-rock_d" x="660" y="486"/>
+<use href="#m-rock_d" x="700" y="486"/>
+<use href="#m-rock_d" x="660" y="542"/>
+<use href="#m-rock_d" x="700" y="542"/>
+<use href="#m-dome2" x="600" y="104"/>
+<use href="#m-dome2" x="640" y="104"/>
+<use href="#m-dome2" x="680" y="104"/>
+<use href="#m-dome2" x="580" y="132"/>
+<use href="#m-dome2" x="620" y="132"/>
+<use href="#m-dome2" x="660" y="132"/>
+<use href="#m-dome2" x="700" y="132"/>
+<use href="#m-dome2" x="600" y="160"/>
+<use href="#m-dome2" x="640" y="160"/>
+<use href="#m-dome2" x="680" y="160"/>
+<use href="#m-slate" x="580" y="188"/>
+<use href="#m-slate" x="620" y="188"/>
+<use href="#m-slate" x="660" y="188"/>
+<use href="#m-slate" x="700" y="188"/>
+<use href="#m-lamp" x="600" y="216"/>
+<use href="#m-wall2" x="640" y="216"/>
+<use href="#m-window" x="680" y="216"/>
+<use href="#m-window" x="620" y="244"/>
+<use href="#m-window" x="660" y="244"/>
+<use href="#m-lamp" x="600" y="272"/>
+<use href="#m-plinth" x="640" y="272"/>
+<use href="#m-pathA" x="660" y="300"/>
+<use href="#m-pathA" x="700" y="300"/>
+<use href="#m-leaf2" x="720" y="328"/>
+<use href="#m-leaf2" x="760" y="328"/>
+<use href="#m-rock_m" x="660" y="356"/>
+<use href="#m-leaf2" x="700" y="356"/>
+<use href="#m-leaf2" x="740" y="356"/>
+<use href="#m-leaf2" x="780" y="356"/>
+<use href="#m-rock_m" x="660" y="412"/>
+<use href="#m-rock_m" x="700" y="412"/>
+<use href="#m-rock_m" x="660" y="468"/>
+<use href="#m-rock_m" x="700" y="468"/>
+<use href="#m-rock_m" x="660" y="524"/>
+<use href="#m-rock_m" x="700" y="524"/>
+<use href="#m-dome" x="620" y="114"/>
+<use href="#m-dome" x="660" y="114"/>
+<use href="#m-dome" x="600" y="142"/>
+<use href="#m-dome" x="640" y="142"/>
+<use href="#m-dome" x="680" y="142"/>
+<use href="#m-dome" x="580" y="170"/>
+<use href="#m-dome" x="620" y="170"/>
+<use href="#m-dome" x="660" y="170"/>
+<use href="#m-dome" x="700" y="170"/>
+<use href="#m-slate2" x="600" y="198"/>
+<use href="#m-slate2" x="640" y="198"/>
+<use href="#m-slate2" x="680" y="198"/>
+<use href="#m-wall" x="620" y="226"/>
+<use href="#m-wall" x="660" y="226"/>
+<use href="#m-slate" x="600" y="254"/>
+<use href="#m-wall2" x="640" y="254"/>
+<use href="#m-pathA" x="660" y="338"/>
+<use href="#m-pathA" x="700" y="338"/>
+<use href="#m-leaf3" x="740" y="338"/>
+<use href="#m-leaf" x="720" y="366"/>
+<use href="#m-leaf" x="760" y="366"/>
+<use href="#m-rock_d" x="660" y="394"/>
+<use href="#m-rock_d" x="700" y="394"/>
+<use href="#m-rock_d" x="660" y="450"/>
+<use href="#m-rock_d" x="700" y="450"/>
+<use href="#m-rock_d" x="660" y="506"/>
+<use href="#m-rock_d" x="700" y="506"/>
+<use href="#m-rock_d" x="660" y="562"/>
+<use href="#m-rock_d" x="700" y="562"/>
+<use href="#m-dome2" x="620" y="96"/>
+<use href="#m-dome2" x="660" y="96"/>
+<use href="#m-dome2" x="600" y="124"/>
+<use href="#m-dome2" x="640" y="124"/>
+<use href="#m-dome2" x="680" y="124"/>
+<use href="#m-dome2" x="580" y="152"/>
+<use href="#m-dome2" x="620" y="152"/>
+<use href="#m-dome2" x="660" y="152"/>
+<use href="#m-dome2" x="700" y="152"/>
+<use href="#m-dome2" x="600" y="180"/>
+<use href="#m-dome2" x="640" y="180"/>
+<use href="#m-dome2" x="680" y="180"/>
+<use href="#m-slate" x="620" y="208"/>
+<use href="#m-slate" x="660" y="208"/>
+<use href="#m-wall2" x="640" y="236"/>
+<use href="#m-leafsnow" x="740" y="320"/>
+<use href="#m-leaf2" x="720" y="348"/>
+<use href="#m-leaf2" x="760" y="348"/>
+<use href="#m-pathA" x="660" y="376"/>
+<use href="#m-pathA" x="700" y="376"/>
+<use href="#m-leaf2" x="740" y="376"/>
+<use href="#m-rock_m" x="660" y="432"/>
+<use href="#m-rock_m" x="700" y="432"/>
+<use href="#m-rock_m" x="660" y="488"/>
+<use href="#m-rock_m" x="700" y="488"/>
+<use href="#m-rock_m" x="660" y="544"/>
+<use href="#m-rock_m" x="700" y="544"/>
+<use href="#m-dome" x="640" y="106"/>
+<use href="#m-dome" x="620" y="134"/>
+<use href="#m-dome" x="660" y="134"/>
+<use href="#m-dome" x="600" y="162"/>
+<use href="#m-dome" x="640" y="162"/>
+<use href="#m-dome" x="680" y="162"/>
+<use href="#m-dome" x="620" y="190"/>
+<use href="#m-dome" x="660" y="190"/>
+<use href="#m-slate2" x="640" y="218"/>
+<use href="#m-wooddark" x="700" y="358"/>
+<use href="#m-pathA" x="660" y="414"/>
+<use href="#m-pathA" x="700" y="414"/>
+<use href="#m-rock_d" x="660" y="470"/>
+<use href="#m-rock_d" x="700" y="470"/>
+<use href="#m-rock_d" x="660" y="526"/>
+<use href="#m-rock_d" x="700" y="526"/>
+<use href="#m-rock_d" x="660" y="582"/>
+<use href="#m-rock_d" x="700" y="582"/>
+<use href="#m-lamp" x="640" y="88"/>
+<use href="#m-dome2" x="620" y="116"/>
+<use href="#m-dome2" x="660" y="116"/>
+<use href="#m-dome2" x="600" y="144"/>
+<use href="#m-slit" x="640" y="144"/>
+<use href="#m-dome2" x="680" y="144"/>
+<use href="#m-dome2" x="620" y="172"/>
+<use href="#m-dome2" x="660" y="172"/>
+<use href="#m-wooddark" x="700" y="340"/>
+<use href="#m-pathA" x="660" y="452"/>
+<use href="#m-pathA" x="700" y="452"/>
+<use href="#m-rock_m" x="660" y="508"/>
+<use href="#m-rock_m" x="700" y="508"/>
+<use href="#m-rock_m" x="660" y="564"/>
+<use href="#m-rock_m" x="700" y="564"/>
+<use href="#m-rock_m" x="640" y="592"/>
+<use href="#m-rock_m" x="680" y="592"/>
+<use href="#m-lamp" x="700" y="322"/>
+<use href="#m-pathA" x="660" y="490"/>
+<use href="#m-pathA" x="700" y="490"/>
+<use href="#m-rock_d" x="660" y="546"/>
+<use href="#m-rock_d" x="700" y="546"/>
+<use href="#m-rock_d" x="640" y="574"/>
+<use href="#m-rock_d" x="680" y="574"/>
+<use href="#m-rock_d" x="660" y="602"/>
+<use href="#m-rock_d" x="700" y="602"/>
+<use href="#m-tube" x="680" y="164"/>
+<use href="#m-slate" x="700" y="304"/>
+<use href="#m-pathA" x="660" y="528"/>
+<use href="#m-pathA" x="700" y="528"/>
+<use href="#m-rock_m" x="640" y="556"/>
+<use href="#m-rock_m" x="680" y="556"/>
+<use href="#m-rock_m" x="660" y="584"/>
+<use href="#m-rock_m" x="700" y="584"/>
+<use href="#m-rock_m" x="680" y="612"/>
+<use href="#m-rock_d" x="680" y="594"/>
+<use href="#m-rock_d" x="660" y="622"/>
+<use href="#m-brass" x="700" y="156"/>
+<use href="#m-tube" x="720" y="148"/>
+<use href="#m-tube" x="740" y="140"/>
+<use href="#m-brass" x="760" y="132"/>
+<use href="#m-lens" x="780" y="124"/>
+</g>
+<rect x="0" y="584" width="160" height="136" fill="#2f5b81"/>
+<rect x="0" y="584" width="160" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="37" y="571" width="86" height="13" fill="#39688f"/>
+<rect x="37" y="571" width="86" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="140" y="568" width="140" height="152" fill="#2f5b81"/>
+<rect x="140" y="568" width="140" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="172" y="555" width="75" height="13" fill="#39688f"/>
+<rect x="172" y="555" width="75" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="260" y="592" width="160" height="128" fill="#2f5b81"/>
+<rect x="260" y="592" width="160" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="297" y="579" width="86" height="13" fill="#39688f"/>
+<rect x="297" y="579" width="86" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="400" y="572" width="150" height="148" fill="#2f5b81"/>
+<rect x="400" y="572" width="150" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="434" y="559" width="81" height="13" fill="#39688f"/>
+<rect x="434" y="559" width="81" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="530" y="594" width="170" height="126" fill="#2f5b81"/>
+<rect x="530" y="594" width="170" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="569" y="581" width="91" height="13" fill="#39688f"/>
+<rect x="569" y="581" width="91" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="680" y="564" width="160" height="156" fill="#2f5b81"/>
+<rect x="680" y="564" width="160" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="717" y="551" width="86" height="13" fill="#39688f"/>
+<rect x="717" y="551" width="86" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="820" y="588" width="170" height="132" fill="#2f5b81"/>
+<rect x="820" y="588" width="170" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="859" y="575" width="91" height="13" fill="#39688f"/>
+<rect x="859" y="575" width="91" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="970" y="570" width="160" height="150" fill="#2f5b81"/>
+<rect x="970" y="570" width="160" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="1007" y="557" width="86" height="13" fill="#39688f"/>
+<rect x="1007" y="557" width="86" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="1110" y="592" width="150" height="128" fill="#2f5b81"/>
+<rect x="1110" y="592" width="150" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="1144" y="579" width="81" height="13" fill="#39688f"/>
+<rect x="1144" y="579" width="81" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="1240" y="576" width="40" height="144" fill="#2f5b81"/>
+<rect x="1240" y="576" width="40" height="7" fill="#618db0" fill-opacity="0.6"/>
+<rect x="1249" y="563" width="21" height="13" fill="#39688f"/>
+<rect x="1249" y="563" width="21" height="5" fill="#618db0" fill-opacity="0.45"/>
+<rect x="0" y="614" width="180" height="106" fill="#274e74"/>
+<rect x="0" y="614" width="180" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="41" y="601" width="97" height="13" fill="#305c82"/>
+<rect x="41" y="601" width="97" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="160" y="598" width="150" height="122" fill="#274e74"/>
+<rect x="160" y="598" width="150" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="194" y="585" width="81" height="13" fill="#305c82"/>
+<rect x="194" y="585" width="81" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="290" y="620" width="170" height="100" fill="#274e74"/>
+<rect x="290" y="620" width="170" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="329" y="607" width="91" height="13" fill="#305c82"/>
+<rect x="329" y="607" width="91" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="440" y="602" width="160" height="118" fill="#274e74"/>
+<rect x="440" y="602" width="160" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="477" y="589" width="86" height="13" fill="#305c82"/>
+<rect x="477" y="589" width="86" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="580" y="624" width="190" height="96" fill="#274e74"/>
+<rect x="580" y="624" width="190" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="624" y="611" width="102" height="13" fill="#305c82"/>
+<rect x="624" y="611" width="102" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="750" y="598" width="160" height="122" fill="#274e74"/>
+<rect x="750" y="598" width="160" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="787" y="585" width="86" height="13" fill="#305c82"/>
+<rect x="787" y="585" width="86" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="890" y="620" width="180" height="100" fill="#274e74"/>
+<rect x="890" y="620" width="180" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="931" y="607" width="97" height="13" fill="#305c82"/>
+<rect x="931" y="607" width="97" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="1050" y="600" width="140" height="120" fill="#274e74"/>
+<rect x="1050" y="600" width="140" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="1082" y="587" width="75" height="13" fill="#305c82"/>
+<rect x="1082" y="587" width="75" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="1170" y="618" width="120" height="102" fill="#274e74"/>
+<rect x="1170" y="618" width="120" height="7" fill="#5582a7" fill-opacity="0.6"/>
+<rect x="1198" y="605" width="64" height="13" fill="#305c82"/>
+<rect x="1198" y="605" width="64" height="5" fill="#5582a7" fill-opacity="0.45"/>
+<rect x="0" y="646" width="200" height="74" fill="#1f4367"/>
+<rect x="0" y="646" width="200" height="7" fill="#49759a" fill-opacity="0.6"/>
+<rect x="46" y="633" width="108" height="13" fill="#274e74"/>
+<rect x="46" y="633" width="108" height="5" fill="#49759a" fill-opacity="0.45"/>
+<rect x="180" y="630" width="170" height="90" fill="#1f4367"/>
+<rect x="180" y="630" width="170" height="7" fill="#49759a" fill-opacity="0.6"/>
+<rect x="219" y="617" width="91" height="13" fill="#274e74"/>
+<rect x="219" y="617" width="91" height="5" fill="#49759a" fill-opacity="0.45"/>
+<rect x="330" y="652" width="180" height="68" fill="#1f4367"/>
+<rect x="330" y="652" width="180" height="7" fill="#49759a" fill-opacity="0.6"/>
+<rect x="371" y="639" width="97" height="13" fill="#274e74"/>
+<rect x="371" y="639" width="97" height="5" fill="#49759a" fill-opacity="0.45"/>
+<rect x="490" y="632" width="170" height="88" fill="#1f4367"/>
+<rect x="490" y="632" width="170" height="7" fill="#49759a" fill-opacity="0.6"/>
+<rect x="529" y="619" width="91" height="13" fill="#274e74"/>
+<rect x="529" y="619" width="91" height="5" fill="#49759a" fill-opacity="0.45"/>
+<rect x="640" y="656" width="200" height="64" fill="#1f4367"/>
+<rect x="640" y="656" width="200" height="7" fill="#49759a" fill-opacity="0.6"/>
+<rect x="686" y="643" width="108" height="13" fill="#274e74"/>
+<rect x="686" y="643" width="108" height="5" fill="#49759a" fill-opacity="0.45"/>
+<rect x="820" y="630" width="170" height="90" fill="#1f4367"/>
+<rect x="820" y="630" width="170" height="7" fill="#49759a" fill-opacity="0.6"/>
+<rect x="859" y="617" width="91" height="13" fill="#274e74"/>
+<rect x="859" y="617" width="91" height="5" fill="#49759a" fill-opacity="0.45"/>
+<rect x="970" y="654" width="190" height="66" fill="#1f4367"/>
+<rect x="970" y="654" width="190" height="7" fill="#49759a" fill-opacity="0.6"/>
+<rect x="1014" y="641" width="102" height="13" fill="#274e74"/>
+<rect x="1014" y="641" width="102" height="5" fill="#49759a" fill-opacity="0.45"/>
+<rect x="1140" y="632" width="150" height="88" fill="#1f4367"/>
+<rect x="1140" y="632" width="150" height="7" fill="#49759a" fill-opacity="0.6"/>
+<rect x="1174" y="619" width="81" height="13" fill="#274e74"/>
+<rect x="1174" y="619" width="81" height="5" fill="#49759a" fill-opacity="0.45"/>
+<rect x="0" y="678" width="260" height="42" fill="#183855"/>
+<rect x="0" y="678" width="260" height="7" fill="#3f6b90" fill-opacity="0.6"/>
+<rect x="60" y="665" width="140" height="13" fill="#1f4367"/>
+<rect x="60" y="665" width="140" height="5" fill="#3f6b90" fill-opacity="0.45"/>
+<rect x="240" y="660" width="200" height="60" fill="#183855"/>
+<rect x="240" y="660" width="200" height="7" fill="#3f6b90" fill-opacity="0.6"/>
+<rect x="286" y="647" width="108" height="13" fill="#1f4367"/>
+<rect x="286" y="647" width="108" height="5" fill="#3f6b90" fill-opacity="0.45"/>
+<rect x="420" y="684" width="220" height="36" fill="#183855"/>
+<rect x="420" y="684" width="220" height="7" fill="#3f6b90" fill-opacity="0.6"/>
+<rect x="471" y="671" width="118" height="13" fill="#1f4367"/>
+<rect x="471" y="671" width="118" height="5" fill="#3f6b90" fill-opacity="0.45"/>
+<rect x="620" y="662" width="200" height="58" fill="#183855"/>
+<rect x="620" y="662" width="200" height="7" fill="#3f6b90" fill-opacity="0.6"/>
+<rect x="666" y="649" width="108" height="13" fill="#1f4367"/>
+<rect x="666" y="649" width="108" height="5" fill="#3f6b90" fill-opacity="0.45"/>
+<rect x="800" y="688" width="220" height="32" fill="#183855"/>
+<rect x="800" y="688" width="220" height="7" fill="#3f6b90" fill-opacity="0.6"/>
+<rect x="851" y="675" width="118" height="13" fill="#1f4367"/>
+<rect x="851" y="675" width="118" height="5" fill="#3f6b90" fill-opacity="0.45"/>
+<rect x="1000" y="666" width="200" height="54" fill="#183855"/>
+<rect x="1000" y="666" width="200" height="7" fill="#3f6b90" fill-opacity="0.6"/>
+<rect x="1046" y="653" width="108" height="13" fill="#1f4367"/>
+<rect x="1046" y="653" width="108" height="5" fill="#3f6b90" fill-opacity="0.45"/>
+<rect x="1180" y="684" width="120" height="36" fill="#183855"/>
+<rect x="1180" y="684" width="120" height="7" fill="#3f6b90" fill-opacity="0.6"/>
+<rect x="1208" y="671" width="64" height="13" fill="#1f4367"/>
+<rect x="1208" y="671" width="64" height="5" fill="#3f6b90" fill-opacity="0.45"/>
+<rect x="0" y="700" width="1280" height="20" fill="#14314c"/>
+<circle cx="600" cy="240" r="95" fill="url(#glowWarmB)" fill-opacity="0.65"/>
+<circle cx="680" cy="222" r="80" fill="url(#glowWarmB)" fill-opacity="0.5"/>
+<circle cx="540" cy="192" r="92" fill="url(#glowWarmB)" fill-opacity="0.62"/>
+<circle cx="600" cy="278" r="84" fill="url(#glowWarmB)" fill-opacity="0.58"/>
+<circle cx="700" cy="400" r="84" fill="url(#glowWarmB)" fill-opacity="0.58"/>
+<circle cx="640" cy="92" r="82" fill="url(#glowWarmB)" fill-opacity="0.5"/>
+<circle cx="780" cy="128" r="74" fill="url(#glowWarmB)" fill-opacity="0.5"/>
+</svg>

@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+  <title id="st-title">074 童核</title>
+  <desc id="st-desc">白底满铺的童核拼贴：彩虹拱环、三角彩旗、木琴、蜡笔罐、扭蛋机、毛绒兔、沙滩球与串珠，配星星、爱心、云朵与笑脸贴纸，粗圆深色描边、白边贴纸微旋转叠压。</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="0.5" cy="0.44" r="0.8">
+      <stop offset="0" stop-color="#fffef9"/>
+      <stop offset="0.62" stop-color="#fffdf5"/>
+      <stop offset="1" stop-color="#fff3df"/>
+    </radialGradient>
+    <pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="2.6" fill="#f2e6d0"/>
+      <circle cx="33" cy="33" r="2.6" fill="#f2e6d0"/>
+    </pattern>
+    <radialGradient id="beadGloss" cx="0.34" cy="0.28" r="0.72">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M 0 -1 L 0.2645 -0.364 L 0.9511 -0.309 L 0.428 0.139 L 0.5878 0.809 L 0 0.45 L -0.5878 0.809 L -0.428 0.139 L -0.9511 -0.309 L -0.2645 -0.364 Z"/>
+    <path id="heart" d="M 0 0.85 C -0.9 0.05 -0.95 -0.55 -0.45 -0.8 C -0.15 -0.95 0 -0.72 0 -0.55 C 0 -0.72 0.15 -0.95 0.45 -0.8 C 0.95 -0.55 0.9 0.05 0 0.85 Z"/>
+    <path id="cloud" d="M -50 16 Q -66 16 -66 0 Q -66 -14 -50 -14 Q -48 -32 -26 -32 Q -8 -32 0 -20 Q 12 -34 32 -28 Q 48 -22 46 -6 Q 62 -4 62 8 Q 62 18 46 16 Z"/>
+    <g id="crayonPiece">
+      <path d="M -14 -150 L 0 -182 L 14 -150 Z" fill="currentColor" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="-15" y="-158" width="30" height="158" rx="10" fill="currentColor" stroke="#26264a" stroke-width="5"/>
+      <rect x="-13" y="-98" width="26" height="46" fill="#ffffff" opacity="0.94"/>
+      <path d="M -13 -86 H 13 M -13 -64 H 13" stroke="#26264a" stroke-width="3" opacity="0.45"/>
+      <rect x="-9" y="-152" width="6" height="142" rx="3" fill="#ffffff" opacity="0.42"/>
+    </g>
+    <g id="beadS">
+      <circle r="18" fill="currentColor" stroke="#26264a" stroke-width="4.5"/>
+      <circle r="18" fill="url(#beadGloss)"/>
+      <circle cx="-6" cy="-7" r="4" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <filter id="diecut" x="-0.18" y="-0.22" width="1.36" height="1.5" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="dil"/>
+      <feFlood flood-color="#ffffff" result="flood"/>
+      <feComposite in="flood" in2="dil" operator="in" result="halo"/>
+      <feMerge result="sticker">
+        <feMergeNode in="halo"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+      <feDropShadow in="sticker" dx="0" dy="5" stdDeviation="3" flood-color="#3a3560" flood-opacity="0.26"/>
+    </filter>
+    <filter id="crayon" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="7" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="5" xChannelSelector="R" yChannelSelector="G" result="wob"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="13" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -0.32" result="mask"/>
+      <feComposite in="wob" in2="mask" operator="in"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bgGlow)"/>
+  <rect width="1280" height="720" fill="url(#dots)"/>
+
+  <g fill="none">
+    <circle cx="640" cy="880" r="600" stroke="#ff4d4d" stroke-width="34" opacity="0.94"/>
+    <circle cx="640" cy="880" r="550" stroke="#ff9e1b" stroke-width="34" opacity="0.94"/>
+    <circle cx="640" cy="880" r="500" stroke="#ffd23f" stroke-width="34" opacity="0.94"/>
+    <circle cx="640" cy="880" r="450" stroke="#3ec75a" stroke-width="34" opacity="0.94"/>
+    <circle cx="640" cy="880" r="400" stroke="#3a8bff" stroke-width="34" opacity="0.94"/>
+    <circle cx="640" cy="880" r="350" stroke="#a05bff" stroke-width="34" opacity="0.94"/>
+  </g>
+
+  <g filter="url(#diecut)">
+    <path d="M -10 24 Q 330 190 660 40" fill="none" stroke="#26264a" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(85 64) rotate(8)"><polygon points="-26,0 26,0 0,58" fill="#ff4d4d" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(166 89) rotate(5)"><polygon points="-26,0 26,0 0,58" fill="#ff9e1b" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(247 104) rotate(2)"><polygon points="-26,0 26,0 0,58" fill="#ffd23f" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(328 111) rotate(0)"><polygon points="-26,0 26,0 0,58" fill="#3ec75a" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(408 108) rotate(-3)"><polygon points="-26,0 26,0 0,58" fill="#3a8bff" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(488 97) rotate(-7)"><polygon points="-26,0 26,0 0,58" fill="#a05bff" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(567 76) rotate(-11)"><polygon points="-26,0 26,0 0,58" fill="#ff5fa2" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/></g>
+    <g transform="translate(627 54) rotate(-14)"><polygon points="-26,0 26,0 0,58" fill="#27d3d3" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/></g>
+  </g>
+
+  <g filter="url(#diecut)">
+    <path d="M 660 40 Q 830 180 990 70" fill="none" stroke="#26264a" stroke-width="4" stroke-linecap="round"/>
+    <use href="#beadS" transform="translate(694 66)" color="#ff4d4d"/>
+    <use href="#beadS" transform="translate(734 90)" color="#ffd23f"/>
+    <use href="#beadS" transform="translate(774 106)" color="#3a8bff"/>
+    <use href="#beadS" transform="translate(814 116)" color="#a05bff"/>
+    <use href="#beadS" transform="translate(854 118)" color="#3ec75a"/>
+    <use href="#beadS" transform="translate(893 114)" color="#ff7eb6"/>
+    <use href="#beadS" transform="translate(932 102)" color="#ffd23f"/>
+    <use href="#beadS" transform="translate(971 82)" color="#3a8bff"/>
+  </g>
+
+  <g filter="url(#diecut)" transform="translate(128 205) rotate(-6)">
+    <path d="M 0 -78 V -98 M 0 78 V 98 M -78 0 H -98 M 78 0 H 98 M -55 -55 L -69 -69 M 55 -55 L 69 -69 M -55 55 L -69 69 M 55 55 L 69 69 M -29 -72 L -36 -91 M 29 -72 L 36 -91 M -72 -29 L -91 -36 M -72 29 L -91 36 M 72 -29 L 91 -36 M 72 29 L 91 36" fill="none" stroke="#ff9e1b" stroke-width="14" stroke-linecap="round"/>
+    <circle r="62" fill="#ffd23f" stroke="#26264a" stroke-width="6"/>
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#ffe066" stroke-width="8" opacity="0.7"/>
+    <circle cx="-21" cy="-10" r="7" fill="#26264a"/>
+    <circle cx="21" cy="-10" r="7" fill="#26264a"/>
+    <circle cx="-23" cy="-13" r="2.2" fill="#ffffff"/>
+    <circle cx="19" cy="-13" r="2.2" fill="#ffffff"/>
+    <path d="M -26 16 Q 0 42 26 16" fill="none" stroke="#26264a" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="-38" cy="14" r="9" fill="#ff8e6b" opacity="0.85"/>
+    <circle cx="38" cy="14" r="9" fill="#ff8e6b" opacity="0.85"/>
+  </g>
+
+  <g filter="url(#diecut)">
+    <use href="#cloud" transform="translate(322 78) rotate(-5) scale(0.7)" fill="#e6f6ff" stroke="#26264a" stroke-width="8"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#star" transform="translate(64 58) rotate(-12) scale(24)" fill="#3a8bff"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#heart" transform="translate(452 196) rotate(10) scale(26)" fill="#ff5fa2"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#star" transform="translate(506 232) rotate(-8) scale(28)" fill="#ffd23f"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#heart" transform="translate(742 206) rotate(-12) scale(26)" fill="#ff4d4d"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#star" transform="translate(782 292) rotate(14) scale(30)" fill="#3a8bff"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#cloud" transform="translate(300 424) rotate(-4) scale(0.72)" fill="#e6f6ff" stroke="#26264a" stroke-width="8"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#heart" transform="translate(118 424) rotate(-10) scale(28)" fill="#ffd23f"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#heart" transform="translate(1254 258) rotate(8) scale(16)" fill="#ff7eb6"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#star" transform="translate(494 462) rotate(10) scale(30)" fill="#ff7eb6"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#cloud" transform="translate(1240 156) rotate(6) scale(0.62)" fill="#e6f6ff" stroke="#26264a" stroke-width="9"/>
+  </g>
+  <g filter="url(#diecut)">
+    <use href="#star" transform="translate(1250 420) rotate(-14) scale(28)" fill="#3ec75a"/>
+  </g>
+
+  <g filter="url(#diecut)">
+    <circle cx="545" cy="566" r="30" fill="#ffd23f" stroke="#26264a" stroke-width="6"/>
+    <circle cx="535" cy="560" r="5.5" fill="#26264a"/>
+    <circle cx="555" cy="560" r="5.5" fill="#26264a"/>
+    <path d="M 531 574 Q 545 588 559 574" fill="none" stroke="#26264a" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="522" cy="576" r="5" fill="#ff8e6b" opacity="0.85"/>
+    <circle cx="568" cy="576" r="5" fill="#ff8e6b" opacity="0.85"/>
+  </g>
+
+  <g filter="url(#diecut)" transform="translate(670 528) rotate(2 0 0)">
+    <g transform="rotate(-12 0 0)">
+      <ellipse cx="-30" cy="-150" rx="22" ry="74" fill="#fff6ea" stroke="#26264a" stroke-width="6"/>
+      <ellipse cx="-30" cy="-150" rx="10" ry="52" fill="#ffb3c7"/>
+    </g>
+    <g transform="rotate(12 0 0)">
+      <ellipse cx="30" cy="-150" rx="22" ry="74" fill="#fff6ea" stroke="#26264a" stroke-width="6"/>
+      <ellipse cx="30" cy="-150" rx="10" ry="52" fill="#ffb3c7"/>
+    </g>
+    <ellipse cx="0" cy="58" rx="62" ry="56" fill="#fff6ea" stroke="#26264a" stroke-width="6"/>
+    <ellipse cx="0" cy="66" rx="38" ry="34" fill="#ffe9f0"/>
+    <ellipse cx="-58" cy="44" rx="16" ry="26" fill="#fff6ea" stroke="#26264a" stroke-width="6" transform="rotate(-28 -58 44)"/>
+    <ellipse cx="58" cy="44" rx="16" ry="26" fill="#fff6ea" stroke="#26264a" stroke-width="6" transform="rotate(28 58 44)"/>
+    <ellipse cx="-36" cy="112" rx="24" ry="16" fill="#fff6ea" stroke="#26264a" stroke-width="6"/>
+    <ellipse cx="36" cy="112" rx="24" ry="16" fill="#fff6ea" stroke="#26264a" stroke-width="6"/>
+    <ellipse cx="-36" cy="114" rx="11" ry="7" fill="#ffb3c7"/>
+    <ellipse cx="36" cy="114" rx="11" ry="7" fill="#ffb3c7"/>
+    <use href="#heart" transform="translate(0 62) scale(26)" fill="#ff4d4d" stroke="#26264a" stroke-width="0.16"/>
+    <circle cx="0" cy="-70" r="66" fill="#fff6ea" stroke="#26264a" stroke-width="6"/>
+    <ellipse cx="0" cy="-48" rx="27" ry="21" fill="#ffe9f0"/>
+    <ellipse cx="0" cy="-60" rx="9" ry="6.5" fill="#ff5fa2"/>
+    <path d="M 0 -54 Q -8 -36 -18 -42" fill="none" stroke="#26264a" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 0 -54 Q 8 -36 18 -42" fill="none" stroke="#26264a" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="-25" cy="-84" r="7" fill="#26264a"/>
+    <circle cx="25" cy="-84" r="7" fill="#26264a"/>
+    <circle cx="-27" cy="-87" r="2.4" fill="#ffffff"/>
+    <circle cx="23" cy="-87" r="2.4" fill="#ffffff"/>
+    <circle cx="-45" cy="-62" r="8.5" fill="#ffa8bd" opacity="0.85"/>
+    <circle cx="45" cy="-62" r="8.5" fill="#ffa8bd" opacity="0.85"/>
+    <polygon points="-6,8 -30,-6 -30,22" fill="#3a8bff" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="6,8 30,-6 30,22" fill="#3a8bff" stroke="#26264a" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="0" cy="8" r="8" fill="#ffd23f" stroke="#26264a" stroke-width="5"/>
+  </g>
+
+  <g filter="url(#diecut)" transform="translate(915 450)">
+    <use href="#crayonPiece" transform="rotate(-34 0 0)" color="#ff4d4d"/>
+    <use href="#crayonPiece" transform="rotate(-25 0 0)" color="#ff9e1b"/>
+    <use href="#crayonPiece" transform="rotate(-16 0 0)" color="#ffd23f"/>
+    <use href="#crayonPiece" transform="rotate(-7 0 0)" color="#3ec75a"/>
+    <use href="#crayonPiece" transform="rotate(2 0 0)" color="#3a8bff"/>
+    <use href="#crayonPiece" transform="rotate(11 0 0)" color="#a05bff"/>
+    <use href="#crayonPiece" transform="rotate(20 0 0)" color="#ff5fa2"/>
+    <use href="#crayonPiece" transform="rotate(29 0 0)" color="#27d3d3"/>
+    <ellipse cx="0" cy="-12" rx="56" ry="14" fill="#cfeaff" stroke="#26264a" stroke-width="6"/>
+    <rect x="-54" y="-12" width="108" height="192" rx="28" fill="#e6f6ff" stroke="#26264a" stroke-width="6"/>
+    <path d="M -34 14 Q -42 56 -38 104" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+    <circle cx="-32" cy="136" r="6" fill="#ffffff" opacity="0.9"/>
+    <rect x="-38" y="80" width="76" height="56" rx="12" fill="#ffd23f" stroke="#26264a" stroke-width="5"/>
+    <use href="#heart" transform="translate(0 108) scale(19)" fill="#ff4d4d"/>
+    <circle cx="-26" cy="108" r="4" fill="#26264a" opacity="0.55"/>
+    <circle cx="26" cy="108" r="4" fill="#26264a" opacity="0.55"/>
+  </g>
+
+  <g filter="url(#diecut)" transform="translate(1105 240) rotate(4)">
+    <circle cx="0" cy="-20" r="78" fill="#dff4ff" stroke="#26264a" stroke-width="7"/>
+    <circle cx="-44" cy="-6" r="15" fill="#ff4d4d" stroke="#26264a" stroke-width="4"/>
+    <circle cx="-12" cy="-2" r="15" fill="#ffd23f" stroke="#26264a" stroke-width="4"/>
+    <circle cx="24" cy="-10" r="15" fill="#3a8bff" stroke="#26264a" stroke-width="4"/>
+    <circle cx="-30" cy="-42" r="15" fill="#3ec75a" stroke="#26264a" stroke-width="4"/>
+    <circle cx="4" cy="-44" r="15" fill="#a05bff" stroke="#26264a" stroke-width="4"/>
+    <circle cx="40" cy="-32" r="15" fill="#ff7eb6" stroke="#26264a" stroke-width="4"/>
+    <circle cx="-10" cy="-66" r="15" fill="#ff9e1b" stroke="#26264a" stroke-width="4"/>
+    <circle cx="28" cy="-62" r="14" fill="#27d3d3" stroke="#26264a" stroke-width="4"/>
+    <circle cx="-39" cy="-2" r="4" fill="#ffffff" opacity="0.9"/>
+    <circle cx="-7" cy="2" r="4" fill="#ffffff" opacity="0.9"/>
+    <circle cx="29" cy="-6" r="4" fill="#ffffff" opacity="0.9"/>
+    <path d="M -56 -44 Q -70 -22 -64 4" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.82"/>
+    <circle cx="0" cy="-20" r="78" fill="none" stroke="#26264a" stroke-width="7"/>
+    <rect x="-18" y="-112" width="36" height="20" rx="8" fill="#ff4d4d" stroke="#26264a" stroke-width="6"/>
+    <circle cx="0" cy="-120" r="10" fill="#ffd23f" stroke="#26264a" stroke-width="6"/>
+    <rect x="-46" y="54" width="92" height="24" rx="10" fill="#ff4d4d" stroke="#26264a" stroke-width="6"/>
+    <path d="M -58 78 L 58 78 L 74 148 L -74 148 Z" fill="#ff4d4d" stroke="#26264a" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="-80" y="148" width="160" height="16" rx="8" fill="#d63b3b" stroke="#26264a" stroke-width="6"/>
+    <circle cx="0" cy="112" r="17" fill="#c9ced9" stroke="#26264a" stroke-width="6"/>
+    <rect x="-9" y="107" width="18" height="9" rx="4" fill="#26264a"/>
+    <rect x="-26" y="128" width="52" height="12" rx="6" fill="#26264a" opacity="0.85"/>
+    <rect x="-34" y="86" width="10" height="46" rx="5" fill="#ffffff" opacity="0.35"/>
+  </g>
+
+  <g filter="url(#diecut)" transform="translate(230 540) rotate(-6)">
+    <rect x="-185" y="20" width="370" height="30" rx="14" fill="#ffd23f" stroke="#26264a" stroke-width="6"/>
+    <rect x="-140" y="-74" width="30" height="90" rx="10" fill="#ff4d4d" stroke="#26264a" stroke-width="5"/>
+    <rect x="-102" y="-69" width="30" height="90" rx="10" fill="#ff9e1b" stroke="#26264a" stroke-width="5"/>
+    <rect x="-64" y="-64" width="30" height="90" rx="10" fill="#ffd23f" stroke="#26264a" stroke-width="5"/>
+    <rect x="-26" y="-59" width="30" height="90" rx="10" fill="#3ec75a" stroke="#26264a" stroke-width="5"/>
+    <rect x="12" y="-54" width="30" height="90" rx="10" fill="#3a8bff" stroke="#26264a" stroke-width="5"/>
+    <rect x="50" y="-49" width="30" height="90" rx="10" fill="#a05bff" stroke="#26264a" stroke-width="5"/>
+    <rect x="88" y="-44" width="30" height="90" rx="10" fill="#ff5fa2" stroke="#26264a" stroke-width="5"/>
+    <rect x="126" y="-39" width="30" height="90" rx="10" fill="#27d3d3" stroke="#26264a" stroke-width="5"/>
+    <circle cx="-125" cy="-60" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="-125" cy="4" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="-87" cy="-55" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="-87" cy="9" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="-49" cy="-50" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="-49" cy="14" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="-11" cy="-45" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="-11" cy="19" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="27" cy="-40" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="27" cy="24" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="65" cy="-35" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="65" cy="29" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="103" cy="-30" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="103" cy="34" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="141" cy="-25" r="4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="141" cy="39" r="4" fill="#ffffff" opacity="0.8"/>
+    <path d="M -172 48 L 172 48 L 160 88 L -160 88 Z" fill="#ff9e1b" stroke="#26264a" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="-150" y="58" width="120" height="10" rx="5" fill="#ffffff" opacity="0.35"/>
+    <path d="M -146 132 L 95 98" fill="none" stroke="#c98b4a" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="95" cy="98" r="19" fill="#ff4d4d" stroke="#26264a" stroke-width="5"/>
+    <circle cx="89" cy="92" r="6" fill="#ffffff" opacity="0.6"/>
+    <path d="M 150 132 L -70 102" fill="none" stroke="#c98b4a" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="-70" cy="102" r="19" fill="#3a8bff" stroke="#26264a" stroke-width="5"/>
+    <circle cx="-76" cy="96" r="6" fill="#ffffff" opacity="0.6"/>
+  </g>
+
+  <g filter="url(#diecut)" transform="translate(1120 610)">
+    <path d="M 0 0 L 0 -74 A 74 74 0 0 1 64.1 -37 Z" fill="#ff4d4d"/>
+    <path d="M 0 0 L 64.1 -37 A 74 74 0 0 1 64.1 37 Z" fill="#ffd23f"/>
+    <path d="M 0 0 L 64.1 37 A 74 74 0 0 1 0 74 Z" fill="#3a8bff"/>
+    <path d="M 0 0 L 0 74 A 74 74 0 0 1 -64.1 37 Z" fill="#3ec75a"/>
+    <path d="M 0 0 L -64.1 37 A 74 74 0 0 1 -64.1 -37 Z" fill="#a05bff"/>
+    <path d="M 0 0 L -64.1 -37 A 74 74 0 0 1 0 -74 Z" fill="#ff5fa2"/>
+    <circle r="74" fill="none" stroke="#26264a" stroke-width="6"/>
+    <circle r="18" fill="#ffffff" stroke="#26264a" stroke-width="5"/>
+    <ellipse cx="-30" cy="-40" rx="18" ry="10" fill="#ffffff" opacity="0.55" transform="rotate(-35 -30 -40)"/>
+  </g>
+
+  <g filter="url(#diecut)">
+    <path d="M 40 670 Q 620 700 1240 620" fill="none" stroke="#26264a" stroke-width="4" stroke-linecap="round"/>
+    <use href="#beadS" transform="translate(110 673)" color="#ff7eb6"/>
+    <use href="#beadS" transform="translate(227 677)" color="#3a8bff"/>
+    <use href="#beadS" transform="translate(344 678)" color="#ffd23f"/>
+    <use href="#beadS" transform="translate(463 677)" color="#ff4d4d"/>
+    <use href="#beadS" transform="translate(582 674)" color="#a05bff"/>
+    <use href="#beadS" transform="translate(702 669)" color="#3ec75a"/>
+    <use href="#beadS" transform="translate(823 662)" color="#ffd23f"/>
+    <use href="#beadS" transform="translate(945 652)" color="#ff7eb6"/>
+    <use href="#beadS" transform="translate(1067 640)" color="#3a8bff"/>
+    <use href="#beadS" transform="translate(1178 628)" color="#ff4d4d"/>
+  </g>
+
+  <g filter="url(#diecut)" transform="rotate(-4 640 640)">
+    <rect x="722" y="586" width="96" height="96" rx="16" fill="#3a8bff" stroke="#26264a" stroke-width="6"/>
+    <rect x="733" y="596" width="74" height="22" rx="9" fill="#ffffff" opacity="0.3"/>
+    <use href="#star" transform="translate(770 644) scale(26)" fill="#ffd23f"/>
+    <rect x="808" y="604" width="86" height="88" rx="16" fill="#ffd23f" stroke="#26264a" stroke-width="6"/>
+    <rect x="819" y="614" width="64" height="20" rx="9" fill="#ffffff" opacity="0.42"/>
+    <use href="#heart" transform="translate(851 654) scale(20)" fill="#ff4d4d"/>
+  </g>
+
+  <g filter="url(#crayon)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 392 316 q 24 -26 48 0 t 48 0" stroke="#ff4d4d" stroke-width="7"/>
+    <path d="M 398 352 q 20 20 40 0 t 40 0" stroke="#3a8bff" stroke-width="7"/>
+    <path d="M 406 448 q 34 -38 46 -4 q 10 28 -16 24 q -22 -6 4 -22" stroke="#a05bff" stroke-width="7"/>
+    <path d="M 1010 470 l 0 22 M 999 481 l 22 0" stroke="#ff9e1b" stroke-width="7"/>
+    <path d="M 60 290 l 0 18 M 51 299 l 18 0" stroke="#3ec75a" stroke-width="6"/>
+  </g>
+
+  <g>
+    <use href="#star" transform="translate(392 148) rotate(-12) scale(18)" fill="#ffd23f"/>
+    <use href="#star" transform="translate(738 318) rotate(10) scale(16)" fill="#3ec75a"/>
+    <use href="#heart" transform="translate(770 460) rotate(-8) scale(15)" fill="#27d3d3"/>
+    <use href="#star" transform="translate(840 500) rotate(-10) scale(16)" fill="#a05bff"/>
+    <use href="#star" transform="translate(1258 540) rotate(12) scale(18)" fill="#ff7eb6"/>
+    <circle cx="46" cy="356" r="8" fill="#3a8bff"/>
+    <circle cx="356" cy="292" r="8" fill="#ff7eb6"/>
+    <circle cx="698" cy="240" r="8" fill="#3ec75a"/>
+    <circle cx="836" cy="392" r="8" fill="#ff9e1b"/>
+    <circle cx="1006" cy="208" r="7" fill="#ff4d4d"/>
+    <circle cx="1236" cy="336" r="9" fill="#ffd23f"/>
+    <circle cx="34" cy="240" r="7" fill="#ff4d4d"/>
+    <circle cx="1212" cy="470" r="8" fill="#3ec75a"/>
+  </g>
+</svg>

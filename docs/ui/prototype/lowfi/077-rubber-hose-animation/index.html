@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>077 橡皮管动画 · 低保真风格原型</title>
+<meta name="description" content="暖褐单色剧场舞台上，原创墨迹卡通角色以整条无关节软管手臂甩出大 S 弧线，白手套、饼状眼与两粒扣躯干配聚光椭圆和胶片颗粒，呈现橡皮管动画的视觉语法。">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #14110c; }
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1280px; height: 720px; overflow: hidden;
+    transform-origin: center center;
+    background: #14110c;
+  }
+  #stage svg { display: block; width: 1280px; height: 720px; }
+  .label {
+    position: absolute; left: 30px; bottom: 24px; z-index: 10;
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 20px 10px 14px;
+    font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 20px; font-weight: 600; line-height: 1.2; letter-spacing: 0.02em;
+    color: #f7edd6;
+    background: rgba(20, 16, 11, 0.92);
+    border: 2px solid #cbb994;
+    border-radius: 8px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.55);
+  }
+  .label::before {
+    content: ""; flex: 0 0 auto; width: 10px; height: 22px; border-radius: 3px;
+    background: #e9dbbb;
+  }
+</style>
+</head>
+<body>
+<div id="stage" role="img" aria-label="077 橡皮管动画 风格低保真原型">
+  <svg viewBox="0 0 1280 720" width="1280" height="720" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="frameClip">
+        <rect x="0" y="0" width="1280" height="720" rx="22"/>
+      </clipPath>
+      <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.72">
+        <stop offset="0" stop-color="#17120c" stop-opacity="0"/>
+        <stop offset="0.62" stop-color="#17120c" stop-opacity="0"/>
+        <stop offset="1" stop-color="#17120c" stop-opacity="0.48"/>
+      </radialGradient>
+      <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="17" result="n"/>
+        <feColorMatrix in="n" type="matrix" values="0.72 0.42 0.2 0 0  0.64 0.42 0.2 0 0  0.5 0.32 0.2 0 0  0 0 0 0 1"/>
+      </filter>
+      <g id="glove">
+        <ellipse cx="-26" cy="0" rx="34" ry="31" fill="#f3e8cf" stroke="#17140f" stroke-width="6"/>
+        <rect x="-74" y="-27" width="48" height="18" rx="9" fill="#f3e8cf" stroke="#17140f" stroke-width="6"/>
+        <rect x="-84" y="-9" width="58" height="18" rx="9" fill="#f3e8cf" stroke="#17140f" stroke-width="6"/>
+        <rect x="-74" y="9" width="48" height="18" rx="9" fill="#f3e8cf" stroke="#17140f" stroke-width="6"/>
+        <rect x="-46" y="-66" width="17" height="46" rx="8.5" fill="#f3e8cf" stroke="#17140f" stroke-width="6" transform="rotate(26 -37.5 -43)"/>
+        <rect x="-6" y="-25" width="32" height="50" rx="12" fill="#f3e8cf" stroke="#17140f" stroke-width="6"/>
+      </g>
+    </defs>
+    <g clip-path="url(#frameClip)">
+      <rect x="0" y="0" width="1280" height="720" fill="#b4a488"/>
+      <rect x="0" y="532" width="1280" height="188" fill="#8d7c62"/>
+      <rect x="0" y="530" width="1280" height="6" fill="#6d5e48"/>
+      <g stroke="#75664e" stroke-width="2.5" opacity="0.8">
+        <line x1="0" y1="588" x2="1280" y2="588"/>
+        <line x1="0" y1="650" x2="1280" y2="650"/>
+        <line x1="0" y1="706" x2="1280" y2="706"/>
+        <line x1="176" y1="592" x2="176" y2="648"/>
+        <line x1="472" y1="592" x2="472" y2="648"/>
+        <line x1="812" y1="592" x2="812" y2="648"/>
+        <line x1="1086" y1="592" x2="1086" y2="648"/>
+        <line x1="84" y1="654" x2="84" y2="704"/>
+        <line x1="356" y1="654" x2="356" y2="704"/>
+        <line x1="664" y1="654" x2="664" y2="704"/>
+        <line x1="962" y1="654" x2="962" y2="704"/>
+        <line x1="1198" y1="654" x2="1198" y2="704"/>
+      </g>
+      <ellipse cx="724" cy="612" rx="336" ry="72" fill="#f0e4c7"/>
+      <ellipse cx="724" cy="638" rx="176" ry="18" fill="#2b241b" opacity="0.36"/>
+
+      <path d="M 0 0 H 1280 V 34 L 1130 34 C 1070 72 900 80 810 40 C 760 78 540 84 470 40 C 420 74 250 80 150 36 L 0 34 Z" fill="#2b241b"/>
+      <path d="M 150 36 C 250 80 420 74 470 40 C 540 84 760 78 810 40 C 900 80 1070 72 1130 34" fill="none" stroke="#d8c7a4" stroke-width="4" opacity="0.85"/>
+      <g fill="#e8dabd">
+        <circle cx="316" cy="66" r="6"/>
+        <path d="M 310 68 L 322 68 L 326 96 L 306 96 Z"/>
+        <circle cx="640" cy="72" r="6"/>
+        <path d="M 634 74 L 646 74 L 650 102 L 630 102 Z"/>
+        <circle cx="968" cy="66" r="6"/>
+        <path d="M 962 68 L 974 68 L 978 96 L 958 96 Z"/>
+        <circle cx="474" cy="46" r="4.5"/>
+        <path d="M 469 48 L 479 48 L 482 68 L 466 68 Z"/>
+        <circle cx="808" cy="46" r="4.5"/>
+        <path d="M 803 48 L 813 48 L 816 68 L 800 68 Z"/>
+      </g>
+
+      <path d="M 0 0 H 176 C 190 150 160 300 132 420 C 110 500 96 560 90 610 L 0 610 Z" fill="#463b2d"/>
+      <g fill="none" stroke="#2a231a" stroke-width="12" stroke-linecap="round">
+        <path d="M 46 20 C 60 180 40 340 20 470"/>
+        <path d="M 104 18 C 120 190 96 360 66 520"/>
+        <path d="M 150 16 C 164 180 142 320 118 430"/>
+      </g>
+      <g fill="none" stroke="#cbb994" stroke-width="4" stroke-linecap="round" opacity="0.5">
+        <path d="M 74 40 C 86 190 66 340 46 470"/>
+        <path d="M 132 44 C 142 180 122 320 100 440"/>
+      </g>
+      <path d="M 28 430 Q 82 462 128 430" fill="none" stroke="#d9c9a8" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="128" cy="432" r="8" fill="#d9c9a8"/>
+      <path d="M 122 438 L 134 438 L 140 490 L 116 490 Z" fill="#d9c9a8"/>
+
+      <path d="M 1280 0 H 1104 C 1090 150 1120 300 1148 420 C 1170 500 1184 560 1190 610 L 1280 610 Z" fill="#463b2d"/>
+      <g fill="none" stroke="#2a231a" stroke-width="12" stroke-linecap="round">
+        <path d="M 1234 20 C 1220 180 1240 340 1260 470"/>
+        <path d="M 1176 18 C 1160 190 1184 360 1214 520"/>
+        <path d="M 1130 16 C 1116 180 1138 320 1162 430"/>
+      </g>
+      <g fill="none" stroke="#cbb994" stroke-width="4" stroke-linecap="round" opacity="0.5">
+        <path d="M 1206 40 C 1194 190 1214 340 1234 470"/>
+        <path d="M 1148 44 C 1138 180 1158 320 1180 440"/>
+      </g>
+      <path d="M 1252 430 Q 1198 462 1152 430" fill="none" stroke="#d9c9a8" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="1152" cy="432" r="8" fill="#d9c9a8"/>
+      <path d="M 1158 438 L 1146 438 L 1140 490 L 1164 490 Z" fill="#d9c9a8"/>
+
+      <g fill="none" stroke="#f3e8cf" stroke-width="6" stroke-linecap="round" opacity="0.9">
+        <path d="M 512 280 Q 566 248 626 274"/>
+        <path d="M 496 306 Q 544 282 592 288"/>
+        <path d="M 330 492 Q 396 522 462 488"/>
+        <path d="M 352 514 Q 404 536 452 516"/>
+        <path d="M 986 410 Q 1012 372 1004 330"/>
+        <path d="M 986 452 Q 1008 438 1018 416"/>
+      </g>
+      <path d="M 1012 214 L 1020 230 L 1036 238 L 1020 246 L 1012 262 L 1004 246 L 988 238 L 1004 230 Z" fill="#f3e8cf"/>
+      <path d="M 120 180 L 126 192 L 138 198 L 126 204 L 120 216 L 114 204 L 102 198 L 114 192 Z" fill="#e8dabd" opacity="0.9"/>
+
+      <g>
+        <path d="M 650 400 C 610 302 520 292 480 372 C 440 452 340 480 304 404 C 272 332 326 240 294 206" fill="none" stroke="#17140f" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 790 400 C 846 440 886 466 922 428 C 956 390 936 332 952 298" fill="none" stroke="#17140f" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 692 520 C 668 548 670 578 636 596" fill="none" stroke="#17140f" stroke-width="30" stroke-linecap="round"/>
+        <path d="M 748 520 C 776 542 778 568 804 588" fill="none" stroke="#17140f" stroke-width="30" stroke-linecap="round"/>
+        <g transform="translate(626 600)">
+          <path d="M 16 -18 C -4 -32 -44 -28 -62 -10 C -80 6 -72 20 -46 22 L 22 22 C 36 22 38 6 28 -2 Z" fill="#17140f"/>
+          <path d="M -54 -4 C -40 -18 -12 -20 8 -14" fill="none" stroke="#e8dabd" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+        </g>
+        <g transform="translate(814 594) scale(-1 1)">
+          <path d="M 16 -18 C -4 -32 -44 -28 -62 -10 C -80 6 -72 20 -46 22 L 22 22 C 36 22 38 6 28 -2 Z" fill="#17140f"/>
+          <path d="M -54 -4 C -40 -18 -12 -20 8 -14" fill="none" stroke="#e8dabd" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+        </g>
+        <rect x="700" y="276" width="40" height="50" fill="#17140f"/>
+        <ellipse cx="720" cy="428" rx="96" ry="116" fill="#17140f"/>
+        <path d="M 688 322 Q 720 354 752 322 Q 720 336 688 322 Z" fill="#f3e8cf"/>
+        <circle cx="720" cy="398" r="13" fill="#f3e8cf"/>
+        <circle cx="720" cy="452" r="13" fill="#f3e8cf"/>
+        <use href="#glove" transform="translate(294 206) rotate(-138) scale(-1.05 1.05)"/>
+        <use href="#glove" transform="translate(952 298) rotate(114) scale(0.85)"/>
+        <circle cx="720" cy="212" r="80" fill="#f3e8cf" stroke="#17140f" stroke-width="9"/>
+        <g transform="rotate(-7 720 138)">
+          <ellipse cx="720" cy="138" rx="104" ry="20" fill="#17140f"/>
+          <path d="M 676 136 C 676 94 692 76 720 76 C 748 76 764 94 764 136 Z" fill="#17140f"/>
+          <path d="M 678 122 Q 720 136 762 122 L 762 136 Q 720 148 678 136 Z" fill="#e8dabd"/>
+        </g>
+        <ellipse cx="686" cy="204" rx="19" ry="27" fill="#17140f"/>
+        <polygon points="686,204 679.5,229.4 670.4,219.5" fill="#f3e8cf"/>
+        <ellipse cx="754" cy="204" rx="19" ry="27" fill="#17140f"/>
+        <polygon points="754,204 747.5,229.4 738.4,219.5" fill="#f3e8cf"/>
+        <ellipse cx="720" cy="232" rx="14" ry="11" fill="#17140f"/>
+        <ellipse cx="715" cy="229" rx="3.5" ry="2.5" fill="#f3e8cf" opacity="0.8"/>
+        <path d="M 668 170 Q 686 158 704 168" fill="none" stroke="#17140f" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M 736 166 Q 754 156 772 168" fill="none" stroke="#17140f" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M 686 250 Q 720 264 754 248 Q 748 274 720 276 Q 692 274 686 250 Z" fill="#17140f"/>
+        <ellipse cx="720" cy="267" rx="14" ry="5.5" fill="#f3e8cf"/>
+      </g>
+
+      <g fill="none" stroke="#f3e8cf" stroke-linecap="round">
+        <line x1="232" y1="92" x2="232" y2="334" stroke-width="1.6" opacity="0.45"/>
+        <line x1="1076" y1="122" x2="1076" y2="472" stroke-width="1.4" opacity="0.35"/>
+        <line x1="982" y1="62" x2="982" y2="222" stroke-width="1.2" opacity="0.3"/>
+        <line x1="60" y1="250" x2="128" y2="262" stroke-width="1.4" opacity="0.3"/>
+      </g>
+      <g fill="none" stroke="#2e261d" stroke-linecap="round">
+        <line x1="442" y1="562" x2="442" y2="700" stroke-width="1.6" opacity="0.32"/>
+        <line x1="902" y1="548" x2="902" y2="690" stroke-width="1.4" opacity="0.28"/>
+      </g>
+      <g>
+        <circle cx="300" cy="542" r="2" fill="#f3e8cf" opacity="0.5"/>
+        <circle cx="876" cy="150" r="1.8" fill="#2b241b" opacity="0.5"/>
+        <circle cx="1182" cy="560" r="2" fill="#f3e8cf" opacity="0.45"/>
+        <circle cx="122" cy="422" r="1.6" fill="#2b241b" opacity="0.5"/>
+        <circle cx="684" cy="96" r="2" fill="#f3e8cf" opacity="0.55"/>
+        <circle cx="342" cy="360" r="1.5" fill="#2b241b" opacity="0.45"/>
+      </g>
+      <rect x="0" y="0" width="1280" height="720" fill="url(#vignette)"/>
+      <rect x="0" y="0" width="1280" height="720" filter="url(#grain)" opacity="0.2" style="mix-blend-mode:overlay"/>
+      <rect x="3" y="3" width="1274" height="714" rx="20" fill="none" stroke="#d6c4a0" stroke-width="4" opacity="0.5"/>
+    </g>
+  </svg>
+  <div class="label">077 · 橡皮管动画 / Rubber hose animation</div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    var el = document.getElementById('stage');
+    el.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>
