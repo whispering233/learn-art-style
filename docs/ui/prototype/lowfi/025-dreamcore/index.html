@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>025 梦核 · 低保真风格原型</title>
+<meta name="description" content="薄荷绿瓷砖走廊的天花板化成粉紫积云天空，尽头门洞通向淡黄草地，水面地板倒映云影，旧电视与立扇停在无人走廊里。">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #2b2340; }
+  #stage { position: absolute; left: 50%; top: 50%; width: 1280px; height: 720px; overflow: hidden; transform-origin: center center; background: #b9a3e0; }
+  #stage svg { display: block; width: 1280px; height: 720px; }
+  .label { position: absolute; left: 28px; top: 24px; z-index: 10; padding: 10px 20px 11px; background: rgba(56, 40, 96, 0.9); border-left: 5px solid #ffd3e6; border-radius: 2px; font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 20px; line-height: 1.3; letter-spacing: 0.5px; color: #fff3fa; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage" role="img" aria-label="025 梦核 风格低保真原型">
+  <svg viewBox="0 0 1280 720" width="1280" height="720" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="ceilSky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="200">
+        <stop offset="0" stop-color="#8a76c6"/>
+        <stop offset="0.38" stop-color="#b192dd"/>
+        <stop offset="0.72" stop-color="#e4acd4"/>
+        <stop offset="1" stop-color="#fbcbdc"/>
+      </linearGradient>
+      <linearGradient id="wallLeft" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="0">
+        <stop offset="0" stop-color="#5aa99c"/>
+        <stop offset="0.48" stop-color="#8fd3c3"/>
+        <stop offset="1" stop-color="#c9eee2"/>
+      </linearGradient>
+      <linearGradient id="wallRight" gradientUnits="userSpaceOnUse" x1="1280" y1="0" x2="820" y2="0">
+        <stop offset="0" stop-color="#58a89b"/>
+        <stop offset="0.5" stop-color="#92d3c6"/>
+        <stop offset="1" stop-color="#cbbfe5"/>
+      </linearGradient>
+      <linearGradient id="backWall" gradientUnits="userSpaceOnUse" x1="0" y1="190" x2="0" y2="480">
+        <stop offset="0" stop-color="#cfece1"/>
+        <stop offset="1" stop-color="#eaf5ec"/>
+      </linearGradient>
+      <linearGradient id="floorGrad" gradientUnits="userSpaceOnUse" x1="0" y1="480" x2="0" y2="720">
+        <stop offset="0" stop-color="#dcf0e4"/>
+        <stop offset="0.45" stop-color="#a9ded0"/>
+        <stop offset="1" stop-color="#79c1b2"/>
+      </linearGradient>
+      <linearGradient id="fieldSky" gradientUnits="userSpaceOnUse" x1="0" y1="240" x2="0" y2="403">
+        <stop offset="0" stop-color="#d9c2ee"/>
+        <stop offset="0.6" stop-color="#f6d2e4"/>
+        <stop offset="1" stop-color="#fdeee2"/>
+      </linearGradient>
+      <linearGradient id="fieldMeadow" gradientUnits="userSpaceOnUse" x1="0" y1="403" x2="0" y2="480">
+        <stop offset="0" stop-color="#eef7cf"/>
+        <stop offset="1" stop-color="#c4e4a8"/>
+      </linearGradient>
+      <linearGradient id="cabinetFace" gradientUnits="userSpaceOnUse" x1="0" y1="596" x2="0" y2="702">
+        <stop offset="0" stop-color="#e0c3a9"/>
+        <stop offset="1" stop-color="#b78e78"/>
+      </linearGradient>
+      <linearGradient id="screenGrad" gradientUnits="userSpaceOnUse" x1="0" y1="474" x2="0" y2="566">
+        <stop offset="0" stop-color="#fff6fb"/>
+        <stop offset="0.5" stop-color="#f9cfe6"/>
+        <stop offset="1" stop-color="#d6b0e6"/>
+      </linearGradient>
+      <linearGradient id="motorbase" gradientUnits="userSpaceOnUse" x1="0" y1="540" x2="8" y2="540">
+        <stop offset="0" stop-color="#d6efe7"/>
+        <stop offset="1" stop-color="#a8d8ca"/>
+      </linearGradient>
+      <radialGradient id="glowPink" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#ffe6f4" stop-opacity="0.9"/>
+        <stop offset="0.55" stop-color="#ffd3ec" stop-opacity="0.4"/>
+        <stop offset="1" stop-color="#ffd3ec" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="glowWarm" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#fff7dc" stop-opacity="0.85"/>
+        <stop offset="0.55" stop-color="#ffeec4" stop-opacity="0.32"/>
+        <stop offset="1" stop-color="#ffeec4" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="doorGlow" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#fff6e8" stop-opacity="0.85"/>
+        <stop offset="0.5" stop-color="#ffe6ee" stop-opacity="0.35"/>
+        <stop offset="1" stop-color="#ffe6ee" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.74">
+        <stop offset="0" stop-color="#32235a" stop-opacity="0"/>
+        <stop offset="0.6" stop-color="#32235a" stop-opacity="0"/>
+        <stop offset="1" stop-color="#32235a" stop-opacity="0.46"/>
+      </radialGradient>
+      <pattern id="backTile" width="28" height="24" patternUnits="userSpaceOnUse">
+        <path d="M28 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1"/>
+      </pattern>
+      <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+        <path d="M0 1H4" stroke="#35275a" stroke-opacity="0.09" stroke-width="1"/>
+      </pattern>
+      <filter id="blur4" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter>
+      <filter id="blur6" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+      <filter id="blur8" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="8"/></filter>
+      <filter id="blur14" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <clipPath id="ceilClip"><polygon points="0,0 1280,0 820,190 480,190"/></clipPath>
+      <clipPath id="floorClip"><polygon points="0,720 1280,720 820,480 480,480"/></clipPath>
+      <clipPath id="leftWallClip"><polygon points="0,0 480,190 480,480 0,720"/></clipPath>
+      <clipPath id="rightWallClip"><polygon points="1280,0 820,190 820,480 1280,720"/></clipPath>
+      <clipPath id="doorClip"><rect x="560" y="240" width="180" height="240"/></clipPath>
+      <clipPath id="fieldSkyClip"><rect x="560" y="240" width="180" height="163"/></clipPath>
+    </defs>
+
+    <g clip-path="url(#ceilClip)">
+      <rect x="0" y="0" width="1280" height="210" fill="url(#ceilSky)"/>
+      <g filter="url(#blur8)" opacity="0.9">
+        <ellipse cx="250" cy="112" rx="92" ry="34" fill="#e9c7ee"/>
+        <ellipse cx="332" cy="102" rx="82" ry="42" fill="#e9c7ee"/>
+        <ellipse cx="412" cy="114" rx="70" ry="30" fill="#e7c4ed"/>
+        <ellipse cx="182" cy="118" rx="56" ry="24" fill="#e4c1ec"/>
+        <ellipse cx="700" cy="72" rx="88" ry="32" fill="#dfbde9"/>
+        <ellipse cx="780" cy="62" rx="94" ry="40" fill="#dfbde9"/>
+        <ellipse cx="870" cy="74" rx="80" ry="34" fill="#ddb9e8"/>
+        <ellipse cx="942" cy="94" rx="72" ry="28" fill="#dcb5e6"/>
+        <ellipse cx="628" cy="88" rx="62" ry="24" fill="#e2c0ea"/>
+        <ellipse cx="1042" cy="144" rx="62" ry="20" fill="#ecc9e9"/>
+        <ellipse cx="1104" cy="146" rx="56" ry="24" fill="#ecc9e9"/>
+        <ellipse cx="1158" cy="152" rx="46" ry="18" fill="#eac4e6"/>
+      </g>
+      <g filter="url(#blur6)" opacity="0.85">
+        <ellipse cx="284" cy="98" rx="60" ry="30" fill="#f7dcee"/>
+        <ellipse cx="362" cy="90" rx="55" ry="30" fill="#f7dcee"/>
+        <ellipse cx="432" cy="104" rx="44" ry="22" fill="#f6d9ec"/>
+        <ellipse cx="742" cy="54" rx="58" ry="26" fill="#f4d2ec"/>
+        <ellipse cx="822" cy="50" rx="56" ry="28" fill="#f4d2ec"/>
+        <ellipse cx="902" cy="64" rx="48" ry="22" fill="#f2cfea"/>
+        <ellipse cx="544" cy="144" rx="48" ry="16" fill="#f0cdea"/>
+        <ellipse cx="588" cy="138" rx="40" ry="18" fill="#f0cdea"/>
+        <ellipse cx="618" cy="148" rx="34" ry="12" fill="#eecae8"/>
+      </g>
+      <g filter="url(#blur4)" opacity="0.8">
+        <ellipse cx="300" cy="80" rx="44" ry="17" fill="#fff2f8"/>
+        <ellipse cx="370" cy="74" rx="38" ry="16" fill="#fff2f8"/>
+        <ellipse cx="792" cy="40" rx="42" ry="15" fill="#fff0f8"/>
+        <ellipse cx="860" cy="42" rx="36" ry="14" fill="#fff0f8"/>
+      </g>
+      <g stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.2">
+        <line x1="-1400" y1="0" x2="650" y2="360"/>
+        <line x1="-800" y1="0" x2="650" y2="360"/>
+        <line x1="-300" y1="0" x2="650" y2="360"/>
+        <line x1="100" y1="0" x2="650" y2="360"/>
+        <line x1="340" y1="0" x2="650" y2="360"/>
+        <line x1="500" y1="0" x2="650" y2="360"/>
+        <line x1="600" y1="0" x2="650" y2="360"/>
+        <line x1="650" y1="0" x2="650" y2="360"/>
+        <line x1="700" y1="0" x2="650" y2="360"/>
+        <line x1="800" y1="0" x2="650" y2="360"/>
+        <line x1="960" y1="0" x2="650" y2="360"/>
+        <line x1="1200" y1="0" x2="650" y2="360"/>
+        <line x1="1700" y1="0" x2="650" y2="360"/>
+        <line x1="2300" y1="0" x2="650" y2="360"/>
+        <line x1="80.8" y1="32" x2="1202.5" y2="32"/>
+        <line x1="166.7" y1="66" x2="1120.2" y2="66"/>
+        <line x1="252.6" y1="100" x2="1037.9" y2="100"/>
+        <line x1="338.5" y1="134" x2="955.6" y2="134"/>
+        <line x1="419.4" y1="166" x2="878.1" y2="166"/>
+      </g>
+      <g opacity="0.72">
+        <ellipse cx="1006" cy="86" rx="92" ry="42" fill="#e6c4ee" filter="url(#blur6)"/>
+        <ellipse cx="954" cy="92" rx="54" ry="24" fill="#f6d9ee" filter="url(#blur4)"/>
+        <ellipse cx="1064" cy="86" rx="58" ry="26" fill="#f4d5ec" filter="url(#blur4)"/>
+        <ellipse cx="1020" cy="60" rx="46" ry="18" fill="#fbe6f4" filter="url(#blur4)"/>
+        <path d="M964 82 Q1010 54 1056 82 Q1010 110 964 82 Z" fill="#fff5f9" opacity="0.9"/>
+        <circle cx="1010" cy="82" r="16" fill="#b08fd6"/>
+        <circle cx="1010" cy="82" r="7" fill="#5b4387"/>
+        <circle cx="1005" cy="77" r="2.6" fill="#fff5f9"/>
+      </g>
+    </g>
+
+    <g clip-path="url(#leftWallClip)">
+      <polygon points="0,0 480,190 480,480 0,720" fill="url(#wallLeft)"/>
+      <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.4">
+        <line x1="48" y1="19" x2="48" y2="696"/>
+        <line x1="106" y1="42" x2="106" y2="667"/>
+        <line x1="174" y1="68.9" x2="174" y2="633"/>
+        <line x1="252" y1="99.8" x2="252" y2="594"/>
+        <line x1="342" y1="135.4" x2="342" y2="549"/>
+        <line x1="418" y1="165.5" x2="418" y2="511"/>
+        <line x1="0" y1="86.4" x2="480" y2="224.8"/>
+        <line x1="0" y1="172.8" x2="480" y2="259.6"/>
+        <line x1="0" y1="259.2" x2="480" y2="294.4"/>
+        <line x1="0" y1="345.6" x2="480" y2="329.2"/>
+        <line x1="0" y1="432" x2="480" y2="364"/>
+        <line x1="0" y1="518.4" x2="480" y2="398.8"/>
+        <line x1="0" y1="604.8" x2="480" y2="433.6"/>
+        <line x1="0" y1="676.8" x2="480" y2="462.6"/>
+      </g>
+      <polygon points="0,432 480,364 480,375.6 0,460.8" fill="#3f9789" opacity="0.62"/>
+      <polygon points="0,676.8 480,462.6 480,480 0,720" fill="#3f9789" opacity="0.6"/>
+      <polygon points="196,262.7 286,270.9 286,544.5 196,583.9" fill="#f9e9d8" stroke="#c9b79f" stroke-width="2"/>
+      <polygon points="208,285.1 274,288.8 274,516.6 208,541.3" fill="#f1dccb" stroke="#d5bfa5" stroke-width="1.5"/>
+      <circle cx="274" cy="372" r="4.5" fill="#7f6aa6"/>
+      <polygon points="388,235.5 444,247.1 444,254.4 388,242.8" fill="#fff6e6"/>
+      <ellipse cx="416" cy="246" rx="72" ry="34" fill="url(#glowWarm)" opacity="0.55"/>
+    </g>
+
+    <g clip-path="url(#rightWallClip)">
+      <polygon points="1280,0 820,190 820,480 1280,720" fill="url(#wallRight)"/>
+      <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.4">
+        <line x1="875.2" y1="167.2" x2="875.2" y2="508.8"/>
+        <line x1="935" y1="142.5" x2="935" y2="540"/>
+        <line x1="1004" y1="114" x2="1004" y2="576"/>
+        <line x1="1082.2" y1="81.7" x2="1082.2" y2="616.8"/>
+        <line x1="1169.6" y1="45.6" x2="1169.6" y2="662.4"/>
+        <line x1="820" y1="224.8" x2="1280" y2="86.4"/>
+        <line x1="820" y1="259.6" x2="1280" y2="172.8"/>
+        <line x1="820" y1="294.4" x2="1280" y2="259.2"/>
+        <line x1="820" y1="329.2" x2="1280" y2="345.6"/>
+        <line x1="820" y1="364" x2="1280" y2="432"/>
+        <line x1="820" y1="398.8" x2="1280" y2="518.4"/>
+        <line x1="820" y1="433.6" x2="1280" y2="604.8"/>
+        <line x1="820" y1="462.6" x2="1280" y2="676.8"/>
+      </g>
+      <polygon points="820,364 1280,432 1280,460.8 820,375.6" fill="#3f9789" opacity="0.62"/>
+      <polygon points="820,462.6 1280,676.8 1280,720 820,480" fill="#3f9789" opacity="0.6"/>
+      <polygon points="976,265 1050,256.6 1050,564.7 976,530.9" fill="#f6e6e9" stroke="#c7a9b6" stroke-width="2"/>
+      <polygon points="990,290 1044,287.3 1044,527 990,505" fill="#efdbe2" stroke="#d6b8c4" stroke-width="1.5"/>
+      <circle cx="986" cy="366" r="4.5" fill="#7f6aa6"/>
+      <polygon points="834,253.9 889,243 889,250.4 834,261.3" fill="#fff6e6"/>
+      <ellipse cx="860" cy="246" rx="62" ry="30" fill="url(#glowWarm)" opacity="0.55"/>
+      <circle cx="1004" cy="234" r="24" fill="#fff4e9" stroke="#7f6aa6" stroke-width="3"/>
+      <line x1="1004" y1="234" x2="1004" y2="216" stroke="#6a5490" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="1004" y1="234" x2="1017" y2="238" stroke="#6a5490" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="1004" cy="234" r="2.6" fill="#6a5490"/>
+    </g>
+
+    <rect x="480" y="190" width="340" height="290" fill="url(#backWall)"/>
+    <rect x="480" y="190" width="340" height="290" fill="url(#backTile)" opacity="0.75"/>
+    <ellipse cx="650" cy="350" rx="230" ry="210" fill="url(#doorGlow)" opacity="0.6"/>
+
+    <rect x="546" y="226" width="208" height="254" fill="#fdf1e2"/>
+    <g clip-path="url(#doorClip)">
+      <rect x="560" y="240" width="180" height="165" fill="url(#fieldSky)"/>
+      <g clip-path="url(#fieldSkyClip)">
+        <g filter="url(#blur4)" opacity="0.9">
+          <ellipse cx="596" cy="300" rx="34" ry="12" fill="#fff3f9"/>
+          <ellipse cx="622" cy="292" rx="26" ry="14" fill="#fff3f9"/>
+          <ellipse cx="602" cy="312" rx="24" ry="8" fill="#fdeaf4"/>
+          <ellipse cx="700" cy="325" rx="30" ry="10" fill="#fff0f8"/>
+          <ellipse cx="722" cy="318" rx="22" ry="10" fill="#fdeaf4"/>
+        </g>
+        <circle cx="650" cy="404" r="98" fill="none" stroke="#f7bfd4" stroke-width="7" opacity="0.85"/>
+        <circle cx="650" cy="404" r="90" fill="none" stroke="#fbe3a8" stroke-width="7" opacity="0.85"/>
+        <circle cx="650" cy="404" r="82" fill="none" stroke="#c4eedb" stroke-width="7" opacity="0.85"/>
+        <circle cx="650" cy="404" r="74" fill="none" stroke="#d7c4f4" stroke-width="7" opacity="0.85"/>
+      </g>
+      <rect x="560" y="403" width="180" height="77" fill="url(#fieldMeadow)"/>
+      <ellipse cx="648" cy="428" rx="126" ry="12" fill="#f6fadb" opacity="0.7"/>
+      <g stroke="#fffaf0" stroke-width="4" stroke-linecap="round" fill="none">
+        <line x1="672" y1="402" x2="664" y2="470"/>
+        <line x1="698" y1="402" x2="690" y2="470"/>
+        <line x1="671" y1="412" x2="697" y2="412"/>
+        <line x1="669" y1="426" x2="695" y2="426"/>
+        <line x1="667" y1="442" x2="693" y2="442"/>
+        <line x1="665" y1="456" x2="691" y2="456"/>
+      </g>
+      <g filter="url(#blur4)" opacity="0.75">
+        <ellipse cx="606" cy="388" rx="26" ry="8" fill="#fff6fb"/>
+        <ellipse cx="620" cy="383" rx="18" ry="8" fill="#fff6fb"/>
+      </g>
+    </g>
+    <rect x="560" y="240" width="180" height="240" fill="none" stroke="#d8c3a6" stroke-width="3"/>
+    <rect x="546" y="472" width="208" height="8" fill="#e8d6bd"/>
+
+    <g clip-path="url(#floorClip)">
+      <polygon points="0,720 1280,720 820,480 480,480" fill="url(#floorGrad)"/>
+      <g filter="url(#blur14)">
+        <ellipse cx="650" cy="548" rx="190" ry="38" fill="#ffd0e6" opacity="0.8"/>
+        <ellipse cx="545" cy="616" rx="150" ry="40" fill="#f3b9e2" opacity="0.55"/>
+        <ellipse cx="820" cy="598" rx="150" ry="38" fill="#ffc9e4" opacity="0.6"/>
+        <ellipse cx="710" cy="676" rx="210" ry="46" fill="#cfb0ee" opacity="0.5"/>
+        <ellipse cx="410" cy="668" rx="120" ry="30" fill="#ffd2e8" opacity="0.5"/>
+        <ellipse cx="1010" cy="650" rx="120" ry="30" fill="#d9b6ee" opacity="0.4"/>
+        <polygon points="560,480 740,480 880,720 420,720" fill="#fff3df" opacity="0.3"/>
+      </g>
+      <g stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.4">
+        <line x1="650" y1="360" x2="40" y2="720"/>
+        <line x1="650" y1="360" x2="200" y2="720"/>
+        <line x1="650" y1="360" x2="350" y2="720"/>
+        <line x1="650" y1="360" x2="470" y2="720"/>
+        <line x1="650" y1="360" x2="570" y2="720"/>
+        <line x1="650" y1="360" x2="650" y2="720"/>
+        <line x1="650" y1="360" x2="730" y2="720"/>
+        <line x1="650" y1="360" x2="830" y2="720"/>
+        <line x1="650" y1="360" x2="950" y2="720"/>
+        <line x1="650" y1="360" x2="1100" y2="720"/>
+        <line x1="650" y1="360" x2="1240" y2="720"/>
+        <line x1="432" y1="504" x2="848" y2="504"/>
+        <line x1="376" y1="532" x2="904" y2="532"/>
+        <line x1="304" y1="568" x2="976" y2="568"/>
+        <line x1="208" y1="616" x2="1072" y2="616"/>
+        <line x1="88" y1="676" x2="1192" y2="676"/>
+        <line x1="8" y1="716" x2="1272" y2="716"/>
+      </g>
+    </g>
+
+    <g filter="url(#blur6)" opacity="0.85">
+      <ellipse cx="455" cy="190" rx="42" ry="20" fill="#f8dcee"/>
+      <ellipse cx="492" cy="182" rx="36" ry="22" fill="#f8dcee"/>
+      <ellipse cx="425" cy="198" rx="30" ry="14" fill="#f6d8ec"/>
+      <ellipse cx="806" cy="176" rx="38" ry="18" fill="#f7dbee"/>
+      <ellipse cx="848" cy="168" rx="34" ry="20" fill="#f7dbee"/>
+      <ellipse cx="790" cy="186" rx="26" ry="12" fill="#f5d7eb"/>
+    </g>
+    <g filter="url(#blur6)" opacity="0.55">
+      <ellipse cx="908" cy="340" rx="40" ry="14" fill="#fff3fa"/>
+      <ellipse cx="942" cy="332" rx="30" ry="15" fill="#fff3fa"/>
+      <ellipse cx="880" cy="346" rx="24" ry="10" fill="#fdeef7"/>
+    </g>
+
+    <ellipse cx="155" cy="706" rx="132" ry="12" fill="#2f4560" opacity="0.22" filter="url(#blur6)"/>
+    <polygon points="74,572 236,572 262,596 48,596" fill="#f0d9c2"/>
+    <rect x="48" y="596" width="214" height="106" fill="url(#cabinetFace)"/>
+    <line x1="48" y1="648" x2="262" y2="648" stroke="#a57e69" stroke-width="2"/>
+    <circle cx="104" cy="622" r="5" fill="#8a6a5c"/>
+    <circle cx="206" cy="622" r="5" fill="#8a6a5c"/>
+    <circle cx="104" cy="675" r="5" fill="#8a6a5c"/>
+    <circle cx="206" cy="675" r="5" fill="#8a6a5c"/>
+
+    <ellipse cx="140" cy="520" rx="132" ry="96" fill="url(#glowPink)" opacity="0.6"/>
+    <line x1="120" y1="462" x2="96" y2="414" stroke="#9d8ab7" stroke-width="3" stroke-linecap="round"/>
+    <line x1="190" y1="462" x2="216" y2="408" stroke="#9d8ab7" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="96" cy="414" r="4" fill="#ffd9ee"/>
+    <circle cx="216" cy="408" r="4" fill="#ffd9ee"/>
+    <rect x="74" y="462" width="162" height="118" rx="10" fill="#e9e1f2" stroke="#b6a4cd" stroke-width="3"/>
+    <rect x="86" y="474" width="102" height="92" rx="8" fill="url(#screenGrad)" stroke="#b09ac8" stroke-width="2"/>
+    <g stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.5">
+      <line x1="92" y1="490" x2="182" y2="490"/>
+      <line x1="92" y1="508" x2="182" y2="508"/>
+      <line x1="92" y1="536" x2="182" y2="536"/>
+      <line x1="92" y1="552" x2="182" y2="552"/>
+    </g>
+    <text x="137" y="529" text-anchor="middle" font-family="Consolas, &quot;Courier New&quot;, monospace" font-size="22" letter-spacing="1" fill="#6d5593">03:33</text>
+    <circle cx="199" cy="492" r="7" fill="#cbb9df" stroke="#8a75a8" stroke-width="2"/>
+    <circle cx="199" cy="518" r="7" fill="#cbb9df" stroke="#8a75a8" stroke-width="2"/>
+    <g stroke="#a38dbf" stroke-width="2" stroke-linecap="round">
+      <line x1="188" y1="538" x2="212" y2="538"/>
+      <line x1="188" y1="548" x2="212" y2="548"/>
+      <line x1="188" y1="558" x2="212" y2="558"/>
+    </g>
+
+    <ellipse cx="1176" cy="696" rx="54" ry="10" fill="#2f4560" opacity="0.2" filter="url(#blur4)"/>
+    <rect x="1166" y="528" width="20" height="18" rx="4" fill="#cfeae1"/>
+    <rect x="1172" y="540" width="8" height="148" fill="url(#motorbase)" stroke="#a3d3c5" stroke-width="1.5"/>
+    <ellipse cx="1176" cy="688" rx="44" ry="11" fill="#b9e2d4" stroke="#8cc7b7" stroke-width="2"/>
+    <circle cx="1176" cy="484" r="56" fill="#e8f7f2" fill-opacity="0.55" stroke="#f9fefc" stroke-width="4"/>
+    <g transform="rotate(0 1176 484)"><ellipse cx="1176" cy="462" rx="13" ry="26" fill="#ffffff" opacity="0.8"/></g>
+    <g transform="rotate(120 1176 484)"><ellipse cx="1176" cy="462" rx="13" ry="26" fill="#ffffff" opacity="0.8"/></g>
+    <g transform="rotate(240 1176 484)"><ellipse cx="1176" cy="462" rx="13" ry="26" fill="#ffffff" opacity="0.8"/></g>
+    <circle cx="1176" cy="484" r="40" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+    <circle cx="1176" cy="484" r="22" fill="#f6e2ef" stroke="#cbb0d6" stroke-width="2"/>
+    <circle cx="1176" cy="484" r="7" fill="#cbb0d6"/>
+
+    <g fill="#ffffff" opacity="0.65">
+      <circle cx="300" cy="330" r="2"/>
+      <circle cx="760" cy="300" r="2.5"/>
+      <circle cx="980" cy="420" r="2"/>
+      <circle cx="420" cy="300" r="1.8"/>
+      <circle cx="1120" cy="370" r="2"/>
+      <circle cx="230" cy="380" r="1.6"/>
+      <circle cx="880" cy="250" r="1.8"/>
+    </g>
+
+    <rect x="0" y="0" width="1280" height="720" fill="url(#scan)" opacity="0.85"/>
+    <rect x="0" y="0" width="1280" height="720" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1280" height="720" filter="url(#grain)" opacity="0.16" style="mix-blend-mode:overlay"/>
+  </svg>
+  <div class="label">025 · 梦核 / Dreamcore</div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    var el = document.getElementById('stage');
+    el.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>

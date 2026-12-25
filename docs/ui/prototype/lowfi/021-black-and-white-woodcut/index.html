@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>021 黑白木刻 · 低保真风格原型</title>
+<meta name="description" content="风暴夜海角灯塔的原创黑白木刻：只用暖米白纸色与近黑墨色，以粗白弧线凿出云浪、以斜向排线组织雨丝与明暗，黑块中保留木纹与刀口。">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #17140f; }
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1280px; height: 720px;
+    overflow: hidden; transform-origin: center center;
+    background: #efe7d2;
+  }
+  #stage svg { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; display: block; }
+  .label {
+    position: absolute; left: 32px; bottom: 22px; z-index: 10;
+    font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 21px; font-weight: 800; letter-spacing: 0.02em; line-height: 1.15;
+    color: #14110d; background: #efe7d2;
+    padding: 9px 18px 10px; white-space: nowrap;
+    box-shadow: 7px 7px 0 rgba(239, 231, 210, 0.42);
+  }
+</style>
+</head>
+<body>
+<div id="stage" role="img" aria-label="021 黑白木刻 风格低保真原型">
+  <svg viewBox="0 0 1280 720" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="hatchInk" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+        <line x1="5.5" y1="0" x2="5.5" y2="11" stroke="#14110d" stroke-width="3"/>
+      </pattern>
+      <clipPath id="clipMoon">
+        <circle cx="238" cy="128" r="56"/>
+      </clipPath>
+      <clipPath id="clipTower">
+        <path d="M 970 452 L 986 250 L 1046 250 L 1062 452 Z"/>
+      </clipPath>
+      <clipPath id="clipCliffR">
+        <path d="M 812 720 L 848 606 L 892 514 L 922 450 L 1012 446 L 1136 434 L 1280 418 L 1280 720 Z"/>
+      </clipPath>
+      <clipPath id="clipCliffL">
+        <path d="M 0 720 L 0 548 L 146 564 L 286 600 L 404 660 L 448 720 Z"/>
+      </clipPath>
+    </defs>
+    <rect x="0" y="0" width="1280" height="720" fill="#efe7d2"/>
+    <rect x="0" y="0" width="1280" height="446" fill="#14110d"/>
+    <g fill="none" stroke="#2a2218" stroke-width="3" stroke-linecap="round">
+      <path d="M 20 64 C 140 50, 250 74, 380 58 C 500 44, 600 66, 710 58"/>
+      <path d="M 300 308 C 420 294, 540 314, 660 300 C 760 288, 840 306, 930 296"/>
+      <path d="M 40 344 C 150 334, 260 352, 360 340"/>
+      <path d="M 660 404 C 760 396, 850 410, 940 400"/>
+    </g>
+    <g fill="none" stroke="#2a2218" stroke-width="2.6">
+      <ellipse cx="676" cy="128" rx="30" ry="15"/>
+      <ellipse cx="676" cy="128" rx="15" ry="8"/>
+      <ellipse cx="430" cy="414" rx="22" ry="10"/>
+    </g>
+    <circle cx="238" cy="128" r="56" fill="#efe7d2"/>
+    <g clip-path="url(#clipMoon)">
+      <rect x="170" y="136" width="150" height="76" fill="url(#hatchInk)"/>
+      <path d="M 182 136 C 210 162, 262 172, 304 160" fill="none" stroke="#14110d" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 194 96 C 224 100, 254 100, 282 94" fill="none" stroke="#14110d" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g fill="#efe7d2">
+      <path d="M 24 222 C 140 186, 300 190, 454 230 L 444 256 C 300 218, 150 216, 40 250 Z"/>
+      <path d="M 96 274 C 190 252, 300 252, 408 278 L 402 292 C 300 268, 196 270, 104 288 Z"/>
+      <path d="M 512 104 C 650 56, 810 62, 962 116 L 952 142 C 812 92, 660 88, 528 130 Z"/>
+      <path d="M 596 150 C 692 124, 800 128, 904 158 L 896 172 C 800 146, 700 144, 606 166 Z"/>
+      <path d="M 1040 122 C 1120 94, 1216 98, 1276 130 L 1268 152 C 1208 124, 1124 118, 1050 144 Z"/>
+      <path d="M 1082 178 C 1150 162, 1214 166, 1264 186 L 1260 200 C 1216 182, 1152 180, 1090 192 Z"/>
+      <path d="M 470 376 C 560 360, 650 362, 738 384 L 732 396 C 650 378, 562 378, 478 392 Z"/>
+      <path d="M 148 388 C 212 378, 280 380, 340 394 L 334 404 C 278 392, 214 392, 154 400 Z"/>
+    </g>
+    <g fill="none" stroke="#14110d" stroke-width="8" stroke-linecap="round">
+      <path d="M 176 196 L 188 264"/>
+      <path d="M 330 190 L 338 250"/>
+      <path d="M 892 62 L 906 140"/>
+      <path d="M 648 82 L 660 140"/>
+      <path d="M 1152 128 L 1162 184"/>
+      <path d="M 252 250 L 260 292"/>
+      <path d="M 606 380 L 612 398"/>
+    </g>
+    <g fill="none" stroke="#efe7d2" stroke-linecap="round">
+      <line x1="150" y1="16" x2="112" y2="120" stroke-width="4"/>
+      <line x1="172" y1="116" x2="150" y2="176" stroke-width="3"/>
+      <line x1="352" y1="8" x2="302" y2="138" stroke-width="5"/>
+      <line x1="378" y1="130" x2="356" y2="188" stroke-width="3"/>
+      <line x1="486" y1="40" x2="452" y2="128" stroke-width="3.5"/>
+      <line x1="618" y1="10" x2="566" y2="146" stroke-width="4.5"/>
+      <line x1="644" y1="148" x2="622" y2="206" stroke-width="3"/>
+      <line x1="742" y1="50" x2="704" y2="150" stroke-width="4"/>
+      <line x1="884" y1="12" x2="830" y2="152" stroke-width="5"/>
+      <line x1="916" y1="164" x2="894" y2="220" stroke-width="3"/>
+      <line x1="1148" y1="22" x2="1104" y2="128" stroke-width="4"/>
+      <line x1="1238" y1="64" x2="1206" y2="148" stroke-width="3.5"/>
+      <line x1="96" y1="92" x2="52" y2="214" stroke-width="4.5"/>
+      <line x1="118" y1="230" x2="98" y2="282" stroke-width="3"/>
+      <line x1="420" y1="116" x2="388" y2="204" stroke-width="3.5"/>
+      <line x1="556" y1="178" x2="514" y2="288" stroke-width="4"/>
+      <line x1="688" y1="152" x2="654" y2="238" stroke-width="3.5"/>
+      <line x1="796" y1="210" x2="746" y2="330" stroke-width="4.5"/>
+      <line x1="824" y1="340" x2="804" y2="392" stroke-width="3"/>
+      <line x1="920" y1="138" x2="892" y2="206" stroke-width="3.5"/>
+      <line x1="1160" y1="146" x2="1124" y2="238" stroke-width="4"/>
+      <line x1="1240" y1="216" x2="1208" y2="308" stroke-width="3.5"/>
+      <line x1="150" y1="296" x2="102" y2="424" stroke-width="5"/>
+      <line x1="300" y1="350" x2="272" y2="428" stroke-width="3.5"/>
+      <line x1="462" y1="296" x2="418" y2="406" stroke-width="4"/>
+      <line x1="480" y1="404" x2="466" y2="446" stroke-width="3"/>
+      <line x1="585" y1="344" x2="540" y2="452" stroke-width="4.5"/>
+      <line x1="700" y1="296" x2="668" y2="382" stroke-width="3.5"/>
+      <line x1="830" y1="318" x2="790" y2="422" stroke-width="4"/>
+      <line x1="1100" y1="330" x2="1060" y2="434" stroke-width="4"/>
+      <line x1="1236" y1="318" x2="1190" y2="434" stroke-width="4.5"/>
+      <line x1="60" y1="398" x2="36" y2="456" stroke-width="3.5"/>
+      <line x1="200" y1="414" x2="178" y2="466" stroke-width="3.5"/>
+      <line x1="628" y1="396" x2="604" y2="462" stroke-width="3.5"/>
+      <line x1="782" y1="402" x2="760" y2="466" stroke-width="4"/>
+    </g>
+    <polygon points="1004,190 900,150 906,166" fill="#efe7d2"/>
+    <polygon points="1004,204 648,194 600,208 648,224 1004,220" fill="#efe7d2"/>
+    <polygon points="1006,224 752,322 770,292" fill="#efe7d2"/>
+    <polygon points="996,209 700,204 700,212" fill="#14110d"/>
+    <g fill="none" stroke="#efe7d2" stroke-linecap="round">
+      <path d="M 1074 236 A 56 56 0 0 0 1042 216" stroke-width="5"/>
+      <line x1="1090" y1="268" x2="1112" y2="280" stroke-width="4"/>
+    </g>
+    <rect x="0" y="446" width="1280" height="36" fill="#efe7d2"/>
+    <rect x="0" y="446" width="920" height="36" fill="url(#hatchInk)"/>
+    <g fill="none" stroke="#14110d" stroke-width="6" stroke-linecap="round">
+      <path d="M 170 470 C 200 458, 232 458, 260 470"/>
+      <path d="M 372 466 C 402 454, 434 454, 462 466"/>
+      <path d="M 600 472 C 630 460, 662 460, 690 472"/>
+      <path d="M 778 464 C 806 454, 834 454, 860 464"/>
+    </g>
+    <rect x="0" y="482" width="1280" height="238" fill="#14110d"/>
+    <g fill="none" stroke="#2a2218" stroke-width="3" stroke-linecap="round">
+      <path d="M 380 524 C 500 514, 640 528, 800 516"/>
+      <path d="M 420 588 C 540 578, 660 592, 820 580"/>
+      <path d="M 440 652 C 560 642, 680 656, 830 644"/>
+    </g>
+    <g fill="none" stroke="#efe7d2" stroke-linecap="round">
+      <path d="M 470 508 C 520 498, 580 498, 626 510" stroke-width="6"/>
+      <path d="M 660 512 C 700 504, 744 506, 780 516" stroke-width="5"/>
+      <path d="M 398 524 C 444 514, 490 516, 526 528" stroke-width="5"/>
+      <path d="M 430 562 C 520 522, 640 522, 740 568" stroke-width="20"/>
+      <path d="M 510 558 C 580 532, 660 534, 712 562" stroke-width="7"/>
+      <path d="M 470 620 C 570 588, 680 592, 780 636" stroke-width="16"/>
+      <path d="M 556 616 C 620 598, 686 600, 742 624" stroke-width="6"/>
+      <path d="M 520 678 C 610 652, 700 658, 790 696" stroke-width="12"/>
+      <path d="M 300 558 C 356 542, 416 544, 456 560" stroke-width="8"/>
+    </g>
+    <g fill="#efe7d2">
+      <polygon points="556,544 598,524 606,538 564,558"/>
+      <polygon points="704,614 748,602 752,616 708,628"/>
+      <polygon points="618,666 656,656 660,668 622,678"/>
+      <polygon points="382,556 412,542 418,552 388,566"/>
+    </g>
+    <polygon points="812,720 848,606 892,514 922,450 1012,446 1136,434 1280,418 1280,720" fill="#14110d"/>
+    <g clip-path="url(#clipCliffR)" fill="none" stroke="#2a2218" stroke-width="3" stroke-linecap="round">
+      <path d="M 840 540 C 960 528, 1090 544, 1280 530"/>
+      <path d="M 830 588 C 950 576, 1100 592, 1280 578"/>
+      <path d="M 820 636 C 960 624, 1110 640, 1280 626"/>
+      <path d="M 812 684 C 970 672, 1120 688, 1280 674"/>
+      <ellipse cx="1168" cy="606" rx="30" ry="15"/>
+      <ellipse cx="1168" cy="606" rx="15" ry="8"/>
+      <ellipse cx="940" cy="666" rx="22" ry="11"/>
+    </g>
+    <g clip-path="url(#clipCliffR)" fill="none" stroke="#efe7d2" stroke-linecap="round">
+      <path d="M 868 592 L 900 524" stroke-width="7"/>
+      <path d="M 906 484 L 992 474" stroke-width="8"/>
+      <path d="M 1052 468 L 1250 450" stroke-width="8"/>
+      <path d="M 1096 562 L 1166 550" stroke-width="6"/>
+      <path d="M 890 690 L 930 646" stroke-width="7"/>
+    </g>
+    <polygon points="970,452 986,250 1046,250 1062,452" fill="#efe7d2"/>
+    <g clip-path="url(#clipTower)">
+      <rect x="960" y="300" width="116" height="26" fill="#14110d"/>
+      <rect x="960" y="388" width="116" height="24" fill="#14110d"/>
+      <polygon points="970,452 986,250 1008,250 1000,452" fill="#14110d"/>
+      <g fill="none" stroke="#efe7d2" stroke-width="3" stroke-linecap="round">
+        <line x1="984" y1="444" x2="994" y2="264"/>
+        <line x1="994" y1="440" x2="1002" y2="330"/>
+      </g>
+      <rect x="1022" y="422" width="20" height="32" fill="#14110d"/>
+      <circle cx="1032" cy="422" r="10" fill="#14110d"/>
+      <rect x="1036" y="344" width="8" height="22" fill="#14110d"/>
+    </g>
+    <rect x="972" y="236" width="88" height="12" fill="#efe7d2"/>
+    <line x1="972" y1="250" x2="1060" y2="250" stroke="#efe7d2" stroke-width="6"/>
+    <g fill="none" stroke="#efe7d2" stroke-linecap="round">
+      <line x1="966" y1="222" x2="998" y2="222" stroke-width="6"/>
+      <line x1="1036" y1="222" x2="1068" y2="222" stroke-width="6"/>
+      <line x1="972" y1="234" x2="972" y2="216" stroke-width="5"/>
+      <line x1="1062" y1="234" x2="1062" y2="216" stroke-width="5"/>
+    </g>
+    <rect x="996" y="186" width="42" height="52" fill="#14110d"/>
+    <rect x="1002" y="192" width="30" height="40" fill="#efe7d2"/>
+    <line x1="1017" y1="192" x2="1017" y2="232" stroke="#14110d" stroke-width="5"/>
+    <line x1="1002" y1="212" x2="1032" y2="212" stroke="#14110d" stroke-width="4.5"/>
+    <polygon points="984,190 1017,138 1050,190" fill="#efe7d2"/>
+    <g fill="none" stroke="#14110d" stroke-linecap="round">
+      <path d="M 1000 184 L 1017 154 L 1034 184" stroke-width="4"/>
+    </g>
+    <line x1="1017" y1="140" x2="1017" y2="118" stroke="#efe7d2" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1017" cy="114" r="7" fill="#efe7d2"/>
+    <polygon points="0,720 0,548 146,564 286,600 404,660 448,720" fill="#14110d"/>
+    <g clip-path="url(#clipCliffL)" fill="none" stroke="#2a2218" stroke-width="3" stroke-linecap="round">
+      <path d="M 0 606 C 80 600, 170 614, 260 636"/>
+      <path d="M 0 656 C 90 648, 190 664, 300 686"/>
+      <path d="M 20 702 C 120 694, 230 704, 340 714"/>
+      <ellipse cx="120" cy="676" rx="24" ry="11"/>
+    </g>
+    <g clip-path="url(#clipCliffL)" fill="none" stroke="#efe7d2" stroke-linecap="round">
+      <path d="M 0 550 L 144 566 L 284 602 L 400 660 L 444 718" stroke-width="7"/>
+      <path d="M 32 594 L 116 612" stroke-width="8"/>
+      <path d="M 182 620 L 260 638" stroke-width="7"/>
+      <path d="M 326 644 L 386 660" stroke-width="6"/>
+    </g>
+  </svg>
+  <div class="label">021 · 黑白木刻 / Black-and-White Woodcut</div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    var el = document.getElementById('stage');
+    el.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>

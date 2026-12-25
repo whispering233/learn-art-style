@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>028 黑色电影 · 低保真风格原型</title>
+<meta name="description" content="倾斜暗室中，百叶窗硬影斜切过风衣人物与沉黑墙面，半侧受光的面孔、香烟余烬与凸面镜倒影构成黑色电影的低调高反差视觉语法。">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #060607; }
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1280px; height: 720px; overflow: hidden;
+    transform-origin: center center;
+    background: #040405;
+  }
+  #stage svg { display: block; width: 1280px; height: 720px; }
+  .label {
+    position: absolute; left: 30px; bottom: 22px; z-index: 10;
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 18px 10px 14px;
+    font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    font-size: 20px; font-weight: 600; line-height: 1.2; letter-spacing: 0.02em;
+    color: #f4f5f7;
+    background: rgba(5, 5, 6, 0.82);
+    border-left: 4px solid #e3e6e9;
+    border-radius: 2px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+  }
+  .label::before {
+    content: ""; flex: 0 0 auto; width: 9px; height: 9px;
+    background: #e3e6e9; transform: rotate(45deg);
+    box-shadow: 0 0 8px rgba(240, 243, 246, 0.65);
+  }
+</style>
+</head>
+<body>
+<div id="stage" role="img" aria-label="028 黑色电影 风格低保真原型">
+  <svg viewBox="0 0 1280 720" width="1280" height="720" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="bgGrad" cx="0.16" cy="0.22" r="0.95">
+        <stop offset="0" stop-color="#202328"/>
+        <stop offset="0.26" stop-color="#111316"/>
+        <stop offset="0.56" stop-color="#08090b"/>
+        <stop offset="1" stop-color="#030304"/>
+      </radialGradient>
+      <linearGradient id="blindGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#fbfcfd" stop-opacity="0.88"/>
+        <stop offset="0.26" stop-color="#f1f4f6" stop-opacity="0.66"/>
+        <stop offset="0.56" stop-color="#e5e9ed" stop-opacity="0.38"/>
+        <stop offset="0.82" stop-color="#dfe3e7" stop-opacity="0.12"/>
+        <stop offset="1" stop-color="#dfe3e7" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="beamGrad" x1="-120" y1="-140" x2="900" y2="760" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+        <stop offset="0.24" stop-color="#ffffff" stop-opacity="0.95"/>
+        <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.68"/>
+        <stop offset="0.84" stop-color="#ffffff" stop-opacity="0.32"/>
+        <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="beamMask">
+        <polygon points="-180,-150 880,340 880,820 -180,290" fill="url(#beamGrad)" filter="url(#blurHaze)"/>
+      </mask>
+      <g id="blindBands" transform="rotate(14 240 160)" fill="url(#blindGrad)">
+        <rect x="-260" y="-330" width="1420" height="15"/>
+        <rect x="-260" y="-280" width="1420" height="15"/>
+        <rect x="-260" y="-230" width="1420" height="15"/>
+        <rect x="-260" y="-180" width="1420" height="15"/>
+        <rect x="-260" y="-130" width="1420" height="15"/>
+        <rect x="-260" y="-80" width="1420" height="15"/>
+        <rect x="-260" y="-30" width="1420" height="15"/>
+        <rect x="-260" y="20" width="1420" height="15"/>
+        <rect x="-260" y="70" width="1420" height="15"/>
+        <rect x="-260" y="120" width="1420" height="15"/>
+        <rect x="-260" y="170" width="1420" height="15"/>
+        <rect x="-260" y="220" width="1420" height="15"/>
+        <rect x="-260" y="270" width="1420" height="15"/>
+        <rect x="-260" y="320" width="1420" height="15"/>
+        <rect x="-260" y="370" width="1420" height="15"/>
+        <rect x="-260" y="420" width="1420" height="15"/>
+        <rect x="-260" y="470" width="1420" height="15"/>
+        <rect x="-260" y="520" width="1420" height="15"/>
+        <rect x="-260" y="570" width="1420" height="15"/>
+        <rect x="-260" y="620" width="1420" height="15"/>
+        <rect x="-260" y="670" width="1420" height="15"/>
+        <rect x="-260" y="720" width="1420" height="15"/>
+        <rect x="-260" y="770" width="1420" height="15"/>
+      </g>
+      <linearGradient id="beamHaze" x1="0" y1="0" x2="860" y2="640" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#f0f3f6" stop-opacity="0.26"/>
+        <stop offset="0.45" stop-color="#e8ecf0" stop-opacity="0.12"/>
+        <stop offset="1" stop-color="#e8ecf0" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="coatGrad" x1="600" y1="430" x2="1130" y2="700" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#5e6165"/>
+        <stop offset="0.22" stop-color="#33353a"/>
+        <stop offset="0.5" stop-color="#17181b"/>
+        <stop offset="0.78" stop-color="#0a0a0c"/>
+        <stop offset="1" stop-color="#050506"/>
+      </linearGradient>
+      <linearGradient id="coatLit" x1="610" y1="430" x2="870" y2="560" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#82858a"/>
+        <stop offset="0.35" stop-color="#585b61"/>
+        <stop offset="0.72" stop-color="#2e3034"/>
+        <stop offset="1" stop-color="#18191c"/>
+      </linearGradient>
+      <linearGradient id="lapelLit" x1="770" y1="370" x2="840" y2="550" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#c8cbcf"/>
+        <stop offset="0.4" stop-color="#8f9296"/>
+        <stop offset="1" stop-color="#474a4e"/>
+      </linearGradient>
+      <linearGradient id="hatGrad" x1="792" y1="160" x2="928" y2="240" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#75787d"/>
+        <stop offset="0.25" stop-color="#45484c"/>
+        <stop offset="0.6" stop-color="#1c1d20"/>
+        <stop offset="1" stop-color="#09090a"/>
+      </linearGradient>
+      <linearGradient id="faceGrad" x1="812" y1="296" x2="920" y2="340" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#e4e7ea"/>
+        <stop offset="0.14" stop-color="#c9ccd0"/>
+        <stop offset="0.3" stop-color="#8b8e93"/>
+        <stop offset="0.48" stop-color="#4c4f53"/>
+        <stop offset="0.68" stop-color="#1f2023"/>
+        <stop offset="0.86" stop-color="#0c0c0e"/>
+        <stop offset="1" stop-color="#070708"/>
+      </linearGradient>
+      <linearGradient id="mirrorFaceGrad" x1="1124" y1="226" x2="1192" y2="236" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#c2c5c9"/>
+        <stop offset="0.32" stop-color="#76797d"/>
+        <stop offset="0.6" stop-color="#2e3033"/>
+        <stop offset="1" stop-color="#0b0c0e"/>
+      </linearGradient>
+      <linearGradient id="neckGrad" x1="808" y1="348" x2="890" y2="432" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#8f9297"/>
+        <stop offset="0.3" stop-color="#5a5d61"/>
+        <stop offset="0.65" stop-color="#222428"/>
+        <stop offset="1" stop-color="#0a0a0c"/>
+      </linearGradient>
+      <linearGradient id="gloveGrad" x1="718" y1="382" x2="806" y2="456" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#c2c5c9"/>
+        <stop offset="0.35" stop-color="#7b7e83"/>
+        <stop offset="0.7" stop-color="#2c2e31"/>
+        <stop offset="1" stop-color="#0e0e10"/>
+      </linearGradient>
+      <linearGradient id="sleeveGrad" x1="576" y1="566" x2="774" y2="500" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#7e8186"/>
+        <stop offset="0.3" stop-color="#4a4d51"/>
+        <stop offset="0.65" stop-color="#1c1d20"/>
+        <stop offset="1" stop-color="#0b0b0c"/>
+      </linearGradient>
+      <radialGradient id="mirrorGrad" cx="0.36" cy="0.3" r="0.85">
+        <stop offset="0" stop-color="#45484d"/>
+        <stop offset="0.4" stop-color="#202226"/>
+        <stop offset="0.78" stop-color="#0c0d0f"/>
+        <stop offset="1" stop-color="#050506"/>
+      </radialGradient>
+      <linearGradient id="mirrorGlare" x1="1082" y1="116" x2="1214" y2="338" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.07"/>
+        <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <radialGradient id="emberGlow" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+        <stop offset="0.3" stop-color="#ffffff" stop-opacity="0.65"/>
+        <stop offset="0.6" stop-color="#ffffff" stop-opacity="0.18"/>
+        <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="tumblerRim" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
+        <stop offset="0.6" stop-color="#ffffff" stop-opacity="0.16"/>
+        <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="deskGrad" x1="0" y1="590" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#17181b"/>
+        <stop offset="0.4" stop-color="#0d0e10"/>
+        <stop offset="1" stop-color="#050506"/>
+      </linearGradient>
+      <linearGradient id="deskEdge" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#55585c" stop-opacity="0.3"/>
+        <stop offset="0.45" stop-color="#c9ccd0" stop-opacity="0.75"/>
+        <stop offset="0.75" stop-color="#6b6e72" stop-opacity="0.45"/>
+        <stop offset="1" stop-color="#2a2c2f" stop-opacity="0.12"/>
+      </linearGradient>
+      <linearGradient id="glassGrad" x1="1096" y1="552" x2="1170" y2="684" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#e6e9ec" stop-opacity="0.24"/>
+        <stop offset="0.55" stop-color="#c8ccd0" stop-opacity="0.12"/>
+        <stop offset="1" stop-color="#8d9196" stop-opacity="0.2"/>
+      </linearGradient>
+      <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.76">
+        <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+        <stop offset="0.5" stop-color="#000000" stop-opacity="0.12"/>
+        <stop offset="0.82" stop-color="#000000" stop-opacity="0.62"/>
+        <stop offset="1" stop-color="#000000" stop-opacity="0.92"/>
+      </radialGradient>
+      <filter id="blurSmoke" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="4.5"/>
+      </filter>
+      <filter id="blurSmokeThin" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="1.8"/>
+      </filter>
+      <filter id="blurHaze" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="20"/>
+      </filter>
+      <filter id="blurFG" x="-25%" y="-25%" width="150%" height="150%">
+        <feGaussianBlur stdDeviation="5"/>
+      </filter>
+      <filter id="filmGrain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="4" stitchTiles="stitch" result="noise"/>
+        <feColorMatrix in="noise" type="saturate" values="0"/>
+      </filter>
+      <clipPath id="mirrorClip">
+        <ellipse cx="1150" cy="220" rx="92" ry="116"/>
+      </clipPath>
+      <path id="coatPath" d="M574 760 L588 600 C596 522 628 462 678 420 L744 372 L782 352 C802 406 824 442 848 466 C874 438 894 402 904 364 L958 370 L1032 404 L1082 474 L1104 566 L1114 760 Z"/>
+      <path id="headPath" d="M816 262 C808 300 814 340 838 362 C856 378 880 378 898 360 C916 340 922 306 918 272 L914 244 L822 244 Z"/>
+      <path id="hatCrown" d="M786 238 C780 200 792 164 826 152 C858 141 894 148 916 168 C932 184 934 214 930 240 Z"/>
+      <path id="hatBrim" d="M716 250 C744 230 820 220 892 224 C950 228 994 242 1004 258 C988 274 910 276 840 272 C782 268 736 264 716 250 Z"/>
+      <clipPath id="figureClip">
+        <use href="#coatPath"/>
+        <use href="#hatCrown"/>
+        <use href="#hatBrim"/>
+        <use href="#headPath"/>
+      </clipPath>
+    </defs>
+
+    <rect x="0" y="0" width="1280" height="720" fill="#040405"/>
+
+    <g transform="translate(640 360) rotate(-6.5) scale(1.14) translate(-640 -360)">
+      <rect x="-160" y="-160" width="1600" height="1040" fill="url(#bgGrad)"/>
+
+      <ellipse cx="160" cy="100" rx="520" ry="400" fill="#dfe3e7" opacity="0.05"/>
+
+      <g mask="url(#beamMask)">
+        <use href="#blindBands"/>
+      </g>
+
+      <polygon points="-40,-60 120,20 900,470 780,720 -40,470" fill="url(#beamHaze)" filter="url(#blurHaze)" opacity="0.5"/>
+
+      <g>
+        <ellipse cx="1150" cy="220" rx="104" ry="128" fill="#0b0b0d"/>
+        <ellipse cx="1150" cy="220" rx="102" ry="126" fill="none" stroke="#5a5d62" stroke-width="4" opacity="0.75"/>
+        <ellipse cx="1150" cy="220" rx="97" ry="121" fill="none" stroke="#d9dce0" stroke-width="2" opacity="0.45"/>
+        <g clip-path="url(#mirrorClip)">
+          <ellipse cx="1150" cy="220" rx="92" ry="116" fill="url(#mirrorGrad)"/>
+          <path d="M1070 360 C1080 304 1108 274 1148 264 L1176 264 C1218 278 1240 312 1248 360 Z" fill="#15161a"/>
+          <path d="M1074 352 C1084 300 1110 274 1150 264" fill="none" stroke="#b7babf" stroke-width="3.5" opacity="0.55"/>
+          <path d="M1130 230 L1176 228 L1182 276 L1126 276 Z" fill="#0e0f11"/>
+          <ellipse cx="1156" cy="230" rx="32" ry="40" fill="url(#mirrorFaceGrad)"/>
+          <path d="M1128 220 C1126 240 1132 254 1146 264 L1154 262 C1144 250 1140 234 1144 214 Z" fill="#e8ebee" opacity="0.38"/>
+          <path d="M1158 214 C1154 236 1156 252 1164 264 L1176 260 C1164 250 1162 232 1166 214 Z" fill="#0b0c0e" opacity="0.72"/>
+          <ellipse cx="1138" cy="236" rx="3" ry="7" fill="#d6d9dc" opacity="0.45"/>
+          <ellipse cx="1154" cy="214" rx="64" ry="16" fill="#08080a"/>
+          <path d="M1094 212 C1098 202 1114 194 1136 190 C1160 186 1186 190 1206 200 C1186 194 1160 192 1138 196 C1116 198 1100 206 1094 212 Z" fill="#e2e5e8" opacity="0.5"/>
+          <path d="M1116 208 C1114 186 1124 166 1148 158 C1172 150 1194 158 1206 176 C1214 188 1214 198 1212 210 Z" fill="#26282c"/>
+          <path d="M1120 202 C1126 176 1146 160 1172 156" fill="none" stroke="#cfd2d6" stroke-width="3" opacity="0.5"/>
+          <ellipse cx="1150" cy="220" rx="92" ry="116" fill="none" stroke="#000000" stroke-width="26" opacity="0.34"/>
+          <path d="M1076 126 C1104 172 1118 230 1108 292" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.14" filter="url(#blurSmoke)"/>
+          <path d="M1092 130 C1118 180 1128 232 1120 282" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.22"/>
+        </g>
+      </g>
+
+      <use href="#coatPath" fill="url(#coatGrad)"/>
+      <path d="M592 604 C600 526 632 466 682 424 L746 376 L784 358 C804 410 826 446 848 472 L812 566 C764 562 700 574 636 610 Z" fill="url(#coatLit)" opacity="0.86"/>
+      <path d="M692 470 C712 512 720 562 714 616" fill="none" stroke="#0a0a0b" stroke-width="5" opacity="0.5"/>
+      <path d="M742 546 C782 540 818 544 850 558" fill="none" stroke="#0b0b0c" stroke-width="6" opacity="0.45"/>
+      <path d="M778 412 C792 452 802 502 796 554" fill="none" stroke="#d3d6da" stroke-width="2.5" opacity="0.32"/>
+      <polygon points="848,470 827,554 865,548" fill="#0a0a0b"/>
+      <path d="M748 368 L784 356 C802 404 822 440 846 470 L828 552 L792 462 Z" fill="url(#lapelLit)" opacity="0.9"/>
+      <path d="M904 366 C884 400 866 436 848 470 L864 548 L896 452 Z" fill="#222428"/>
+      <path d="M904 364 L958 370 L1032 404 L1082 474" fill="none" stroke="#d6d9dd" stroke-width="4" opacity="0.55"/>
+      <path d="M1082 474 L1104 566 L1114 748" fill="none" stroke="#8a8d92" stroke-width="2.5" opacity="0.35"/>
+      <path d="M588 600 C596 522 628 462 678 420 L744 372" fill="none" stroke="#e8ebee" stroke-width="3.5" opacity="0.6"/>
+      <path d="M744 372 L782 352 C802 406 824 442 848 466 C874 438 894 402 904 364" fill="none" stroke="#f0f2f4" stroke-width="2.5" opacity="0.5"/>
+      <polygon points="744,374 792,346 814,390 794,424 764,404" fill="url(#lapelLit)" opacity="0.85"/>
+
+      <polygon points="818,342 892,340 884,402 848,466 812,396" fill="url(#neckGrad)"/>
+      <path d="M820 344 L842 348 L836 396 L816 380 Z" fill="#cfd2d6" opacity="0.5"/>
+
+      <use href="#headPath" fill="url(#faceGrad)"/>
+      <path d="M816 266 C850 254 888 256 920 274 L920 300 C886 284 850 284 814 296 Z" fill="#060607" opacity="0.9"/>
+      <ellipse cx="838" cy="293" rx="5" ry="2" fill="#e6e9ec" opacity="0.45"/>
+      <path d="M820 300 C818 322 822 342 834 358 L846 360 C830 340 826 318 830 298 Z" fill="#eef0f3" opacity="0.28"/>
+      <path d="M846 296 L840 328 L850 333 Z" fill="#eef0f3" opacity="0.55"/>
+      <path d="M850 296 L858 330 L850 333 Z" fill="#34363a" opacity="0.7"/>
+      <path d="M842 352 Q856 346 870 352 Q856 360 842 352 Z" fill="#232427"/>
+      <path d="M846 358 Q856 354 866 358" fill="none" stroke="#c6c9cd" stroke-width="2" opacity="0.45"/>
+      <path d="M854 368 Q862 372 870 366" fill="none" stroke="#d6d9dc" stroke-width="2.5" opacity="0.35"/>
+      <path d="M840 352 Q856 372 878 362" fill="none" stroke="#0a0a0b" stroke-width="3" opacity="0.4"/>
+
+      <use href="#hatCrown" fill="url(#hatGrad)"/>
+      <path d="M786 236 C830 224 890 224 930 236 L930 252 C890 240 830 240 786 250 Z" fill="#18191c"/>
+      <path d="M792 228 C812 224 836 222 856 222 L856 236 C832 236 810 240 792 244 Z" fill="#d9dce0" opacity="0.6"/>
+      <use href="#hatBrim" fill="#0c0c0e"/>
+      <path d="M722 248 C750 232 820 223 890 226 C906 227 922 229 938 232" fill="none" stroke="#e2e5e8" stroke-width="3" opacity="0.8"/>
+      <path d="M944 234 C968 240 988 248 1000 257" fill="none" stroke="#777a7f" stroke-width="2.5" opacity="0.5"/>
+
+      <path d="M560 720 C566 620 600 544 660 492 C684 472 706 456 724 444 L782 486 C760 512 730 540 706 574 C674 620 660 680 656 740 Z" fill="url(#sleeveGrad)"/>
+      <path d="M600 566 C622 522 652 490 688 466" fill="none" stroke="#c8cbcf" stroke-width="3" opacity="0.55"/>
+      <path d="M716 430 C730 404 752 386 774 380 C790 376 802 384 800 398 C798 410 784 418 772 426 L766 450 C752 462 730 458 716 448 Z" fill="url(#gloveGrad)"/>
+      <path d="M726 406 C724 392 730 378 744 368 C752 362 762 364 762 374 C760 384 752 396 744 410 Z" fill="#b9bcc0" opacity="0.85"/>
+      <path d="M744 370 C750 366 756 368 754 376" fill="none" stroke="#eef0f3" stroke-width="2" opacity="0.6"/>
+      <path d="M740 404 C754 396 768 392 780 392" fill="none" stroke="#2a2c2f" stroke-width="2.5" opacity="0.7"/>
+      <path d="M736 418 C752 412 764 408 776 408" fill="none" stroke="#2a2c2f" stroke-width="2.5" opacity="0.7"/>
+      <path d="M724 438 C740 408 760 390 780 382" fill="none" stroke="#eef0f3" stroke-width="2.5" opacity="0.6"/>
+
+      <line x1="748" y1="392" x2="682" y2="368" stroke="#e8eaec" stroke-width="6" stroke-linecap="round"/>
+      <line x1="742" y1="390" x2="692" y2="372" stroke="#b9bcc0" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+      <circle cx="678" cy="365" r="34" fill="url(#emberGlow)" opacity="0.85"/>
+      <circle cx="678" cy="365" r="5" fill="#ffffff"/>
+
+      <g fill="none" stroke="#f2f4f6" stroke-linecap="round" filter="url(#blurSmoke)">
+        <path d="M674 354 C652 314 628 296 638 258 C648 224 614 204 600 170 C586 136 610 102 584 66" stroke-width="16" opacity="0.2"/>
+        <path d="M666 346 C636 312 610 302 618 268 C626 236 590 224 572 192 C554 160 568 124 540 92" stroke-width="9" opacity="0.16"/>
+        <path d="M684 352 C664 322 648 306 656 276 C664 246 640 226 624 200" stroke-width="6" opacity="0.14"/>
+      </g>
+      <g fill="none" stroke="#f7f8fa" stroke-linecap="round" filter="url(#blurSmokeThin)">
+        <path d="M674 352 C652 312 630 294 640 256 C650 222 616 202 602 168 C588 134 612 100 586 64" stroke-width="4" opacity="0.24"/>
+        <path d="M664 344 C634 310 608 300 616 266 C624 234 588 222 570 190 C552 158 566 122 538 90" stroke-width="2.5" opacity="0.2"/>
+      </g>
+
+      <g clip-path="url(#figureClip)" mask="url(#beamMask)" opacity="0.42">
+        <use href="#blindBands"/>
+      </g>
+
+      <polygon points="0,720 0,662 470,624 1280,556 1280,720" fill="url(#deskGrad)"/>
+      <path d="M0 662 L470 624 L1280 556" fill="none" stroke="url(#deskEdge)" stroke-width="3"/>
+      <ellipse cx="540" cy="680" rx="230" ry="26" fill="#c7cace" opacity="0.07"/>
+
+      <g filter="url(#blurFG)">
+        <polygon points="0,720 0,600 150,654 330,720" fill="#030304"/>
+        <polygon points="1094,556 1174,546 1158,678 1116,686" fill="url(#glassGrad)"/>
+        <ellipse cx="1134" cy="551" rx="42" ry="10" fill="none" stroke="#e9ecef" stroke-width="4" opacity="0.75"/>
+        <ellipse cx="1136" cy="554" rx="30" ry="14" fill="url(#tumblerRim)"/>
+        <polygon points="1106,614 1160,606 1154,674 1118,682" fill="#edf0f2" opacity="0.16"/>
+        <line x1="1110" y1="572" x2="1122" y2="652" stroke="#f5f7f9" stroke-width="5" opacity="0.65"/>
+        <ellipse cx="964" cy="658" rx="78" ry="22" fill="#1a1b1e"/>
+        <ellipse cx="964" cy="652" rx="56" ry="13" fill="#08080a"/>
+        <path d="M896 654 C920 640 1008 640 1032 654" fill="none" stroke="#c2c5c9" stroke-width="3.5" opacity="0.55"/>
+        <line x1="928" y1="650" x2="1006" y2="640" stroke="#e5e7ea" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="1010" cy="639" r="16" fill="url(#emberGlow)" opacity="0.7"/>
+        <circle cx="1010" cy="639" r="4" fill="#ffffff"/>
+      </g>
+    </g>
+
+    <rect x="0" y="0" width="1280" height="720" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1280" height="720" filter="url(#filmGrain)" opacity="0.13" style="mix-blend-mode: overlay"/>
+  </svg>
+  <div class="label">028 · 黑色电影 / Film noir</div>
+</div>
+<script>
+(function () {
+  function fit() {
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    var el = document.getElementById('stage');
+    el.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>
