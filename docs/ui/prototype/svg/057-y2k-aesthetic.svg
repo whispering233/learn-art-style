@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="st-title st-desc">
+<title id="st-title">057 千禧年未来感·Y2K</title>
+<desc id="st-desc">原创千禧年未来感矢量插画：半透明冰蓝翻盖设备悬浮在银白镜面地台上方，液态铬环带绕过镜面圆盘与虹彩光盘，气泡与星芒点缀高明度的洁净空间。</desc>
+<defs>
+  <linearGradient id="ykBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fdfeff"/>
+    <stop offset="0.46" stop-color="#eef4ff"/>
+    <stop offset="0.74" stop-color="#e2ecff"/>
+    <stop offset="1" stop-color="#f7faff"/>
+  </linearGradient>
+  <radialGradient id="ykGlowPink" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#ffc4f2" stop-opacity="0.85"/>
+    <stop offset="0.52" stop-color="#e2c4ff" stop-opacity="0.42"/>
+    <stop offset="1" stop-color="#e2c4ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ykGlowCyan" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#b4efff" stop-opacity="0.82"/>
+    <stop offset="0.55" stop-color="#cfeaff" stop-opacity="0.4"/>
+    <stop offset="1" stop-color="#cfeaff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ykFloor" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#d7e6ff"/>
+    <stop offset="0.44" stop-color="#e9f1ff"/>
+    <stop offset="1" stop-color="#fcfdff"/>
+  </linearGradient>
+  <linearGradient id="ykHorizon" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+    <stop offset="0.22" stop-color="#c3d8ff" stop-opacity="0.9"/>
+    <stop offset="0.5" stop-color="#ffffff" stop-opacity="1"/>
+    <stop offset="0.78" stop-color="#c3d8ff" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ykChrome" x1="0.05" y1="0" x2="0.95" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.14" stop-color="#cfeaff"/>
+    <stop offset="0.28" stop-color="#6f9bff"/>
+    <stop offset="0.4" stop-color="#f6fcff"/>
+    <stop offset="0.52" stop-color="#a8c6ff"/>
+    <stop offset="0.64" stop-color="#e9d9ff"/>
+    <stop offset="0.78" stop-color="#ffffff"/>
+    <stop offset="0.9" stop-color="#97b4f0"/>
+    <stop offset="1" stop-color="#e6f3ff"/>
+  </linearGradient>
+  <linearGradient id="ykRibbon" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.18" stop-color="#bfe4ff"/>
+    <stop offset="0.36" stop-color="#7ba4ff"/>
+    <stop offset="0.5" stop-color="#f4fbff"/>
+    <stop offset="0.64" stop-color="#b6c8ff"/>
+    <stop offset="0.8" stop-color="#e2c9ff"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="ykDisc" x1="0.1" y1="0" x2="0.85" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.2" stop-color="#d9e9ff"/>
+    <stop offset="0.4" stop-color="#a3c0f4"/>
+    <stop offset="0.52" stop-color="#f7fbff"/>
+    <stop offset="0.66" stop-color="#c7d8ff"/>
+    <stop offset="0.82" stop-color="#ead9ff"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <radialGradient id="ykPinkReflect" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#ff9be6" stop-opacity="0.85"/>
+    <stop offset="0.55" stop-color="#d59bff" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#c7b1ff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ykShell" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f2fbff"/>
+    <stop offset="0.25" stop-color="#96d4ff"/>
+    <stop offset="0.52" stop-color="#5591f4"/>
+    <stop offset="0.76" stop-color="#3a6ee0"/>
+    <stop offset="1" stop-color="#74a9ff"/>
+  </linearGradient>
+  <linearGradient id="ykShellLight" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.3" stop-color="#cbeeff"/>
+    <stop offset="0.62" stop-color="#7db8f8"/>
+    <stop offset="0.86" stop-color="#5a92ec"/>
+    <stop offset="1" stop-color="#9cc8ff"/>
+  </linearGradient>
+  <linearGradient id="ykInner" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2b5fd6"/>
+    <stop offset="1" stop-color="#15318f"/>
+  </linearGradient>
+  <linearGradient id="ykScreen" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.45" stop-color="#d8f2ff"/>
+    <stop offset="1" stop-color="#93ceff"/>
+  </linearGradient>
+  <linearGradient id="ykCd" x1="0.05" y1="0.1" x2="0.9" y2="0.95">
+    <stop offset="0" stop-color="#ffd7f5"/>
+    <stop offset="0.16" stop-color="#d9c8ff"/>
+    <stop offset="0.32" stop-color="#c4e8ff"/>
+    <stop offset="0.5" stop-color="#ffffff"/>
+    <stop offset="0.66" stop-color="#ffe0f6"/>
+    <stop offset="0.82" stop-color="#c9d8ff"/>
+    <stop offset="1" stop-color="#ffd7f3"/>
+  </linearGradient>
+  <radialGradient id="ykBubble" cx="0.35" cy="0.3" r="0.72">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+    <stop offset="0.35" stop-color="#e2f5ff" stop-opacity="0.35"/>
+    <stop offset="0.72" stop-color="#cdd9ff" stop-opacity="0.2"/>
+    <stop offset="1" stop-color="#ffd3f7" stop-opacity="0.6"/>
+  </radialGradient>
+  <radialGradient id="ykSpark" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.55" stop-color="#eaf4ff"/>
+    <stop offset="1" stop-color="#ffd9f6"/>
+  </radialGradient>
+  <radialGradient id="ykReflectBlue" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#7fb6ff" stop-opacity="0.55"/>
+    <stop offset="0.6" stop-color="#9fc4ff" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#cfe1ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ykReflectViolet" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#bfa6ff" stop-opacity="0.5"/>
+    <stop offset="1" stop-color="#d9c8ff" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="ykDiscClip"><circle cx="640" cy="292" r="200"/></clipPath>
+  <clipPath id="ykCdClip"><circle cx="986" cy="236" r="94"/></clipPath>
+  <clipPath id="ykFrontClip"><rect x="0" y="436" width="1280" height="284"/></clipPath>
+  <path id="ykStar" d="M0,-1 C0.14,-0.34 0.34,-0.14 1,0 C0.34,0.14 0.14,0.34 0,1 C-0.14,0.34 -0.34,0.14 -1,0 C-0.34,-0.14 -0.14,-0.34 0,-1 Z"/>
+</defs>
+
+<rect x="0" y="0" width="1280" height="720" fill="url(#ykBg)"/>
+<ellipse cx="300" cy="168" rx="340" ry="230" fill="url(#ykGlowPink)"/>
+<ellipse cx="1016" cy="166" rx="330" ry="220" fill="url(#ykGlowCyan)"/>
+<ellipse cx="640" cy="432" rx="430" ry="250" fill="#ffffff" opacity="0.46"/>
+
+<rect x="0" y="552" width="1280" height="168" fill="url(#ykFloor)"/>
+<rect x="0" y="550" width="1280" height="4" fill="url(#ykHorizon)"/>
+<ellipse cx="620" cy="646" rx="232" ry="42" fill="url(#ykReflectBlue)"/>
+<ellipse cx="990" cy="608" rx="118" ry="24" fill="url(#ykReflectViolet)" opacity="0.8"/>
+<ellipse cx="252" cy="602" rx="76" ry="18" fill="url(#ykReflectBlue)" opacity="0.65"/>
+<rect x="520" y="590" width="200" height="58" rx="29" fill="#8fc0ff" opacity="0.13"/>
+<rect x="906" y="576" width="168" height="20" rx="10" fill="#b2c8ff" opacity="0.16"/>
+<rect x="96" y="626" width="230" height="5" rx="2.5" fill="#ffffff" opacity="0.72"/>
+<rect x="682" y="674" width="260" height="5" rx="2.5" fill="#ffffff" opacity="0.68"/>
+<rect x="344" y="690" width="180" height="4" rx="2" fill="#a9c7ff" opacity="0.45"/>
+<ellipse cx="1132" cy="628" rx="34" ry="9" fill="none" stroke="#b8d4ff" stroke-width="2.5" opacity="0.6"/>
+<ellipse cx="264" cy="586" rx="22" ry="6" fill="none" stroke="#b8d4ff" stroke-width="2" opacity="0.55"/>
+
+<circle cx="640" cy="292" r="218" fill="#ffffff" opacity="0.4"/>
+<circle cx="640" cy="292" r="208" fill="url(#ykDisc)"/>
+<g clip-path="url(#ykDiscClip)">
+  <ellipse cx="708" cy="352" rx="164" ry="120" fill="url(#ykPinkReflect)"/>
+  <ellipse cx="592" cy="238" rx="124" ry="84" fill="#c9f0ff" opacity="0.6"/>
+  <polygon points="494,106 574,106 762,478 682,478" fill="#ffffff" opacity="0.5"/>
+  <polygon points="602,106 638,106 826,478 790,478" fill="#ffffff" opacity="0.4"/>
+  <path d="M456,412 A 204 204 0 0 0 828,412" fill="none" stroke="#ff9be6" stroke-width="22" opacity="0.5"/>
+</g>
+<circle cx="640" cy="292" r="208" fill="none" stroke="url(#ykChrome)" stroke-width="10"/>
+<circle cx="640" cy="292" r="183" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.65"/>
+<path d="M474,186 A 208 208 0 0 1 728,116" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.92"/>
+
+<g transform="rotate(7 640 372)">
+  <ellipse cx="640" cy="372" rx="512" ry="142" fill="none" stroke="url(#ykRibbon)" stroke-width="24"/>
+  <ellipse cx="640" cy="372" rx="512" ry="142" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-dasharray="180 420 130 500" opacity="0.78"/>
+  <ellipse cx="640" cy="372" rx="512" ry="142" fill="none" stroke="#9fb8ff" stroke-width="4" stroke-dasharray="64 300" stroke-dashoffset="140" opacity="0.5"/>
+</g>
+
+<circle cx="986" cy="236" r="104" fill="#ffffff" opacity="0.35"/>
+<circle cx="986" cy="236" r="96" fill="url(#ykCd)" stroke="#ffffff" stroke-width="3"/>
+<g clip-path="url(#ykCdClip)">
+  <polygon points="986,236 986,136 1024,144" fill="#ff9be6" opacity="0.5"/>
+  <polygon points="986,236 1082,202 1084,242" fill="#a9c0ff" opacity="0.48"/>
+  <polygon points="986,236 1066,314 1032,326" fill="#9be8ff" opacity="0.5"/>
+  <polygon points="986,236 948,336 904,304" fill="#ffd0f4" opacity="0.55"/>
+  <polygon points="986,236 884,224 890,180" fill="#c9b8ff" opacity="0.5"/>
+  <polygon points="986,236 936,140 968,136" fill="#d6f4ff" opacity="0.55"/>
+  <circle cx="986" cy="236" r="70" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.7"/>
+  <circle cx="986" cy="236" r="48" fill="none" stroke="#e6f2ff" stroke-width="1.6" opacity="0.65"/>
+  <polygon points="900,120 986,236 962,352 1010,352 986,236 1040,120" fill="#ffffff" opacity="0.28"/>
+</g>
+<circle cx="986" cy="236" r="96" fill="none" stroke="url(#ykChrome)" stroke-width="6"/>
+<circle cx="986" cy="236" r="30" fill="url(#ykChrome)" stroke="#ffffff" stroke-width="2"/>
+<circle cx="986" cy="236" r="14" fill="#f0f6ff" stroke="#9fb8ff" stroke-width="2.5"/>
+<path d="M920,182 A 92 92 0 0 1 992,146" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+
+<g transform="translate(428,146) rotate(-6 95 172)">
+  <rect x="0" y="0" width="190" height="152" rx="40" fill="url(#ykShellLight)" opacity="0.92"/>
+  <rect x="0" y="0" width="190" height="152" rx="40" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <rect x="10" y="10" width="170" height="132" rx="30" fill="url(#ykInner)" opacity="0.4"/>
+  <rect x="22" y="22" width="146" height="92" rx="16" fill="url(#ykScreen)" opacity="0.94"/>
+  <rect x="22" y="22" width="146" height="92" rx="16" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="76" y="11" width="38" height="8" rx="4" fill="#ffffff" opacity="0.65"/>
+  <circle cx="48" cy="52" r="12" fill="#ffffff" opacity="0.9"/>
+  <polygon points="44,45 55,52 44,59" fill="#3a6ee0"/>
+  <rect x="70" y="38" width="76" height="8" rx="4" fill="#7ba4ff" opacity="0.75"/>
+  <rect x="70" y="54" width="50" height="7" rx="3.5" fill="#a9c7ff" opacity="0.8"/>
+  <rect x="42" y="86" width="106" height="7" rx="3.5" fill="#7ba4ff" opacity="0.72"/>
+  <circle cx="112" cy="89.5" r="6.5" fill="#ffffff" stroke="#6f9bff" stroke-width="2"/>
+  <rect x="16" y="28" width="10" height="98" rx="5" fill="#ffffff" opacity="0.68"/>
+  <rect x="30" y="40" width="4" height="42" rx="2" fill="#ffffff" opacity="0.52"/>
+
+  <rect x="0" y="158" width="190" height="192" rx="40" fill="url(#ykShell)" opacity="0.93"/>
+  <rect x="0" y="158" width="190" height="192" rx="40" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <rect x="10" y="168" width="170" height="172" rx="30" fill="url(#ykInner)" opacity="0.45"/>
+  <rect x="24" y="182" width="142" height="64" rx="12" fill="#1b3fa8" opacity="0.55"/>
+  <rect x="24" y="182" width="142" height="64" rx="12" fill="none" stroke="#86c8ff" stroke-width="1.4" opacity="0.6"/>
+  <path d="M30,196 H70 V212 H94" fill="none" stroke="#a8e4ff" stroke-width="2.2" opacity="0.82"/>
+  <path d="M162,196 H138 V212" fill="none" stroke="#a8e4ff" stroke-width="2.2" opacity="0.82"/>
+  <rect x="92" y="194" width="44" height="28" rx="6" fill="#0f2a7a" opacity="0.82"/>
+  <circle cx="66" cy="230" r="7" fill="#7fd4ff" opacity="0.82"/>
+  <circle cx="150" cy="230" r="5" fill="#ffffff" opacity="0.72"/>
+  <circle cx="95" cy="286" r="46" fill="#e9f6ff" opacity="0.66"/>
+  <circle cx="95" cy="286" r="46" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="95" cy="286" r="32" fill="none" stroke="#a9c7ff" stroke-width="1.6"/>
+  <circle cx="95" cy="286" r="15" fill="url(#ykShell)" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="95" cy="250" r="3.5" fill="#3a6ee0"/>
+  <circle cx="131" cy="286" r="3.5" fill="#3a6ee0"/>
+  <circle cx="95" cy="322" r="3.5" fill="#3a6ee0"/>
+  <circle cx="59" cy="286" r="3.5" fill="#3a6ee0"/>
+  <rect x="18" y="188" width="10" height="140" rx="5" fill="#ffffff" opacity="0.64"/>
+  <rect x="32" y="200" width="4" height="66" rx="2" fill="#ffffff" opacity="0.5"/>
+  <path d="M26,330 Q95,358 164,330" fill="none" stroke="#bfe6ff" stroke-width="3" opacity="0.6"/>
+  <circle cx="174" cy="180" r="4" fill="#ffffff" opacity="0.82"/>
+  <rect x="8" y="145" width="174" height="20" rx="10" fill="url(#ykChrome)" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="24" cy="155" r="4.5" fill="#ffffff"/>
+  <circle cx="166" cy="155" r="4.5" fill="#ffffff"/>
+</g>
+
+<g clip-path="url(#ykFrontClip)">
+  <g transform="rotate(7 640 372)">
+    <ellipse cx="640" cy="372" rx="512" ry="142" fill="none" stroke="url(#ykRibbon)" stroke-width="26"/>
+    <ellipse cx="640" cy="372" rx="512" ry="142" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-dasharray="120 280 90 360" opacity="0.8"/>
+    <ellipse cx="640" cy="372" rx="512" ry="142" fill="none" stroke="#ffc7f2" stroke-width="6" opacity="0.35"/>
+  </g>
+</g>
+
+<g>
+  <circle cx="250" cy="220" r="34" fill="url(#ykBubble)" stroke="#ffffff" stroke-width="2.2"/>
+  <path d="M228,200 A 27 27 0 0 1 250,192" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="232" cy="150" r="16" fill="url(#ykBubble)" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="1106" cy="422" r="42" fill="url(#ykBubble)" stroke="#ffffff" stroke-width="2.2"/>
+  <circle cx="1106" cy="422" r="38" fill="none" stroke="#a9c7ff" stroke-width="1.5" opacity="0.5"/>
+  <path d="M1080,398 A 33 33 0 0 1 1104,388" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="1124" cy="440" r="5" fill="#ffd6f7" opacity="0.82"/>
+  <circle cx="1184" cy="300" r="20" fill="url(#ykBubble)" stroke="#ffffff" stroke-width="2"/>
+  <path d="M1172,289 A 15 15 0 0 1 1184,284" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="620" cy="116" r="26" fill="url(#ykBubble)" stroke="#ffffff" stroke-width="2"/>
+  <path d="M604,100 A 20 20 0 0 1 620,94" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="884" cy="520" r="22" fill="url(#ykBubble)" stroke="#ffffff" stroke-width="2"/>
+  <path d="M870,506 A 17 17 0 0 1 884,502" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="156" cy="430" r="14" fill="url(#ykBubble)" stroke="#ffffff" stroke-width="1.6"/>
+  <circle cx="762" cy="176" r="14" fill="url(#ykBubble)" stroke="#ffffff" stroke-width="1.6"/>
+</g>
+
+<g fill="url(#ykSpark)">
+  <use href="#ykStar" transform="translate(770,88) scale(24)"/>
+  <use href="#ykStar" transform="translate(330,322) scale(18)"/>
+  <use href="#ykStar" transform="translate(1152,516) scale(20)"/>
+  <use href="#ykStar" transform="translate(520,92) scale(14)"/>
+  <use href="#ykStar" transform="translate(1044,112) scale(16)"/>
+  <use href="#ykStar" transform="translate(58,300) scale(14)"/>
+  <use href="#ykStar" transform="translate(1238,178) scale(12)"/>
+  <use href="#ykStar" transform="translate(852,376) scale(11)"/>
+</g>
+
+<circle cx="1202" cy="218" r="14" fill="url(#ykChrome)" opacity="0.9"/>
+<circle cx="348" cy="502" r="10" fill="url(#ykChrome)" opacity="0.85"/>
+<circle cx="838" cy="432" r="7" fill="url(#ykChrome)" opacity="0.8"/>
+<circle cx="392" cy="94" r="9" fill="url(#ykChrome)" opacity="0.85"/>
+</svg>
