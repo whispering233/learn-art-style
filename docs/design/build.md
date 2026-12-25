@@ -5,7 +5,7 @@
 ## 环境
 
 - 浏览器：Chrome 已安装于 `C:/Program Files/Google/Chrome/Application/chrome.exe`（headless 模式可用）。
-- Python 3.13（`python` 命令）：校验脚本以标准库为主，PNG 像素非空检测使用本机已装 PIL/numpy（仅校验期使用，不是运行时依赖）。
+- Python 3.13（`python` 命令）：校验脚本以标准库为主，XML 解析用本机已装 defusedxml、PNG 像素非空检测用 PIL/numpy（均仅校验期使用，不是运行时依赖）。
 - Node.js 24（可选；仅运行内置脚本时使用）。
 - Git Bash 用于命令行示例。
 

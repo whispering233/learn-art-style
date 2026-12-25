@@ -26,7 +26,7 @@
 | SVG 示例 | 原生 SVG 1.1/2 元素 | 纯矢量、无位图、可离线渲染 |
 | 画廊 | 原生 HTML + 内联 CSS/JS/JSON | 单文件离线、无网络请求 |
 | 渲染 | Chrome headless（本机已安装） | 1280×720 预览与校验，无需安装 Playwright |
-| 校验/构建脚本 | Python 3 标准库（XML、正则、PNG 头解析）+ 校验期可用本机已装 PIL/numpy 算像素方差（非运行时依赖） | 环境已有 Python 3.13 与 PIL/numpy，无运行时第三方依赖 |
+| 校验/构建脚本 | Python 3 标准库 + 校验期可用本机已装 defusedxml（XML 解析）、PIL/numpy（像素方差） | 均为校验期依赖，非运行时依赖；环境已有 Python 3.13、defusedxml、PIL/numpy |
 | 子代理调度 | pi-subagents 内置 researcher / worker / reviewer / evidence-auditor | 工具边界清晰，最大并发 8 |
 
 ## 约束
