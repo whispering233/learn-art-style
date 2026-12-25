@@ -1,22 +1,10 @@
 # 任务卡片清单
 
-> 仅主会话可修改本文件。编号 T07–T11 为当前批次；每张卡完成并验证后立即删除该卡并修复其他卡的依赖引用。编号不复用。
+> 仅主会话可修改本文件。编号 T08–T11 为当前批次；每张卡完成并验证后立即删除该卡并修复其他卡的依赖引用。编号不复用。
 
-**批次依赖**：T07–T10 互不依赖（改动范围无交集），按顺序执行以避免 worktree 合并冲突；T11 依赖 T07–T10 全部完成。并发上限 8；每卡前置步骤 0 `scripts/validate.py` 必须先完成。
+**批次依赖**：T08–T10 互不依赖（改动范围无交集），按顺序执行以避免 worktree 合并冲突；T11 依赖 T08–T10 全部完成。并发上限 8；每卡前置步骤 0 `scripts/validate.py` 必须先完成。
 
 ## 任务卡
-
-### T07 风格 061–070 研究文档、低保真原型与 SVG 示例
-
-- **目标**：完成 061–070 共 10 种风格的 12 节深度研究文档、1280×720 低保真 HTML 原型（含 `preview.png`）与独立 SVG 示例，全部通过自动校验与独立验证。
-- **改动范围**：`docs/research/styles/{061-german-expressionism-die-bruecke,062-pictorialism,063-new-vision-photography,064-early-film-hand-coloring,065-rococo,066-false-color-infrared-photography,067-tilt-shift-miniature-faking,068-vhs-aesthetic,069-chinese-oldcore,070-liminal-space}.md`；`docs/ui/prototype/lowfi/{061-german-expressionism-die-bruecke,062-pictorialism,063-new-vision-photography,064-early-film-hand-coloring,065-rococo,066-false-color-infrared-photography,067-tilt-shift-miniature-faking,068-vhs-aesthetic,069-chinese-oldcore,070-liminal-space}/`；`docs/ui/prototype/svg/{061-german-expressionism-die-bruecke,062-pictorialism,063-new-vision-photography,064-early-film-hand-coloring,065-rococo,066-false-color-infrared-photography,067-tilt-shift-miniature-faking,068-vhs-aesthetic,069-chinese-oldcore,070-liminal-space}.svg`；不改索引、设计文档、脚本、画廊与 `docs/design/tasks.md`。
-- **依赖**：无（按顺序执行）
-- **验收**：
-  1. `python scripts/validate.py --range 061-070` 通过：10 篇文档（12 节、1800–3300 汉字、≥5 来源且 ≥2 权威、front matter 一致）、10 个 HTML 自包含、10 张 `preview.png` 为 1280×720 非空、10 个 SVG 合规。
-  2. 2 个独立 `reviewer` 各负责 5 个风格（各 ≤25 次工具调用），文档/预览/SVG 全部 PASS；`evidence-auditor` 抽 4 条主张无 contradicted。
-  3. 10 张 `preview.png` 标签可读、无空白或裁切；10 张 SVG 纯矢量、无可见文字、风格可辨；均未引用参考原图。
-- **回滚**：`git revert <sha>`；无数据迁移
-- **参考**：`docs/design/10-style-doc-spec.md`、`docs/design/20-prototype-spec.md`、`docs/design/test.md`、`docs/research/00-overview.md`
 
 ### T08 风格 071–080 研究文档、低保真原型与 SVG 示例
 
@@ -58,7 +46,7 @@
 
 - **目标**：交付 `docs/ui/prototype/index.html` 离线画廊（100 个风格卡片、搜索、分类筛选、原型/SVG/文档跳转），并完成全量自动校验与全局目视抽查。
 - **改动范围**：`docs/ui/prototype/index.html`；不改 100 篇文档、原型、SVG、索引与设计文档。
-- **依赖**：T07–T10 全部完成并合并到 main。
+- **依赖**：T08–T10 全部完成并合并到 main。
 - **验收**：
   1. `python scripts/validate.py` 全部通过（含画廊 100 条记录、所有相对路径存在、无外链资源）。
   2. 按 `docs/design/30-gallery-spec.md` 5 条验收：100 卡片无断链；3 个关键词与 2 个分类筛选结果正确；375px 与 1280px 无横向溢出；离线 `file://` 无网络请求错误；内链均存在。
