@@ -9,14 +9,14 @@
 - **依赖**：无
 - **验收**：
   1. `python scripts/build_site.py --check` 通过；`site/index.html`、`site/gallery/index.html`、103 篇研究文档 HTML 与 `site/svg/NNN-slug.svg` × 100 存在，`docs/ui/prototype/` 不存在。
-  2. `site/gallery/index.html` 内联 `styles-data` JSON 为 100 条且仅含 `svg`/`doc` 路径；105 个站点 HTML 页面均含共享样式、导航、作者声明「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」与 `meta author`，站内相对链接全部存在且不引用 `.md` 或外部资源。
+  2. `site/gallery/index.html` 内联 `styles-data` JSON 为 100 条且仅含 `svg`/`doc` 路径；105 个站点 HTML 页面均含共享样式、导航、作者声明「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」与 `meta author`，站内 `href`/`src` 相对链接全部存在且不指向 `.md` 或外部资源。
   3. 画廊保留搜索/分类筛选/结果计数，文档页包含目录、元信息、上下篇与返回画廊/查看 SVG/返回研究总览入口。
 - **回滚**：`git revert <sha>`；无数据迁移。
 - **参考**：`docs/design/40-site-spec.md`、`docs/design/30-gallery-spec.md`、`docs/design/20-prototype-spec.md`、`docs/ui/DESIGN.md`
 
 ### T02 校验脚本与文档同步
 - **目标**：`python scripts/validate.py` 按新站点/仅 SVG 规范全量通过，研究索引/方法/参考、README、AGENTS 与 CHANGELOG 与新路径一致并包含作者声明。
-- **改动范围**：`scripts/validate.py`、`docs/research/00-overview.md`、`docs/research/10-research-method.md`、`docs/research/20-reference-projects.md`、`README.md`、`AGENTS.md`、`CHANGELOG.md`；不改 `site/**`、`scripts/build_site.py`、`docs/design/*`。
+- **改动范围**：`scripts/validate.py`、`docs/research/00-overview.md`、`docs/research/10-research-method.md`、`docs/research/20-reference-projects.md`、`README.md`、`AGENTS.md`、`CHANGELOG.md`、`site/research/00-overview.html`、`site/research/10-research-method.html`、`site/research/20-reference-projects.html`（由文档同步重新生成）；不改其他 `site/**`、`scripts/build_site.py`、`docs/design/*`。
 - **依赖**：T01
 - **验收**：
   1. `python scripts/validate.py` 全量输出 PASS；`python scripts/build_site.py --check` 通过。
