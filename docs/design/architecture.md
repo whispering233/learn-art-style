@@ -45,7 +45,7 @@
 - 站点页面在 `file://` 下完整工作：不依赖 `fetch()`、ES Module、Service Worker；画廊搜索使用内联经典 `<script>`。
 - 所有站内链接与资源使用相对路径，兼容 GitHub Pages 项目子路径 `/learn-art-style/`。
 - 所有页面不引用外部 URL、图片、字体或脚本作为资源；外部链接只作普通 `<a href>`。
-- 站点的导航、页脚、画廊、研究总览与文档元信息不显示来源视频、视频时间码、视频原句列或来源视频链接；来源说明只保留在 `README.md`。
+- 站点的导航、页脚、画廊、研究总览与文档元信息不显示来源视频、视频时间码、视频原句列或来源视频链接；风格正文中的来源视频引述在渲染时中性化为「提示语」；来源说明只保留在 `README.md`。
 - 参考原图只存在于本地 `references/art-styles/`，不进入 git、不进入产物。
 - 不复制第三方数据集/词条/提示词/图片；外部参考只借鉴结构与证据方法（详见 `docs/research/20-reference-projects.md`）。
 - `site/css/site.css` 是全局共享样式与 tokens 的唯一样式源；不引入 `heti`/`han.css` 整包。

@@ -39,7 +39,7 @@
 - 引用共享样式：首页 `css/site.css`，研究总览 `../css/site.css`，风格阅读页 `../../css/site.css`。
 - 统一页头：站点名链接到 `index.html`；导航仅两项——「画廊」（指向首页 `index.html`）与「研究总览」（指向 `research/00-overview.html`）；当前页使用 `aria-current="page"`。
 - 统一页脚：仅显示作者声明「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；**不显示参考视频来源、B站链接或任何来源视频信息**。
-- 站点页面不出现以下视频来源信息：`参考视频来源`、`视频起始时间码`、`BV1iV1jzqEM5`、`bilibili.com` 来源链接；来源说明只在 `README.md` 保留。
+- 站点页面不出现以下来源视频信息：`参考视频来源`、`视频起始时间码`、`视频时间码`、`视频原句`、`视频句`、`视频说`、`视频主持形象`、`原句`、`BV1iV1jzqEM5`、`bilibili.com` 来源链接；来源说明只在 `README.md` 保留。
 
 ### 画廊首页（`site/index.html`）
 

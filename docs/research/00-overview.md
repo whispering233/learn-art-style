@@ -138,6 +138,5 @@
 - 研究文档：`docs/research/styles/NNN-slug.md`
 - 阅读页：`site/research/styles/NNN-slug.html`
 - SVG 示例：`site/svg/NNN-slug.svg`
-- 站点首页：`site/index.html`
-- 研究总览：`site/research/00-overview.html`
 - 站点首页（画廊）：`site/index.html`
+- 研究总览：`site/research/00-overview.html`

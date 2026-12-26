@@ -2,6 +2,8 @@
 
 本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。
 
+当前版本：`v0.2.0`（变更记录见 [CHANGELOG.md](CHANGELOG.md)）。
+
 以 100 种艺术风格为对象的调研与静态图鉴网站。风格索引来自 B 站视频《100种艺术风格 × AI娘》（BV1iV1jzqEM5）的 100 张参考图与画面标签；交付内容：
 
 - 100 篇 12 节风格研究文档（含来源与证据核验），以及仓库内部保留的调研方法与外部参考文档（不发布到站点）
@@ -34,7 +36,7 @@ site/                         # 对外发布的静态站点（生成物已提交
 docs/
   docs-map.md                 # 文档地图
   design/                     # 设计、规范与验证文档
-  research/                   # 调研方法、外部参考（内部文档）、100 篇风格研究 Markdown
+  research/                   # 研究总览索引、调研方法与外部参考（内部文档）、100 篇风格研究 Markdown
     styles/NNN-slug.md        # 100 篇风格研究源文档
   ui/DESIGN.md                # 站点视觉规范（docs/ui/DESIGN.md）
 scripts/

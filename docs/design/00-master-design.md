@@ -79,7 +79,7 @@
 - 命名与索引：文件路径 `NNN-slug` 与 `docs/research/00-overview.md` 完全一致；SVG 位于 `site/svg/`，阅读页位于 `site/research/styles/`。
 - 规格符合：`10-style-doc-spec.md`、`20-prototype-spec.md`、`30-gallery-spec.md`、`40-site-spec.md` 的强制项全部通过。
 - 离线与合规：站点无外部网络资源；`site/` 可在 `file://` 下浏览；仓库不跟踪 `references/art-styles/`；站点与 SVG 无外部素材。
-- 站点页面不含 `site/gallery/`、`10-research-method.html`、`20-reference-projects.html`；不出现来源视频/时间码信息。
+- 站点页面不含 `site/gallery/`、`10-research-method.html`、`20-reference-projects.html`；不出现来源视频引述、时间码或来源视频链接信息。
 - 作者声明：画廊首页、全站页脚与 README 显示「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」。
 - 验证方式与验收项见 `test.md`；构建产物漂移由 `scripts/build_site.py --check` 检查。
 
