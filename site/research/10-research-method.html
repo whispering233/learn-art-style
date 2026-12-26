@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>调研方法、问题分类与外部参考 · 100 种艺术风格</title>
+<meta name="description" content="调研方法、问题分类与证据规则：事实核查记录、来源门槛、调研方法与执行调度说明。">
+<meta name="author" content="deepseek-v4.1-flash-1214">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="site-brand" href="../index.html">艺术风格图鉴</a>
+    <nav class="site-nav" aria-label="站点导航">
+      <ul>
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../gallery/index.html">画廊</a></li>
+        <li><a href="../research/00-overview.html">研究总览</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="文档目录">
+<details class="toc" open>
+  <summary class="toc__summary">目录</summary>
+  <nav class="toc__nav" aria-label="本文目录">
+    <ol class="toc__list">
+        <li class="toc__item toc__item--level-2"><a href="#sec-1">1. 需求复述与范围界定</a></li>
+        <li class="toc__item toc__item--level-3"><a href="#sec-2">1.1 需求要点</a></li>
+        <li class="toc__item toc__item--level-3"><a href="#sec-3">1.2 交付物（范围）</a></li>
+        <li class="toc__item toc__item--level-3"><a href="#sec-4">1.3 范围假设与边界</a></li>
+        <li class="toc__item toc__item--level-2"><a href="#sec-5">2. 问题识别与分类</a></li>
+        <li class="toc__item toc__item--level-2"><a href="#sec-6">3. 事实核查记录</a></li>
+        <li class="toc__item toc__item--level-3"><a href="#sec-7">3.1 视频格式与时间线</a></li>
+        <li class="toc__item toc__item--level-3"><a href="#sec-8">3.2 风格名称与说明转录</a></li>
+        <li class="toc__item toc__item--level-3"><a href="#sec-9">3.3 英文名与 slug</a></li>
+        <li class="toc__item toc__item--level-3"><a href="#sec-10">3.4 工具与环境</a></li>
+        <li class="toc__item toc__item--level-2"><a href="#sec-11">4. 调研与证据规则</a></li>
+        <li class="toc__item toc__item--level-2"><a href="#sec-12">5. 本项目已引入组件核查</a></li>
+        <li class="toc__item toc__item--level-2"><a href="#sec-13">6. 制作调度与并发方案</a></li>
+    </ol>
+  </nav>
+</details>
+    </aside>
+    <article class="doc">
+      <header class="doc__header">
+        <p class="doc__eyebrow">研究文档</p>
+        <h1 class="doc__title">调研方法、问题分类与外部参考</h1>
+      </header>
+      <div class="prose">
+<blockquote>
+<p>本页复述需求、把问题拆层并排优先级，记录事实核查、调研方法、证据规则、局限与执行调度。风格清单见 <code>00-overview.md</code>，外部参考详情见 <code>20-reference-projects.md</code>。</p>
+</blockquote>
+<h2 id="sec-1">1. 需求复述与范围界定</h2>
+<h3 id="sec-2">1.1 需求要点</h3>
+<ol>
+<li>依据 B 站视频《100种艺术风格 × AI娘》（BV1iV1jzqEM5）与本地 100 张参考图，为 100 种艺术风格各撰写 1 篇调研分析文档。</li>
+<li>参考原图可复制进项目目录分析，但 <code>.gitignore</code> 必须忽略参考原图。</li>
+<li>每种风格各需 1 个低保真度原型和 1 张 SVG 格式图片示例。</li>
+<li>用 subAgent 并行调研分析，合理安排子代理调度与最大并发数。</li>
+<li>前期调研 GitHub/网络上的参考项目或组件，并核查本项目已引入的可复用组件。</li>
+</ol>
+<h3 id="sec-3">1.2 交付物（范围）</h3>
+<ul>
+<li>100 篇 12 节深度研究文档（2000–3000 汉字，校验容差 1800–3300，≥5 来源，≥2 权威来源）。</li>
+<li>100 个风格化 HTML 低保真视觉原型（1280×720，单文件自包含，附 <code>preview.png</code>）。</li>
+<li>100 张独立 SVG 图片示例（1280×720，纯矢量，无可见文字）。</li>
+<li>1 个离线汇总画廊（100 个风格，搜索 + 分类筛选 + 跳转）。</li>
+<li>1 份 100 种风格唯一索引、调研方法、外部参考记录与设计/验证文档。</li>
+</ul>
+<h3 id="sec-4">1.3 范围假设与边界</h3>
+<ul>
+<li>100 种风格即视频中按顺序出现的 100 张画面对应的 100 个风格标签；编号与原图 <code>1.webp–100.webp</code> 一一对应。</li>
+<li>原始视频与参考原图不提交进仓库；报告不重新分发原图。</li>
+<li>项目为调研学习内容库，不做生产级 Web 应用、后端、数据库或商业插画。</li>
+<li>外部参考只借鉴数据结构、证据方法与展示模式；不搬运文本、图片、提示词或整包数据。</li>
+</ul>
+<h2 id="sec-5">2. 问题识别与分类</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格，可横向滚动">
+<table>
+<thead>
+<tr>
+<th class="align-left">优先级</th>
+<th class="align-left">问题</th>
+<th class="align-left">子问题</th>
+<th class="align-left">处理方式</th>
+<th class="align-left">并行/串行</th>
+<th class="align-left">对应产物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="align-left"><strong>P0（前置事实）</strong></td>
+<td class="align-left">Q1 100 种风格是什么、能否可靠取出？</td>
+<td class="align-left">视频 m4s 非标准格式；画面/原图对应；标签转录；英文名与 slug；分类</td>
+<td class="align-left">主会话修复视频与时间线映射；4 个子代理两轮 OCR；人工复核分歧；4 个 researcher 核对英文名；主会话汇总</td>
+<td class="align-left">OCR 可并行；命名核对可并行；复核串行</td>
+<td class="align-left">本文、<code>00-overview.md</code></td>
+</tr>
+<tr>
+<td class="align-left"><strong>P0（前置规范）</strong></td>
+<td class="align-left">Q2 文档/原型/SVG/画廊按什么标准产出？</td>
+<td class="align-left">12 节模板；字数与来源规则；1280×720 单文件；纯矢量；画廊交互；验收</td>
+<td class="align-left">主会话制定设计文档；独立子代理复核；提交后再开工</td>
+<td class="align-left">串行前置</td>
+<td class="align-left"><code>docs/design/*</code>、<code>docs/ui/DESIGN.md</code></td>
+</tr>
+<tr>
+<td class="align-left"><strong>P0（前置调研）</strong></td>
+<td class="align-left">Q3 有哪些值得参考的项目/组件？已引入什么？</td>
+<td class="align-left">风格库/证据规范/提示词分层/离线画廊/草图工具；本仓库已引入组件</td>
+<td class="align-left">1 个 researcher 调研外部项目与许可；主会话核查本仓库与兄弟项目</td>
+<td class="align-left">可与 Q1/Q2 并行</td>
+<td class="align-left"><code>20-reference-projects.md</code>、<code>architecture.md</code></td>
+</tr>
+<tr>
+<td class="align-left"><strong>P1（内容生产）</strong></td>
+<td class="align-left">Q4 100 篇深度研究文档</td>
+<td class="align-left">每风格的 12 节内容、来源核实、原图精读、提示词</td>
+<td class="align-left">1 个 researcher/风格（100 个任务），按每批 10 个风格推进；自动校验 + reviewer + evidence-auditor 抽查</td>
+<td class="align-left">风格间可并行（并发上限 8）；单批内“调研 → 验证”串行</td>
+<td class="align-left"><code>docs/research/styles/*.md</code></td>
+</tr>
+<tr>
+<td class="align-left"><strong>P1（视觉生产）</strong></td>
+<td class="align-left">Q5 100 个 HTML 原型 + 100 张 SVG</td>
+<td class="align-left">每风格独立创作；预览渲染；SVG 纯矢量</td>
+<td class="align-left">1 个 worker/风格（100 个任务），依赖同风格研究文档；每批独立验证</td>
+<td class="align-left">风格间可并行（并发上限 8）；依赖对应研究完成</td>
+<td class="align-left"><code>docs/ui/prototype/lowfi/*</code>、<code>svg/*</code></td>
+</tr>
+<tr>
+<td class="align-left"><strong>P2（汇总展示）</strong></td>
+<td class="align-left">Q6 离线画廊</td>
+<td class="align-left">100 条数据内联、搜索、分类筛选、断链</td>
+<td class="align-left">全部视觉产物完成后由主会话/worker 单独制作并验收</td>
+<td class="align-left">必须串行到最后</td>
+<td class="align-left"><code>docs/ui/prototype/index.html</code></td>
+</tr>
+<tr>
+<td class="align-left"><strong>P2（总验收）</strong></td>
+<td class="align-left">Q7 整体一致性与质量</td>
+<td class="align-left">自动校验、目视联系表、文档抽查、随机样本、evidence 审计</td>
+<td class="align-left">自动脚本 100%；主会话全量联系表；按批 reviewer；evidence-auditor 每批 4 条主张</td>
+<td class="align-left">每批后串行；全局最后</td>
+<td class="align-left">验收方法见 <code>test.md</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>优先级判断</strong>：Q1–Q3 决定其余工作是否可信，先处理；Q4 与 Q5 可分别在各自批次内并行流水（先调研后制作），但不能跳过规范；Q6 依赖 100 个视觉文件，单独留到最后处理；Q7 贯穿每批并在全部完成后复查。</p>
+<h2 id="sec-6">3. 事实核查记录</h2>
+<h3 id="sec-7">3.1 视频格式与时间线</h3>
+<ul>
+<li><code>C:\download\44019814227\44019814227-1-30064.m4s</code>（视频）与 <code>...-30280.m4s</code>（音频）前 9 字节为 ASCII <code>0</code>，去掉后为可读 fMP4；ffprobe：1280×720、344.4s、H.264 + AAC。</li>
+<li>以 4fps 抽帧并与 100 张原图缩略图做最近邻匹配：100 个风格按 001→100 顺序出现，无缺号；每张停留约 2.5–6s 不等。据此得到每个风格的起始时间码，写入索引。</li>
+</ul>
+<h3 id="sec-8">3.2 风格名称与说明转录</h3>
+<ul>
+<li>视频无字幕，简介为空；每页画面含“中文名称 + 一句说明”，仅 004（<code>ART NOUVEAU</code>）与 073（<code>Frutiger Aero</code>）带英文标签。</li>
+<li>用 4 个子代理两轮独立读取画面文字带（共 100 条）；两轮全部条目对照，仅 003（形而上学/形而上绘画）、012（飞舞/飞举）、050（句末标点被画面遮挡）及若干“·”两侧空格存在分歧；人工回看画面确认：003 为「形而上绘画」、012 为「飞举」、050 句末标点不可见（保留无句末标点并在索引脚注说明）。</li>
+<li>原图 <code>1.webp–100.webp</code> 复制为零填充 <code>references/art-styles/001.webp–100.webp</code>，<code>git check-ignore</code> 验证已忽略。</li>
+</ul>
+<h3 id="sec-9">3.3 英文名与 slug</h3>
+<ul>
+<li>4 个 researcher 分段核对 100 个名称，<code>web_search</code> 只查不确定项；产出唯一 slug（无重复）。</li>
+<li>明确标为非标准/描述性英文名的条目：069 Chinese Oldcore（中文互联网本土概念）、086 Moebius-style sci-fi comics（艺术家风格描述）、087 Classical ornate shōjo manga（视频自拟细分名）；其余为公认术语或通用描述名；个别 <code>standard=true</code> 仅指英文术语公认，不表示其为独立艺术运动（如 064 早期电影手工着色、068 VHS 美学）。</li>
+</ul>
+<h3 id="sec-10">3.4 工具与环境</h3>
+<ul>
+<li>ffmpeg 9.1、Python 3.13（标准库；已装 PIL/numpy）、Node 24、pnpm 12.4.2。</li>
+<li>Chrome：<code>C:/Program Files/Google/Chrome/Application/chrome.exe</code>；已验证 <code>--headless=new --screenshot</code> 输出 1280×720 PNG。</li>
+<li>pi-subagents：内置 researcher / worker / reviewer / evidence-auditor；<code>globalConcurrencyLimit</code> 默认 20；按设计限制为 8 并发、每次 fan-out ≤10。</li>
+</ul>
+<h2 id="sec-11">4. 调研与证据规则</h2>
+<ol>
+<li><strong>来源门槛</strong>：每篇研究文档 ≥5 个来源，≥2 个权威来源（博物馆/学术/权威百科/官方机构）。</li>
+<li><strong>核实状态</strong>：<code>【已核实】</code> = 本轮实际读到该 URL 正文或官方片段；仅搜索摘要、访问失败、403/超时 = <code>【未核实】</code>；禁止把未核实来源写成已核实。</li>
+<li><strong>事实与推断分离</strong>：来源事实、本报告转述与设计/推断分开表述；禁止编造作者、作品、年代、引文、URL。</li>
+<li><strong>原图精读</strong>：每篇必须观察本地 <code>references/art-styles/NNN.webp</code>，至少写 3 条符合、1 条偏离/简化、1 条 AI 生成痕迹；参考图只是 AI 风格示意，不等于历史作品。</li>
+<li><strong>提示词</strong>：第 11 节按 6 层（主体与母题 / 构图与空间 / 媒介、笔触与材质 / 色彩与光影 / 氛围与情绪 / 负向词与避开项）整理，中英双语；声明为基于调研的模板化整理。</li>
+<li><strong>取证工具与口径</strong>：researcher 用 <code>web_search</code> 发现、<code>fetch_content</code>/<code>get_search_content</code>/<code>source_check</code> 实际读取来源正文 → 可标【已核实】；只有搜索摘要、被 127.0.0.1/403/超时拦截 → 一律【未核实】；GitHub 仓库可改走 jsDelivr 镜像或 <code>gh api</code> 读取（主会话提供），但不得把未读到的页面写成已核实。</li>
+<li><strong>证据抽查</strong>：每个批次由 evidence-auditor 抽 2 个风格 × 2 条主张核对来源与表述；每批 2 个 reviewer 各看 5 个风格，检查文档结构、引用格式与视觉产物。</li>
+<li><strong>局限</strong>：本机 GitHub 主站与 raw 域名解析到 127.0.0.1（watt toolkit 代理环境），部分站点（WikiArt、Britannica、MoMA）直接访问失败/403；这些来源仅作发现线索或标【未核实】。不同语言来源覆盖不均，非西方传统与网络美学的英文权威来源可能较少，优先补充区域博物馆/机构与可靠学术来源。</li>
+</ol>
+<h2 id="sec-12">5. 本项目已引入组件核查</h2>
+<ul>
+<li>本项目未引入运行时代码组件（无 <code>package.json</code>、无 <code>node_modules</code>）；唯一脚本是标准库为主的 <code>scripts/validate.py</code>。</li>
+<li>可参考的兄弟项目约定（只借鉴工作方法，不复制代码或内容）：<ul>
+<li><code>learn-ghost-imaging</code>：<code>docs/research/</code> + 执行摘要 + 证据标注的调研文档组织。</li>
+<li><code>interest-card/lone-highway</code>：<code>docs/ui/prototype/lowfi/</code> 的 HTML 视觉原型 + 联系表评审方法。</li>
+<li><code>interest-card/poetry-open-a-pack</code>：低保真线框与设计规范的组织方式。</li>
+</ul>
+</li>
+<li>外部参考的可借鉴点与排除项见 <code>20-reference-projects.md</code>；本项目不引入 Rough.js、SVG.js、Excalidraw 等运行时依赖。</li>
+</ul>
+<h2 id="sec-13">6. 制作调度与并发方案</h2>
+<ul>
+<li>最大同时并发子代理：<strong>8</strong>（<code>globalConcurrencyLimit: 8</code>）；每次 <code>tasks</code> fan-out ≤10 个任务，超出排队。</li>
+<li>生产按 11 批任务卡完成：<code>T01–T10</code> 每批 10 个风格（<code>001–010</code>、<code>011–020</code>、…、<code>091–100</code>），<code>T11</code> 负责汇总画廊与全局验收。每批在临时 worktree/branch 中执行，验证后合并 main、清理并提交一次 commit；<code>docs/design/tasks.md</code> 只由主会话维护（当前已清空）。</li>
+<li>前置步骤：先实现 <code>scripts/validate.py</code>，用 1 篇样例文档 + 1 个原型 + 1 张 SVG 自测通过，再启动首批任务。</li>
+<li>每批流程：<ol>
+<li>10 个 <code>researcher</code> 写研究文档（并发 8，排队 2）。</li>
+<li>自动校验研究文档 + <code>evidence-auditor</code> 抽 4 条主张；不通过则退回文档修改。</li>
+<li>10 个 <code>worker</code> 依据研究文档与本地原图创作 HTML 原型、渲染 <code>preview.png</code>、创作 SVG。</li>
+<li>自动校验全部产物 + 2 个 <code>reviewer</code> 各负责 5 个风格，在一次调用预算内（各 ≤25 次工具调用）覆盖文档、预览与 SVG 源码；大 SVG 可用 <code>grep</code> 扫描禁止项 + 分段读取头部与结构。</li>
+<li>主会话复核失败项，通过后合并 main、commit、删除任务卡。</li>
+</ol>
+</li>
+<li>画廊在 <code>T01–T10</code> 完成后由 <code>T11</code> 制作与验收。</li>
+<li>失败处理：单任务失败重试 ≤2 次；同一外部端点连续失败 2 次即停止探测并标注【未核实】；遇到限流降并发或串行。</li>
+</ul>
+      </div>
+      <nav class="doc-actions" aria-label="站点与文档导航">
+      <a href="../index.html">首页</a>
+      <a href="../gallery/index.html">画廊</a>
+      <a href="00-overview.html">研究总览</a>
+      <a href="10-research-method.html" aria-current="page">调研方法</a>
+      <a href="20-reference-projects.html">外部参考</a>
+      </nav>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <p class="site-footer__statement">本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。</p>
+    <p class="site-footer__source">参考视频来源：<a href="https://www.bilibili.com/video/BV1iV1jzqEM5/" target="_blank" rel="noopener noreferrer">《100种艺术风格 × AI娘》（B站 BV1iV1jzqEM5）</a></p>
+  </div>
+</footer>
+</body>
+</html>
