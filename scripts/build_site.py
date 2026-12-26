@@ -14,37 +14,12 @@ from mistune.renderers.html import HTMLRenderer
 
 AUTHOR = "deepseek-v4.1-flash-1214"
 AUTHOR_STATEMENT = f"本项目由 {AUTHOR} 调研分析与绘制。"
-VIDEO_URL = "https://www.bilibili.com/video/BV1iV1jzqEM5/"
-VIDEO_LINK_TEXT = "《100种艺术风格 × AI娘》（B站 BV1iV1jzqEM5）"
 SITE_NAME = "艺术风格图鉴"
 
 STYLE_ROW_RE = re.compile(
     r"^\|\s*(\d{3})\s*\|\s*\[([^\]]+)\]\(styles/(\d{3})-([a-z0-9-]+)\.md\)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(\d{2}:\d{2})\s*\|\s*(.*?)\s*\|\s*$"
 )
-
-TOP_DOCS = [
-    {
-        "src": "00-overview.md",
-        "out": "00-overview.html",
-        "description": "100 种艺术风格总览与唯一索引：编号、中英文名、分类、视频起始时间码与对应研究文档。",
-        "fallback_title": "100 种艺术风格总览与索引",
-        "current": "overview",
-    },
-    {
-        "src": "10-research-method.md",
-        "out": "10-research-method.html",
-        "description": "调研方法、问题分类与证据规则：事实核查记录、来源门槛、调研方法与执行调度说明。",
-        "fallback_title": "调研方法、问题分类与外部参考",
-        "current": None,
-    },
-    {
-        "src": "20-reference-projects.md",
-        "out": "20-reference-projects.html",
-        "description": "外部参考项目与组件调研：style-atlas、art-aesthetic-vault、@genart-dev/styles 等采用与不采用清单及许可提醒。",
-        "fallback_title": "外部参考项目与组件调研",
-        "current": None,
-    },
-]
+VIDEO_TIMECODE_TOKEN = r"(?:对应视频时间码|视频起始时间码|视频时间码|视频时间|时间码)\s*\d{1,2}[:：]\d{2}"
 
 GALLERY_SCRIPT = """(function () {
   var searchInput = document.getElementById('gallery-search');
@@ -173,7 +148,7 @@ def parse_overview(root):
         m = STYLE_ROW_RE.match(line)
         if not m:
             continue
-        code, name_zh, code2, slug, name_en, category, timecode, video_desc = m.groups()
+        code, name_zh, code2, slug, name_en, category, _timecode, _video_desc = m.groups()
         if code != code2:
             raise BuildError(f"索引行编号不一致: {line}")
         rows.append(
@@ -184,8 +159,6 @@ def parse_overview(root):
                 "name_en": name_en,
                 "slug": slug,
                 "category": category,
-                "video_timecode": timecode,
-                "video_desc_zh": video_desc,
             }
         )
     if len(rows) != 100:
@@ -285,11 +258,19 @@ def strip_leading_h1(body):
     return re.sub(r"^\s*#\s+[^\n]*(?:\n+|$)", "", body, count=1)
 
 
-def extract_leading_h1(body, fallback_title):
-    m = re.match(r"^\s*#\s+([^\n]+)(?:\n+|$)", body)
-    if not m:
-        return fallback_title, body.lstrip("\n")
-    return plain_text(m.group(1)), body[m.end() :]
+def strip_video_timecode_info(markdown_text):
+    text = re.sub(r"（\s*\d{1,2}:\d{2}\s*）", "", markdown_text)
+    text = re.sub(r"视频在\s*\d{1,2}:\d{2}\s*", "视频", text)
+    text = re.sub(r"[，,；;]\s*" + VIDEO_TIMECODE_TOKEN, "", text)
+    text = re.sub(VIDEO_TIMECODE_TOKEN + r"[，,]\s*", "", text)
+    text = re.sub(VIDEO_TIMECODE_TOKEN + r"。?", "", text)
+    text = re.sub(r"([，,；;])。", "。", text)
+    text = re.sub(r"。。+", "。", text)
+    return text
+
+
+def md_cell(value):
+    return str(value).replace("\\", "\\\\").replace("|", "\\|").replace("\n", " ")
 
 
 def category_stats(rows):
@@ -302,7 +283,7 @@ def category_stats(rows):
 def site_paths(prefix):
     return {
         "home": prefix + "index.html",
-        "gallery": prefix + "gallery/index.html",
+        "gallery": prefix + "index.html",
         "overview": prefix + "research/00-overview.html",
         "css": prefix + "css/site.css",
     }
@@ -319,7 +300,6 @@ def render_header(paths, current):
         f'    <a class="site-brand" href="{paths["home"]}">{SITE_NAME}</a>\n'
         '    <nav class="site-nav" aria-label="站点导航">\n'
         "      <ul>\n"
-        f"        {nav_item('home', '首页')}\n"
         f"        {nav_item('gallery', '画廊')}\n"
         f"        {nav_item('overview', '研究总览')}\n"
         "      </ul>\n"
@@ -334,8 +314,6 @@ def render_footer():
         '<footer class="site-footer">\n'
         '  <div class="wrap site-footer__inner">\n'
         f'    <p class="site-footer__statement">{esc(AUTHOR_STATEMENT)}</p>\n'
-        '    <p class="site-footer__source">参考视频来源：'
-        f'<a href="{VIDEO_URL}" target="_blank" rel="noopener noreferrer">{esc(VIDEO_LINK_TEXT)}</a></p>\n'
         "  </div>\n"
         "</footer>"
     )
@@ -389,89 +367,61 @@ def render_toc(headings, include_h3):
     )
 
 
-def render_home(rows):
+def render_overview(rows):
     categories = category_stats(rows)
-    entries = [
-        (
-            "gallery/index.html",
-            "画廊",
-            "按编号、中英文名与分类检索 100 种风格，直达 SVG 示例与研究文档。",
-        ),
-        (
-            "research/00-overview.html",
-            "研究总览",
-            "100 种艺术风格的唯一索引：编号、中英文名、分类、视频时间码与研究文档链接。",
-        ),
-        (
-            "research/10-research-method.html",
-            "调研方法",
-            "问题分类、事实核查、证据规则、来源门槛与执行调度记录。",
-        ),
-        (
-            "research/20-reference-projects.html",
-            "外部参考",
-            "外部参考项目与组件评估、采用与不采用清单及许可提醒。",
-        ),
+    lines = [
+        "本页是 100 种风格的索引：编号、中文名、英文名、分类，以及对应的研究文档与 SVG 示例。",
+        "",
+        "## 分类统计",
+        "",
+        "| 类别 | 数量 |",
+        "| :--- | ---: |",
     ]
-    entry_html = "\n".join(
-        f'      <a class="entry-card" href="{href}">\n'
-        f'        <span class="entry-card__title">{esc(title)}</span>\n'
-        f'        <span class="entry-card__desc">{esc(desc)}</span>\n'
-        "      </a>"
-        for href, title, desc in entries
-    )
-    stat_items = [
-        ("100", "种风格"),
-        ("100", "篇风格研究"),
-        ("100", "张 SVG"),
-        ("9", "个类别"),
-    ]
-    stats_html = "\n".join(
-        f'      <li class="stat"><span class="stat__num">{num}</span> '
-        f'<span class="stat__label">{label}</span></li>'
-        for num, label in stat_items
-    )
-    category_html = "\n".join(
-        f'      <li><span class="category-name">{esc(name)}</span>'
-        f'<span class="count">{count}</span></li>'
-        for name, count in categories
-    )
+    for name, count in categories:
+        lines.append(f"| {md_cell(name)} | {count} |")
+    lines.append("| **合计** | **100** |")
+    lines.append("")
+    lines.append("分类仅作检索与画廊筛选，不是学术分类定论。")
+    lines.append("")
+    lines.append("## 100 种风格索引")
+    lines.append("")
+    lines.append("| 编号 | 中文名（研究文档） | English | 分类 | SVG 示例 |")
+    lines.append("| :--- | :--- | :--- | :--- | :---: |")
+    for row in rows:
+        code = row["code"]
+        slug = row["slug"]
+        lines.append(
+            f'| {code} | [{md_cell(row["name_zh"])}](styles/{code}-{slug}.html)'
+            f' | {md_cell(row["name_en"])} | {md_cell(row["category"])}'
+            f' | [查看 SVG](../svg/{code}-{slug}.svg) |'
+        )
+    body = "\n".join(lines) + "\n"
+    body_html, headings = render_markdown(body)
+    toc_html = render_toc(headings, include_h3=True)
     main_html = (
-        '<main class="wrap home" id="main">\n'
-        '  <section class="home-hero" aria-labelledby="home-title">\n'
-        '    <p class="hero__eyebrow">纸本图鉴 · 离线可读</p>\n'
-        '    <h1 class="hero__title" id="home-title">100 种艺术风格 · 调研与 SVG 图鉴</h1>\n'
-        '    <p class="hero__counts">100 种风格 / 100 篇风格研究 / 100 张 SVG / 9 个类别</p>\n'
-        '    <p class="hero__lede">从 100 种艺术风格出发，提供 12 节深度研究文档与原创 SVG 视觉示例；'
-        "可按分类检索、离线浏览，并沿索引逐篇阅读。</p>\n"
-        f'    <p class="hero__author">{esc(AUTHOR_STATEMENT)}</p>\n'
-        '    <p class="hero__meta">100 篇研究文档 · 100 张 SVG 示例 · 来源：B站 BV1iV1jzqEM5</p>\n'
-        "  </section>\n"
-        '  <section class="home-section" aria-labelledby="home-entries">\n'
-        '    <h2 class="section-title" id="home-entries">开始浏览</h2>\n'
-        '    <div class="entry-grid">\n'
-        f"{entry_html}\n"
-        "    </div>\n"
-        "  </section>\n"
-        '  <section class="home-section" aria-labelledby="home-stats">\n'
-        '    <h2 class="section-title" id="home-stats">数量总览</h2>\n'
-        '    <ul class="stats">\n'
-        f"{stats_html}\n"
-        "    </ul>\n"
-        "  </section>\n"
-        '  <section class="home-section" aria-labelledby="home-categories">\n'
-        '    <h2 class="section-title" id="home-categories">分类统计</h2>\n'
-        '    <ul class="category-list">\n'
-        f"{category_html}\n"
-        "    </ul>\n"
-        "  </section>\n"
+        '<main class="wrap" id="main">\n'
+        '  <div class="doc-layout">\n'
+        '    <aside class="doc-sidebar" aria-label="文档目录">\n'
+        f"{toc_html}\n"
+        "    </aside>\n"
+        '    <article class="doc">\n'
+        '      <header class="doc__header">\n'
+        '        <p class="doc__eyebrow">研究文档</p>\n'
+        '        <h1 class="doc__title">100 种艺术风格总览与索引</h1>\n'
+        "      </header>\n"
+        f'      <div class="prose">\n{body_html}      </div>\n'
+        '      <nav class="doc-actions" aria-label="站点导航">\n'
+        '        <a href="../index.html">返回画廊</a>\n'
+        "      </nav>\n"
+        "    </article>\n"
+        "  </div>\n"
         "</main>"
     )
     return render_page(
-        title="100 种艺术风格 · 调研与 SVG 图鉴",
-        description="100 种艺术风格调研与 SVG 图鉴：100 篇风格研究文档、100 张原创 SVG 示例、9 个类别，可离线浏览与分类检索。",
-        prefix="",
-        current="home",
+        title="100 种艺术风格总览与索引 · 100 种艺术风格",
+        description="100 种艺术风格总览与唯一索引：编号、中英文名、分类、研究文档与 SVG 示例链接。",
+        prefix="../",
+        current="overview",
         main_html=main_html,
     )
 
@@ -481,8 +431,8 @@ def render_gallery_card(row):
     name_zh = esc(row["name_zh"])
     name_en = esc(row["name_en"])
     category = esc(row["category"])
-    svg_path = f'../svg/{row["code"]}-{row["slug"]}.svg'
-    doc_path = f'../research/styles/{row["code"]}-{row["slug"]}.html'
+    svg_path = f'svg/{row["code"]}-{row["slug"]}.svg'
+    doc_path = f'research/styles/{row["code"]}-{row["slug"]}.html'
     search_fields = [row["code"], row["name_zh"], row["name_en"], row["category"], row["slug"]]
     search_text = esc(" ".join(search_fields).lower())
     return (
@@ -517,8 +467,8 @@ def render_gallery(rows):
                 "name_en": row["name_en"],
                 "slug": row["slug"],
                 "category": row["category"],
-                "svg": f'../svg/{row["code"]}-{row["slug"]}.svg',
-                "doc": f'../research/styles/{row["code"]}-{row["slug"]}.html',
+                "svg": f'svg/{row["code"]}-{row["slug"]}.svg',
+                "doc": f'research/styles/{row["code"]}-{row["slug"]}.html',
             }
         )
     data_json = json.dumps(records, ensure_ascii=False, separators=(",", ":"))
@@ -533,9 +483,9 @@ def render_gallery(rows):
     main_html = (
         '<main class="wrap gallery" id="main">\n'
         '  <header class="gallery-head">\n'
-        '    <h1 class="gallery-title">100 种艺术风格 · 画廊</h1>\n'
+        '    <h1 class="gallery-title">100 种艺术风格 · 调研与 SVG 图鉴</h1>\n'
         '    <p class="gallery-lede">100 篇研究文档 · 100 张 SVG 示例</p>\n'
-        f'    <p class="gallery-source">参考视频来源：<a href="{VIDEO_URL}" target="_blank" rel="noopener noreferrer">{esc(VIDEO_LINK_TEXT)}</a></p>\n'
+        f'    <p class="gallery-author">{esc(AUTHOR_STATEMENT)}</p>\n'
         "  </header>\n"
         '  <div class="toolbar">\n'
         '    <div class="toolbar__row">\n'
@@ -572,62 +522,12 @@ def render_gallery(rows):
         f"<script>\n{GALLERY_SCRIPT}</script>\n"
     )
     return render_page(
-        title="100 种艺术风格 · 画廊",
-        description="100 种艺术风格画廊：100 篇研究文档与 100 张 SVG 示例，支持按编号、中英文名与分类实时搜索筛选。",
-        prefix="../",
+        title="100 种艺术风格 · 调研与 SVG 图鉴",
+        description="100 种艺术风格调研与 SVG 图鉴：100 篇风格研究文档、100 张原创 SVG 示例、9 个类别，可离线浏览与分类检索。",
+        prefix="",
         current="gallery",
         main_html=main_html,
         scripts=scripts,
-    )
-
-
-def render_top_doc(root, spec):
-    src_path = os.path.join(root, "docs", "research", spec["src"])
-    text = safe_read_text(src_path)
-    if text is None:
-        raise BuildError(f"无法读取研究文档: {src_path}")
-    _fm, body = split_front_matter(text)
-    title, body = extract_leading_h1(body, spec["fallback_title"])
-    body_html, headings = render_markdown(body)
-    toc_html = render_toc(headings, include_h3=True)
-    nav_links = [
-        ("../index.html", "首页"),
-        ("../gallery/index.html", "画廊"),
-        ("00-overview.html", "研究总览"),
-        ("10-research-method.html", "调研方法"),
-        ("20-reference-projects.html", "外部参考"),
-    ]
-    actions = "\n".join(
-        f'      <a href="{href}"'
-        + (' aria-current="page"' if href == spec["out"] else "")
-        + f">{label}</a>"
-        for href, label in nav_links
-    )
-    main_html = (
-        '<main class="wrap" id="main">\n'
-        '  <div class="doc-layout">\n'
-        '    <aside class="doc-sidebar" aria-label="文档目录">\n'
-        f"{toc_html}\n"
-        "    </aside>\n"
-        '    <article class="doc">\n'
-        '      <header class="doc__header">\n'
-        '        <p class="doc__eyebrow">研究文档</p>\n'
-        f'        <h1 class="doc__title">{esc(title)}</h1>\n'
-        "      </header>\n"
-        f'      <div class="prose">\n{body_html}      </div>\n'
-        '      <nav class="doc-actions" aria-label="站点与文档导航">\n'
-        f"{actions}\n"
-        "      </nav>\n"
-        "    </article>\n"
-        "  </div>\n"
-        "</main>"
-    )
-    return render_page(
-        title=f"{title} · 100 种艺术风格",
-        description=spec["description"],
-        prefix="../",
-        current=spec["current"],
-        main_html=main_html,
     )
 
 
@@ -654,12 +554,13 @@ def render_style_doc(root, rows, position):
         "name_zh": fm.get("name_zh", row["name_zh"]),
         "name_en": fm.get("name_en", row["name_en"]),
         "category": fm.get("category", row["category"]),
-        "video_timecode": fm.get("video_timecode", row["video_timecode"]),
         "sources_count": fm["sources_count"],
         "authoritative_sources_count": fm["authoritative_sources_count"],
         "verified_sources_count": fm["verified_sources_count"],
     }
-    body_html, headings = render_markdown(strip_leading_h1(body))
+    body_html, headings = render_markdown(
+        strip_video_timecode_info(strip_leading_h1(body))
+    )
     toc_html = render_toc(headings, include_h3=True)
     prev_row = rows[position - 1] if position > 0 else None
     next_row = rows[position + 1] if position < len(rows) - 1 else None
@@ -702,17 +603,24 @@ def render_style_doc(root, rows, position):
         f'            <div class="doc-meta__item"><dt>中文名</dt><dd>{esc(meta["name_zh"])}</dd></div>\n'
         f'            <div class="doc-meta__item"><dt>英文名</dt><dd lang="en">{esc(meta["name_en"])}</dd></div>\n'
         f'            <div class="doc-meta__item"><dt>分类</dt><dd><span class="tag">{esc(meta["category"])}</span></dd></div>\n'
-        f'            <div class="doc-meta__item"><dt>视频起始时间码</dt><dd><span class="code">{esc(meta["video_timecode"])}</span></dd></div>\n'
+        f'            <div class="doc-meta__item"><dt>SVG 示例</dt><dd><a href="../../svg/{code}-{slug}.svg">查看 SVG</a></dd></div>\n'
         f'            <div class="doc-meta__item"><dt>来源数量</dt><dd>共 <span class="code">{esc(meta["sources_count"])}</span> 条'
         f'（权威 <span class="code">{esc(meta["authoritative_sources_count"])}</span> · '
         f'已核实 <span class="code">{esc(meta["verified_sources_count"])}</span>）</dd></div>\n'
         "          </dl>\n"
         "        </div>\n"
         "      </header>\n"
+        '      <figure class="doc-svg">\n'
+        f'        <a href="../../svg/{code}-{slug}.svg">\n'
+        f'          <img src="../../svg/{code}-{slug}.svg" width="1280" height="720" '
+        f'loading="lazy" decoding="async" alt="{esc(meta["code"])} {esc(meta["name_zh"])} SVG 示例">\n'
+        "        </a>\n"
+        f'        <figcaption>{esc(meta["code"])} {esc(meta["name_zh"])} · SVG 示例</figcaption>\n'
+        "      </figure>\n"
         f'      <div class="prose">\n{body_html}      </div>\n'
         f"{pager_html}"
         '      <nav class="doc-actions" aria-label="相关入口">\n'
-        '        <a href="../../gallery/index.html">返回画廊</a>\n'
+        '        <a href="../../index.html">返回画廊</a>\n'
         f'        <a href="../../svg/{code}-{slug}.svg">查看该风格 SVG</a>\n'
         '        <a href="../00-overview.html">返回研究总览</a>\n'
         "      </nav>\n"
@@ -737,10 +645,8 @@ def render_style_doc(root, rows, position):
 def build_pages(root):
     rows = parse_overview(root)
     pages = {}
-    pages["index.html"] = render_home(rows)
-    pages["gallery/index.html"] = render_gallery(rows)
-    for spec in TOP_DOCS:
-        pages[f'research/{spec["out"]}'] = render_top_doc(root, spec)
+    pages["index.html"] = render_gallery(rows)
+    pages["research/00-overview.html"] = render_overview(rows)
     for position, row in enumerate(rows):
         pages[f'research/styles/{row["code"]}-{row["slug"]}.html'] = render_style_doc(
             root, rows, position
