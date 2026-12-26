@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 import argparse
 import contextlib
+import html
 import json
 import os
 import re
 import subprocess
 import sys
+from collections import Counter
 
 from defusedxml import ElementTree as ET
 
@@ -49,11 +51,8 @@ PROMPT_LABELS = [
     "依据声明",
 ]
 AUTH_TYPES = ("博物馆", "学术", "百科", "机构")
-ALLOWED_URL_PREFIXES = (
-    "http://www.w3.org/2000/svg",
-    "http://www.w3.org/1999/xlink",
-    "http://www.w3.org/1999/xhtml",
-)
+AUTHOR = "deepseek-v4.1-flash-1214"
+AUTHOR_STATEMENT = f"本项目由 {AUTHOR} 调研分析与绘制。"
 FORBIDDEN_SVG_TAGS = {
     "text",
     "tspan",
@@ -65,10 +64,7 @@ FORBIDDEN_SVG_TAGS = {
     "audio",
     "iframe",
 }
-FORBIDDEN_HTML_TAG_RE = re.compile(
-    r"<\s*(img|canvas|iframe|video|audio|object|embed)\b", re.IGNORECASE
-)
-URL_RE = re.compile(r"https?://[^\s\"'<>)]+")
+STYLE_PAGE_LINK_RE = re.compile(r"^styles/\d{3}-[a-z0-9-]+\.html$")
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 STYLE_ROW_RE = re.compile(
     r"^\|\s*(\d{3})\s*\|\s*\[([^\]]+)\]\(styles/(\d{3})-([a-z0-9-]+)\.md\)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(\d{2}:\d{2})\s*\|\s*(.*?)\s*\|\s*$"
@@ -80,14 +76,6 @@ def safe_read_text(path):
         with open(path, encoding="utf-8") as fh:
             return fh.read()
     except (OSError, UnicodeDecodeError):
-        return None
-
-
-def safe_read_bytes(path, size):
-    try:
-        with open(path, "rb") as fh:
-            return fh.read(size)
-    except OSError:
         return None
 
 
@@ -110,6 +98,44 @@ def to_int(value, default=0):
         return int(value)
     except (TypeError, ValueError):
         return default
+
+
+def attr_value(tag, name):
+    match = re.search(
+        rf'(?:^|\s){re.escape(name)}\s*=\s*(?:"([^"]*)"|\'([^\']*)\')',
+        tag,
+        re.IGNORECASE,
+    )
+    if not match:
+        return None
+    return match.group(1) if match.group(1) is not None else match.group(2)
+
+
+def strip_comments(text):
+    return re.sub(r"<!--[\s\S]*?-->", "", text)
+
+
+def extract_link_values(text):
+    pattern = re.compile(
+        r'(?<![-\w])(?:href|src)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')',
+        re.IGNORECASE,
+    )
+    values = []
+    for match in pattern.finditer(text):
+        raw = match.group(1) if match.group(1) is not None else match.group(2)
+        values.append(html.unescape(raw))
+    return values
+
+
+def is_within(path, root):
+    try:
+        path_abs = os.path.abspath(path)
+        root_abs = os.path.abspath(root)
+        return os.path.commonpath(
+            [os.path.normcase(path_abs), os.path.normcase(root_abs)]
+        ) == os.path.normcase(root_abs)
+    except ValueError:
+        return False
 
 
 def parse_overview(root):
@@ -280,110 +306,13 @@ def check_doc(root, row):
     return errors
 
 
-def url_errors(text, rel):
-    errs = []
-    for u in URL_RE.findall(text):
-        cleaned = u.rstrip(".,;]）)")
-        if cleaned.startswith(ALLOWED_URL_PREFIXES):
-            continue
-        errs.append(f"{rel}: 含外部 URL {cleaned[:80]}")
-    return errs
-
-
-def check_png(path, rel):
-    errors = []
-    if not os.path.isfile(path):
-        return [f"缺少 preview.png: {rel}"]
-    head = safe_read_bytes(path, 24)
-    if head is None or len(head) < 24:
-        return [f"{rel}: 无法读取 PNG"]
-    if head[:8] != b"\x89PNG\r\n\x1a\n" or head[12:16] != b"IHDR":
-        return [f"{rel}: 不是合法 PNG"]
-    width = int.from_bytes(head[16:20], "big")
-    height = int.from_bytes(head[20:24], "big")
-    if (width, height) != (1280, 720):
-        errors.append(f"{rel}: 尺寸应为 1280×720，实际 {width}×{height}")
-    size = safe_size(path)
-    if size < 8000:
-        errors.append(f"{rel}: 文件过小（{size} B），疑似空白/纯色")
-    try:
-        from PIL import Image, ImageStat
-
-        im = Image.open(path).convert("L")
-        stat = ImageStat.Stat(im.resize((64, 36)))
-        if stat.stddev and stat.stddev[0] < 3.0:
-            errors.append(f"{rel}: 灰度标准差过低（{stat.stddev[0]:.2f}），疑似纯色/空白")
-    except ImportError:
-        pass
-    except Exception as exc:
-        errors.append(f"{rel}: 读取 PNG 像素失败: {exc}")
-    return errors
-
-
-def check_html(root, row):
-    errors = []
-    base = os.path.join(root, "docs", "ui", "prototype", "lowfi", f"{row['code']}-{row['slug']}")
-    html_path = os.path.join(base, "index.html")
-    png_path = os.path.join(base, "preview.png")
-    rel = os.path.relpath(html_path, root)
-    if not os.path.isfile(html_path):
-        return [f"缺少 HTML 原型: {rel}"]
-    text = safe_read_text(html_path)
-    if text is None:
-        return [f"{rel}: 无法读取 HTML 原型"]
-    label = f"{row['code']} · {row['name_zh']} / {row['name_en']}"
-    if label not in text:
-        errors.append(f"{rel}: 缺少精确标签文本「{label}」")
-    if not re.search(r"<html[^>]*lang=[\"']zh-CN[\"']", text, re.IGNORECASE):
-        errors.append(f"{rel}: 缺少 <html lang=\"zh-CN\">")
-    if not re.search(r"<title>[^<]*" + re.escape(row["code"]) + r"[^<]*</title>", text):
-        errors.append(f"{rel}: <title> 缺少编号 {row['code']}")
-    if not re.search(r"<meta[^>]*name=[\"']description[\"']", text, re.IGNORECASE):
-        errors.append(f"{rel}: 缺少 meta description")
-    if "role=\"img\"" not in text and "role='img'" not in text:
-        errors.append(f"{rel}: 缺少 role=\"img\"")
-    if "aria-label" not in text:
-        errors.append(f"{rel}: 缺少 aria-label")
-    m = FORBIDDEN_HTML_TAG_RE.search(text)
-    if m:
-        errors.append(f"{rel}: 含禁止标签 <{m.group(1)}>")
-    if re.search(r"<\s*link\b", text, re.IGNORECASE):
-        errors.append(f"{rel}: 禁止 <link> 外链/样式引用")
-    if re.search(r"<\s*script[^>]*\bsrc\s*=", text, re.IGNORECASE):
-        errors.append(f"{rel}: 禁止外部 <script src>")
-    if re.search(r"data\s*:\s*image", text, re.IGNORECASE):
-        errors.append(f"{rel}: 禁止位图 data URI")
-    if "@import" in text:
-        errors.append(f"{rel}: 禁止 @import")
-    for pat, name in (
-        (r"@keyframes", "@keyframes"),
-        (r"(?<![-\w])animation\s*:", "animation"),
-        (r"(?<![-\w])transition\s*:", "transition"),
-    ):
-        if re.search(pat, text, re.IGNORECASE):
-            errors.append(f"{rel}: 禁止动画相关样式 {name}")
-    has_box = (
-        re.search(r"width\s*:\s*1280px", text)
-        and re.search(r"height\s*:\s*720px", text)
-    )
-    if not (
-        has_box
-        or 'viewBox="0 0 1280 720"' in text
-        or "viewBox='0 0 1280 720'" in text
-    ):
-        errors.append(f"{rel}: 缺少 1280×720 画板声明（width:1280px/height:720px 或 viewBox）")
-    errors.extend(url_errors(text, rel))
-    errors.extend(check_png(png_path, os.path.relpath(png_path, root)))
-    return errors
-
-
 def local_name(tag):
     return tag.split("}")[-1] if "}" in tag else tag
 
 
 def check_svg(root, row):
     errors = []
-    path = os.path.join(root, "docs", "ui", "prototype", "svg", f"{row['code']}-{row['slug']}.svg")
+    path = os.path.join(root, "site", "svg", f"{row['code']}-{row['slug']}.svg")
     rel = os.path.relpath(path, root)
     if not os.path.isfile(path):
         return [f"缺少 SVG: {rel}"]
@@ -404,6 +333,16 @@ def check_svg(root, row):
         errors.append(f"{rel}: viewBox 应为 \"0 0 1280 720\"，实际 {vb!r}")
     title = desc = None
     drawing = 0
+    drawing_tags = {"path", "rect", "circle", "ellipse", "polygon", "polyline", "line"}
+
+    def count_drawing(el, in_defs=False):
+        name = local_name(el.tag)
+        in_defs = in_defs or name == "defs"
+        total = 0 if in_defs else int(name in drawing_tags)
+        for child in list(el):
+            total += count_drawing(child, in_defs)
+        return total
+
     for el in root_el.iter():
         name = local_name(el.tag)
         if name == "title" and title is None:
@@ -412,14 +351,13 @@ def check_svg(root, row):
             desc = (el.text or "").strip()
         if name in FORBIDDEN_SVG_TAGS:
             errors.append(f"{rel}: 禁止元素 <{name}>")
-        if name in ("path", "rect", "circle", "ellipse", "polygon", "polyline", "line"):
-            drawing += 1
         for k, v in el.attrib.items():
             ak = local_name(k)
             if ak == "href" and not v.strip().startswith("#"):
                 errors.append(f"{rel}: href 只允许内部引用 #id，实际 {v[:60]}")
             if re.search(r"https?://|data:image", v):
                 errors.append(f"{rel}: 属性 {ak} 含外链/位图数据")
+    drawing = count_drawing(root_el)
     if not title:
         errors.append(f"{rel}: 缺少 <title>")
     elif row["code"] not in title or row["name_zh"] not in title:
@@ -438,68 +376,472 @@ def check_svg(root, row):
     return errors
 
 
+def expected_site_pages(rows):
+    pages = [
+        "index.html",
+        "gallery/index.html",
+        "research/00-overview.html",
+        "research/10-research-method.html",
+        "research/20-reference-projects.html",
+    ]
+    pages.extend(f"research/styles/{row['code']}-{row['slug']}.html" for row in rows)
+    return pages
+
+
+def check_site_page(root, rel):
+    errors = []
+    path = os.path.join(root, "site", *rel.split("/"))
+    if not os.path.isfile(path):
+        return [f"缺少站点页面: site/{rel}"]
+    text = safe_read_text(path)
+    if text is None:
+        return [f"site/{rel}: 无法读取站点页面"]
+    label = f"site/{rel}"
+    if not re.search(r'<html\b[^>]*\blang\s*=\s*["\']zh-CN["\']', text, re.IGNORECASE):
+        errors.append(f'{label}: 缺少 <html lang="zh-CN">')
+    title_match = re.search(r"<title\b[^>]*>([\s\S]*?)</title>", text, re.IGNORECASE)
+    if not title_match or not title_match.group(1).strip():
+        errors.append(f"{label}: 缺少非空 <title>")
+    description = ""
+    author = None
+    for tag in re.findall(r"<meta\b[^>]*>", text, re.IGNORECASE):
+        name = (attr_value(tag, "name") or "").strip().lower()
+        content = (attr_value(tag, "content") or "").strip()
+        if name == "description":
+            description = content
+        elif name == "author":
+            author = content
+    if not description:
+        errors.append(f"{label}: 缺少非空 meta description")
+    if author != AUTHOR:
+        errors.append(f'{label}: meta author 应为 "{AUTHOR}"，实际 {author!r}')
+    base_dir = os.path.dirname(path)
+    expected_css = os.path.normpath(os.path.join(root, "site", "css", "site.css"))
+    css_count = 0
+    for tag in re.findall(r"<link\b[^>]*>", text, re.IGNORECASE):
+        rel_attr = (attr_value(tag, "rel") or "").strip().lower().split()
+        if "stylesheet" not in rel_attr:
+            continue
+        css_count += 1
+        href = (attr_value(tag, "href") or "").strip()
+        if not href:
+            errors.append(f"{label}: 共享样式 link 缺少 href")
+            continue
+        if re.match(r"^[a-z][a-z0-9+.-]*:", href, re.IGNORECASE) or href.startswith("//") or href.startswith("/"):
+            errors.append(f"{label}: 共享样式 href 必须为相对路径，实际 {href!r}")
+            continue
+        if not href.endswith("site.css"):
+            errors.append(f"{label}: 共享样式 href 应指向 site.css，实际 {href!r}")
+            continue
+        resolved = os.path.normpath(os.path.join(base_dir, href))
+        if resolved != expected_css:
+            errors.append(f"{label}: 共享样式 href 应解析到 site/css/site.css，实际 {href!r}")
+        elif not os.path.isfile(resolved):
+            errors.append(f"{label}: 共享样式文件不存在: {href}")
+    if css_count == 0:
+        errors.append(f'{label}: 缺少共享样式 <link rel="stylesheet" href="...site.css">')
+    required_statements = 2 if rel == "index.html" else 1
+    statement_count = text.count(AUTHOR_STATEMENT)
+    if statement_count < required_statements:
+        errors.append(
+            f"{label}: 作者声明应至少出现 {required_statements} 次，实际 {statement_count} 次"
+        )
+    external_patterns = [
+        (r"<script\b[^>]*\bsrc\s*=", "禁止 <script src>"),
+        (r"\btype\s*=\s*[\"']module[\"']", '禁止 type="module"'),
+        (r"\bfetch\s*\(", "禁止运行时 fetch()"),
+        (r"@import\b", "禁止 @import"),
+        (r"<img\b[^>]*\bsrc\s*=\s*[\"']?(?:https?:)?//", "禁止外链图片 <img src>"),
+        (r"<link\b[^>]*\bhref\s*=\s*[\"']?(?:https?:)?//", "禁止外链 <link href>"),
+        (r"url\s*\(\s*[\"']?https?://", "禁止 CSS 外部资源 url(http...)"),
+        (r"url\s*\(\s*[\"']?//", "禁止 CSS 协议相对外部资源 url(//...)"),
+        (r"<iframe\b[^>]*\bsrc\s*=", "禁止 <iframe src>"),
+        (r"<object\b[^>]*\bdata\s*=", "禁止 <object data>"),
+        (r"\bnew\s+Image\s*\(", "禁止动态创建 Image 资源"),
+        (r"\bimport\s*\(\s*[\"'](?:https?:)?//", "禁止动态 import 外部模块"),
+    ]
+    for pattern, message in external_patterns:
+        if re.search(pattern, text, re.IGNORECASE):
+            errors.append(f"{label}: {message}")
+    site_dir = os.path.join(root, "site")
+    seen_links = set()
+    for raw_value in extract_link_values(strip_comments(text)):
+        raw = raw_value.strip()
+        if raw in seen_links:
+            continue
+        seen_links.add(raw)
+        if not raw or raw.startswith("#"):
+            continue
+        lower = raw.lower()
+        if lower.startswith(("http://", "https://", "mailto:", "javascript:")):
+            continue
+        if raw.startswith("//"):
+            errors.append(f"{label}: 站内资源不得使用协议相对路径 {raw[:80]!r}")
+            continue
+        if raw.startswith("/"):
+            errors.append(f"{label}: 站内链接必须使用相对路径，不得以 / 开头: {raw[:80]!r}")
+            continue
+        path_part = raw.split("#", 1)[0].split("?", 1)[0]
+        if not path_part:
+            continue
+        low_path = path_part.lower()
+        if low_path.endswith(".md"):
+            errors.append(f"{label}: 不得链接未发布的 .md 文件: {raw[:80]!r}")
+            continue
+        if any(bad in low_path for bad in ("docs/ui/prototype", "lowfi", "preview.png")):
+            errors.append(f"{label}: 含旧原型资源路径: {raw[:80]!r}")
+            continue
+        resolved = os.path.normpath(os.path.join(base_dir, path_part))
+        if not is_within(resolved, site_dir):
+            errors.append(f"{label}: 链接解析到 site/ 之外: {raw[:80]!r}")
+            continue
+        if not os.path.isfile(resolved):
+            errors.append(f"{label}: 站内链接目标不存在: {raw[:80]!r}")
+    return errors
+
+
+def check_home(root, rows):
+    errors = []
+    path = os.path.join(root, "site", "index.html")
+    text = safe_read_text(path)
+    if text is None:
+        return errors
+    label = "site/index.html"
+    if "100 种艺术风格 · 调研与 SVG 图鉴" not in text:
+        errors.append(f"{label}: 缺少首页标题「100 种艺术风格 · 调研与 SVG 图鉴」")
+    hrefs = {value.strip() for value in extract_link_values(strip_comments(text))}
+    for target in (
+        "gallery/index.html",
+        "research/00-overview.html",
+        "research/10-research-method.html",
+        "research/20-reference-projects.html",
+    ):
+        if target not in hrefs:
+            errors.append(f"{label}: 缺少入口链接 {target}")
+    categories = Counter(row["category"] for row in rows)
+    if f"{len(categories)} 个类别" not in text:
+        errors.append(f"{label}: 缺少分类统计文字「{len(categories)} 个类别」")
+    for name, count in categories.items():
+        if name not in text:
+            errors.append(f"{label}: 分类统计缺少类别「{name}」")
+            continue
+        pattern = re.compile(
+            re.escape(name)
+            + r"\s*</span>\s*<span[^>]*class=[\"'][^\"']*\bcount\b[^\"']*[\"'][^>]*>\s*"
+            + str(count)
+            + r"\s*</span>"
+        )
+        if not pattern.search(text):
+            errors.append(f"{label}: 分类「{name}」数量应为 {count}")
+    return errors
+
+
+def check_top_docs(root, rows):
+    errors = []
+    top_pages = (
+        "research/00-overview.html",
+        "research/10-research-method.html",
+        "research/20-reference-projects.html",
+    )
+    for rel in top_pages:
+        path = os.path.join(root, "site", *rel.split("/"))
+        text = safe_read_text(path)
+        if text is None:
+            continue
+        label = f"site/{rel}"
+        if 'class="site-nav"' not in text and "class='site-nav'" not in text:
+            errors.append(f"{label}: 缺少站点导航 .site-nav")
+        if 'class="toc"' not in text and "class='toc'" not in text:
+            errors.append(f"{label}: 缺少目录 .toc")
+        if "doc-actions" not in text:
+            errors.append(f"{label}: 缺少研究导航 .doc-actions")
+    overview_rel = "research/00-overview.html"
+    overview_path = os.path.join(root, "site", *overview_rel.split("/"))
+    text = safe_read_text(overview_path)
+    if text is None:
+        return errors
+    label = f"site/{overview_rel}"
+    hrefs = [value.strip() for value in extract_link_values(strip_comments(text))]
+    style_links = []
+    md_links = []
+    for href in hrefs:
+        if re.match(r"^[a-z][a-z0-9+.-]*:", href, re.IGNORECASE):
+            continue
+        path_part = href.split("#", 1)[0].split("?", 1)[0]
+        if STYLE_PAGE_LINK_RE.match(path_part):
+            style_links.append(path_part)
+        if path_part.lower().endswith(".md"):
+            md_links.append(path_part)
+    expected = [f"styles/{row['code']}-{row['slug']}.html" for row in rows]
+    if len(style_links) != 100:
+        errors.append(f"{label}: 应含 100 个风格 .html 链接，实际 {len(style_links)} 个")
+    if set(style_links) != set(expected):
+        missing = sorted(set(expected) - set(style_links))
+        extra = sorted(set(style_links) - set(expected))
+        errors.append(
+            f"{label}: 风格文档链接与索引不一致（缺少 {missing[:3]}，多余 {extra[:3]}）"
+        )
+    if md_links:
+        errors.append(f"{label}: 含本地 .md 链接: {', '.join(md_links[:3])}")
+    return errors
+
+
+def check_style_page(root, row, rows):
+    errors = []
+    code = row["code"]
+    slug = row["slug"]
+    rel = f"research/styles/{code}-{slug}.html"
+    path = os.path.join(root, "site", *rel.split("/"))
+    text = safe_read_text(path)
+    if text is None:
+        return errors
+    label = f"site/{rel}"
+    title_match = re.search(r"<title\b[^>]*>([\s\S]*?)</title>", text, re.IGNORECASE)
+    title = html.unescape(title_match.group(1)).strip() if title_match else ""
+    if code not in title or row["name_zh"] not in title:
+        errors.append(
+            f"{label}: <title> 应含编号 {code} 与中文名「{row['name_zh']}」，实际 {title!r}"
+        )
+    for field in ("name_en", "category", "video_timecode"):
+        if row[field] not in text:
+            errors.append(f"{label}: 缺少元信息 {field}={row[field]!r}")
+    if 'class="doc-meta"' not in text and "class='doc-meta'" not in text:
+        errors.append(f"{label}: 缺少元信息容器 .doc-meta")
+    if 'id="sec-' not in text and "id='sec-" not in text:
+        errors.append(f'{label}: 缺少 h2/h3 锚点 id="sec-…"')
+    if 'href="#sec-' not in text and "href='#sec-" not in text:
+        errors.append(f'{label}: 缺少目录锚点链接 href="#sec-…"')
+    id_set = set(re.findall(r'\bid=["\'](sec-\d+)["\']', text))
+    for target in re.findall(r'href=["\']#(sec-\d+)["\']', text):
+        if target not in id_set:
+            errors.append(f"{label}: 目录锚点 #{target} 无对应标题 id")
+    position = row["index"] - 1
+    prev_row = rows[position - 1] if position > 0 and position - 1 < len(rows) else None
+    next_row = rows[position + 1] if 0 <= position + 1 < len(rows) else None
+    prev_href = f"{prev_row['code']}-{prev_row['slug']}.html" if prev_row else None
+    next_href = f"{next_row['code']}-{next_row['slug']}.html" if next_row else None
+    pager_match = re.search(
+        r'<nav\b[^>]*class=["\'][^"\']*doc-pager[^"\']*["\'][^>]*>([\s\S]*?)</nav>',
+        text,
+        re.IGNORECASE,
+    )
+    pager_html = pager_match.group(1) if pager_match else ""
+    pager_anchors = re.findall(r"<a\b[^>]*>", pager_html, re.IGNORECASE)
+    prev_links = []
+    next_links = []
+    for anchor in pager_anchors:
+        class_attr = attr_value(anchor, "class") or ""
+        href = (attr_value(anchor, "href") or "").strip()
+        if "doc-pager__prev" in class_attr:
+            prev_links.append(href)
+        if "doc-pager__next" in class_attr:
+            next_links.append(href)
+    if prev_href is None:
+        if prev_links or "doc-pager__prev" in text:
+            errors.append(f"{label}: 首篇不应渲染上一篇链接")
+    elif prev_links != [prev_href]:
+        errors.append(f"{label}: 上一篇链接应为 {prev_href!r}，实际 {prev_links!r}")
+    if next_href is None:
+        if next_links or "doc-pager__next" in text:
+            errors.append(f"{label}: 末篇不应渲染下一篇链接")
+    elif next_links != [next_href]:
+        errors.append(f"{label}: 下一篇链接应为 {next_href!r}，实际 {next_links!r}")
+    allowed_pager = {href for href in (prev_href, next_href) if href}
+    for anchor in pager_anchors:
+        href = (attr_value(anchor, "href") or "").strip()
+        if href not in allowed_pager:
+            errors.append(f"{label}: 上下篇导航出现越界或异常链接 {href!r}")
+    hrefs = {value.strip() for value in extract_link_values(strip_comments(text))}
+    for expected_link in (
+        "../../gallery/index.html",
+        f"../../svg/{code}-{slug}.svg",
+        "../00-overview.html",
+    ):
+        if expected_link not in hrefs:
+            errors.append(f"{label}: 缺少链接 {expected_link}")
+            continue
+        target = os.path.normpath(os.path.join(os.path.dirname(path), expected_link))
+        if not os.path.isfile(target):
+            errors.append(f"{label}: 链接目标不存在: {expected_link}")
+    return errors
+
+
+def check_site(root, rows):
+    errors = []
+    for rel in expected_site_pages(rows):
+        errors.extend(check_site_page(root, rel))
+    errors.extend(check_home(root, rows))
+    errors.extend(check_top_docs(root, rows))
+    for row in rows:
+        errors.extend(check_style_page(root, row, rows))
+    errors.extend(check_site_css(root))
+    return errors
+
+
+def check_site_css(root):
+    errors = []
+    path = os.path.join(root, "site", "css", "site.css")
+    rel = "site/css/site.css"
+    if not os.path.isfile(path):
+        return [f"缺少共享样式: {rel}"]
+    text = safe_read_text(path)
+    if text is None:
+        return [f"{rel}: 无法读取共享样式"]
+    if not text.strip():
+        return [f"{rel}: 共享样式为空"]
+    clean = re.sub(r"/\*[\s\S]*?\*/", "", text)
+    if "@import" in clean.lower():
+        errors.append(f"{rel}: 禁止 @import")
+    if re.search(r"url\s*\(\s*[\"']?https?://", clean, re.IGNORECASE) or re.search(
+        r"url\s*\(\s*[\"']?//", clean, re.IGNORECASE
+    ):
+        errors.append(f"{rel}: 禁止外部 url() 资源")
+    if re.search(r"https?://", clean, re.IGNORECASE):
+        errors.append(f"{rel}: 不应含 http(s):// 外链")
+    return errors
+
+
 def check_gallery(root, rows):
     errors = []
-    path = os.path.join(root, "docs", "ui", "prototype", "index.html")
-    rel = os.path.relpath(path, root)
+    path = os.path.join(root, "site", "gallery", "index.html")
+    rel = "site/gallery/index.html"
     if not os.path.isfile(path):
         return [f"缺少画廊: {rel}"]
     text = safe_read_text(path)
     if text is None:
         return [f"{rel}: 无法读取画廊"]
-    m = re.search(
-        r"<script[^>]*id=[\"']styles-data[\"'][^>]*>([\s\S]*?)</script>", text
+    script_match = re.search(
+        r'(<script\b[^>]*\bid=["\']styles-data["\'][^>]*>)([\s\S]*?)</script>',
+        text,
+        re.IGNORECASE,
     )
-    if not m:
-        return [f"{rel}: 缺少 <script id=\"styles-data\"> 内联 JSON"]
+    if not script_match:
+        return [f'{rel}: 缺少 <script type="application/json" id="styles-data"> 内联 JSON']
+    if (attr_value(script_match.group(1), "type") or "").strip().lower() != "application/json":
+        errors.append(f'{rel}: styles-data 脚本缺少 type="application/json"')
     try:
-        data = json.loads(m.group(1))
+        data = json.loads(script_match.group(2))
     except json.JSONDecodeError as exc:
-        return [f"{rel}: styles-data JSON 解析失败: {exc}"]
+        return errors + [f"{rel}: styles-data JSON 解析失败: {exc}"]
     if not isinstance(data, list) or len(data) != 100:
         errors.append(
             f"{rel}: styles-data 应为 100 条，实际 {len(data) if isinstance(data, list) else type(data)}"
         )
         return errors
+    if not all(isinstance(item, dict) for item in data):
+        errors.append(f"{rel}: styles-data 每条记录必须为对象")
+        return errors
+    expected_fields = {
+        "index",
+        "code",
+        "name_zh",
+        "name_en",
+        "slug",
+        "category",
+        "svg",
+        "doc",
+    }
     base_dir = os.path.dirname(path)
-    for row, item in zip(rows, sorted(data, key=lambda x: to_int(x.get("index"))), strict=True):
-        for k in ("index", "code", "name_zh", "name_en", "slug", "category"):
-            if item.get(k) != row[k]:
-                errors.append(f"{rel}: 第 {row['code']} 条字段 {k}={item.get(k)!r} 与索引不一致")
-        for k, expected in (
-            ("preview", f"lowfi/{row['code']}-{row['slug']}/preview.png"),
-            ("svg", f"svg/{row['code']}-{row['slug']}.svg"),
-            ("prototype", f"lowfi/{row['code']}-{row['slug']}/index.html"),
-            ("doc", f"../../research/styles/{row['code']}-{row['slug']}.md"),
-        ):
-            p = item.get(k)
-            resolved = os.path.normpath(os.path.join(base_dir, p)) if isinstance(p, str) else ""
-            if p != expected:
-                errors.append(f"{rel}: 第 {row['code']} 条 {k} 路径应为 {expected}，实际 {p!r}")
-            elif not os.path.isfile(resolved):
-                errors.append(f"{rel}: 第 {row['code']} 条 {k} 文件不存在: {p}")
-    if not re.search(
-        r"<input[^>]*type=[\"']search[\"']|<input[^>]*id=[\"']search", text, re.IGNORECASE
-    ):
-        errors.append(f"{rel}: 缺少搜索输入框")
+    for item in data:
+        if set(item.keys()) != expected_fields:
+            errors.append(
+                f"{rel}: 记录 {item.get('code', '?')} 字段集合应为 {sorted(expected_fields)}，实际 {sorted(item.keys())}"
+            )
+        if "preview" in item or "prototype" in item:
+            errors.append(f"{rel}: 记录 {item.get('code', '?')} 不得含 preview/prototype 字段")
+    sorted_data = sorted(data, key=lambda item: to_int(item.get("index")))
+    for row, item in zip(rows, sorted_data):
+        for key in ("index", "code", "name_zh", "name_en", "slug", "category"):
+            if item.get(key) != row[key]:
+                errors.append(
+                    f"{rel}: 第 {row['code']} 条字段 {key}={item.get(key)!r} 与索引不一致"
+                )
+        expected_svg = f"../svg/{row['code']}-{row['slug']}.svg"
+        expected_doc = f"../research/styles/{row['code']}-{row['slug']}.html"
+        if item.get("svg") != expected_svg:
+            errors.append(
+                f"{rel}: 第 {row['code']} 条 svg 应为 {expected_svg!r}，实际 {item.get('svg')!r}"
+            )
+        elif not os.path.isfile(os.path.normpath(os.path.join(base_dir, expected_svg))):
+            errors.append(f"{rel}: 第 {row['code']} 条 svg 文件不存在: {expected_svg}")
+        if item.get("doc") != expected_doc:
+            errors.append(
+                f"{rel}: 第 {row['code']} 条 doc 应为 {expected_doc!r}，实际 {item.get('doc')!r}"
+            )
+        elif not os.path.isfile(os.path.normpath(os.path.join(base_dir, expected_doc))):
+            errors.append(f"{rel}: 第 {row['code']} 条 doc 文件不存在: {expected_doc}")
+    inputs = re.findall(r"<input\b[^>]*>", text, re.IGNORECASE)
+    has_search = any(
+        (attr_value(tag, "type") or "").strip().lower() == "search"
+        or (attr_value(tag, "id") or "").strip().lower() == "search"
+        for tag in inputs
+    )
+    if not has_search:
+        errors.append(f'{rel}: 缺少搜索输入框（type="search" 或 id="search"）')
     if "aria-live" not in text:
         errors.append(f"{rel}: 缺少 aria-live 结果计数")
-    if re.search(r"<\s*script[^>]*\bsrc\s*=", text, re.IGNORECASE):
-        errors.append(f"{rel}: 禁止外部脚本")
-    if re.search(r"<\s*link[^>]*href=[\"']https?://", text, re.IGNORECASE):
-        errors.append(f"{rel}: 禁止外链样式/字体")
-    if re.search(r"<\s*img[^>]*src=[\"']https?://", text, re.IGNORECASE):
-        errors.append(f"{rel}: 禁止外链图片")
-    if "fetch(" in text:
-        errors.append(f"{rel}: 禁止运行时 fetch()")
-    for u in URL_RE.findall(text):
-        cleaned = u.rstrip(".,;]）)")
-        if cleaned.startswith(ALLOWED_URL_PREFIXES):
-            continue
-        if "bilibili.com/video/BV1iV1jzqEM5" in cleaned:
-            continue
-        if re.search(r"src\s*=\s*[\"']?" + re.escape(cleaned), text):
-            errors.append(f"{rel}: 含外部资源 URL {cleaned[:80]}")
+    category_values = {
+        (attr_value(tag, "data-category") or "")
+        for tag in re.findall(r"<button\b[^>]*>", text, re.IGNORECASE)
+        if attr_value(tag, "data-category") is not None
+    }
+    expected_categories = {""} | {row["category"] for row in rows}
+    missing_categories = sorted(expected_categories - category_values)
+    if missing_categories:
+        errors.append(f"{rel}: 分类筛选缺少类别按钮: {missing_categories}")
+    no_comments = strip_comments(text)
+    card_matches = list(
+        re.finditer(
+            r'(<article\b[^>]*\bclass=["\'][^"\']*\bcard\b[^"\']*["\'][^>]*>)([\s\S]*?)</article>',
+            no_comments,
+            re.IGNORECASE,
+        )
+    )
+    if len(card_matches) != 100:
+        errors.append(
+            f'{rel}: 静态卡片应为 100 张 <article class="card">，实际 {len(card_matches)} 张'
+        )
+    if len(card_matches) == 100:
+        for row, card_match in zip(rows, card_matches):
+            tag = card_match.group(1)
+            body = card_match.group(2)
+            card_label = f"{rel}: 卡片 {row['code']}"
+            expected_svg = f"../svg/{row['code']}-{row['slug']}.svg"
+            expected_doc = f"../research/styles/{row['code']}-{row['slug']}.html"
+            if (attr_value(tag, "data-category") or "") != row["category"]:
+                errors.append(
+                    f"{card_label}: data-category 应为 {row['category']!r}，实际 {attr_value(tag, 'data-category')!r}"
+                )
+            img_tags = re.findall(r"<img\b[^>]*>", body, re.IGNORECASE)
+            if len(img_tags) != 1:
+                errors.append(f"{card_label}: 卡片应恰有 1 个 <img>，实际 {len(img_tags)} 个")
+            else:
+                src = (attr_value(img_tags[0], "src") or "").strip()
+                if src != expected_svg:
+                    errors.append(f"{card_label}: 缩略图 src 应为 {expected_svg!r}，实际 {src!r}")
+                elif not os.path.isfile(os.path.normpath(os.path.join(base_dir, src))):
+                    errors.append(f"{card_label}: 缩略图文件不存在: {src}")
+            card_hrefs = [
+                html.unescape(value).strip()
+                for value in re.findall(
+                    r'<a\b[^>]*\bhref\s*=\s*(?:"([^"]*)"|\'([^\']*)\')',
+                    body,
+                    re.IGNORECASE,
+                )
+                for value in value
+                if value
+            ]
+            if len(card_hrefs) != 2:
+                errors.append(f"{card_label}: 卡片应恰有 2 个链接，实际 {len(card_hrefs)} 个")
+            if expected_svg not in card_hrefs:
+                errors.append(f"{card_label}: 缺少 SVG 链接 {expected_svg}")
+            if expected_doc not in card_hrefs:
+                errors.append(f"{card_label}: 缺少研究文档链接 {expected_doc}")
+            if re.search(r"preview|prototype|lowfi|\.png", body, re.IGNORECASE):
+                errors.append(f"{card_label}: 卡片含旧原型/preview 资源")
+    for bad in ("lowfi", "preview.png", "docs/ui/prototype"):
+        if bad in text.lower():
+            errors.append(f"{rel}: 含旧原型资源路径 {bad}")
     return errors
 
 
@@ -526,7 +868,7 @@ def check_reference_images(root, full):
                 errors.append(
                     f"references/art-styles/ 应有 100 个 001.webp–100.webp，实际 {len(actual)} 个"
                 )
-    if os.path.isdir(os.path.join(root, ".git")):
+    if os.path.exists(os.path.join(root, ".git")):
         try:
             tracked = subprocess.run(
                 ["git", "ls-files", "references/art-styles"],
@@ -552,24 +894,97 @@ def check_reference_images(root, full):
 
 def check_extra_files(root, rows):
     errors = []
-    expected_slugs = [f"{r['code']}-{r['slug']}" for r in rows]
+    for name in ("00-overview.md", "10-research-method.md", "20-reference-projects.md"):
+        if not os.path.isfile(os.path.join(root, "docs", "research", name)):
+            errors.append(f"缺少顶部研究文档: docs/research/{name}")
+    expected_slugs = [f"{row['code']}-{row['slug']}" for row in rows]
     styles_dir = os.path.join(root, "docs", "research", "styles")
-    if os.path.isdir(styles_dir):
-        actual = sorted(f[:-3] for f in safe_list_dir(styles_dir) if f.endswith(".md"))
-        if actual != expected_slugs:
-            errors.append(f"docs/research/styles/ 文件与索引不一致（{len(actual)} vs 100）")
-    lowfi_dir = os.path.join(root, "docs", "ui", "prototype", "lowfi")
-    if os.path.isdir(lowfi_dir):
-        actual = sorted(
-            d for d in safe_list_dir(lowfi_dir) if os.path.isdir(os.path.join(lowfi_dir, d))
+    if not os.path.isdir(styles_dir):
+        errors.append("缺少 docs/research/styles/ 目录")
+    else:
+        actual_md = sorted(f[:-3] for f in safe_list_dir(styles_dir) if f.endswith(".md"))
+        if actual_md != expected_slugs:
+            errors.append(
+                f"docs/research/styles/ 研究文档与索引不一致（{len(actual_md)} vs 100）"
+            )
+    if not os.path.isfile(os.path.join(root, "docs", "ui", "DESIGN.md")):
+        errors.append("缺少视觉规范文档: docs/ui/DESIGN.md")
+    prototype_dir = os.path.join(root, "docs", "ui", "prototype")
+    if os.path.exists(prototype_dir):
+        errors.append("docs/ui/prototype/ 不应存在（低保真原型已移除）")
+    site_root = os.path.join(root, "site")
+    svg_dir = os.path.join(site_root, "svg")
+    expected_svg_files = [f"{slug}.svg" for slug in expected_slugs]
+    if not os.path.isdir(svg_dir):
+        errors.append("缺少 site/svg/ 目录")
+    else:
+        actual_svg = sorted(safe_list_dir(svg_dir))
+        if actual_svg != expected_svg_files:
+            errors.append(
+                f"site/svg/ 应只含索引对应的 100 个 SVG，实际 {len(actual_svg)} 项"
+            )
+    style_html_dir = os.path.join(site_root, "research", "styles")
+    expected_html_files = [f"{slug}.html" for slug in expected_slugs]
+    if not os.path.isdir(style_html_dir):
+        errors.append("缺少 site/research/styles/ 目录")
+    else:
+        actual_html = sorted(safe_list_dir(style_html_dir))
+        if actual_html != expected_html_files:
+            errors.append(
+                f"site/research/styles/ 应只含索引对应的 100 个 HTML，实际 {len(actual_html)} 个"
+            )
+    expected_pages = set(expected_site_pages(rows))
+    if not os.path.isdir(site_root):
+        errors.append("缺少 site/ 目录")
+    else:
+        actual_pages = set()
+        for dirpath, dirnames, filenames in os.walk(site_root):
+            dirnames.sort()
+            for filename in sorted(filenames):
+                if filename.lower().endswith(".html"):
+                    rel = os.path.relpath(
+                        os.path.join(dirpath, filename), site_root
+                    ).replace(os.sep, "/")
+                    actual_pages.add(rel)
+        if actual_pages != expected_pages:
+            extra = sorted(actual_pages - expected_pages)
+            missing = sorted(expected_pages - actual_pages)
+            details = []
+            if extra:
+                details.append(f"多余 {len(extra)} 个: {extra[:5]}")
+            if missing:
+                details.append(f"缺少 {len(missing)} 个: {missing[:5]}")
+            errors.append(
+                f"site/ 下全部 HTML 应为 105 个预期页面，实际 {len(actual_pages)} 个（{'；'.join(details)}）"
+            )
+    return errors
+
+
+def check_build_drift(root):
+    script = os.path.join(root, "scripts", "build_site.py")
+    if not os.path.isfile(script):
+        return [f"缺少站点构建脚本: {script}"]
+    try:
+        proc = subprocess.run(
+            [sys.executable, script, "--root", root, "--check"],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
         )
-        if actual != expected_slugs:
-            errors.append(f"docs/ui/prototype/lowfi/ 目录与索引不一致（{len(actual)} vs 100）")
-    svg_dir = os.path.join(root, "docs", "ui", "prototype", "svg")
-    if os.path.isdir(svg_dir):
-        actual = sorted(f[:-4] for f in safe_list_dir(svg_dir) if f.endswith(".svg"))
-        if actual != expected_slugs:
-            errors.append(f"docs/ui/prototype/svg/ 文件与索引不一致（{len(actual)} vs 100）")
+    except OSError as exc:
+        return [f"运行 build_site.py --check 失败: {exc}"]
+    if proc.returncode == 0:
+        return []
+    errors = [f"站点生成物与源不一致（build_site.py --check 返回 {proc.returncode}）"]
+    output = (proc.stdout or "") + (proc.stderr or "")
+    lines = [line.rstrip() for line in output.splitlines() if line.strip()]
+    if lines:
+        for line in lines:
+            errors.append(f"build_site.py --check: {line}")
+    else:
+        errors.append("build_site.py --check 无输出")
     return errors
 
 
@@ -600,17 +1015,24 @@ def main():
         targets = [r for r in rows if lo <= r["index"] <= hi]
     else:
         targets = rows
+    full_mode = not args.rng and not args.docs_only
+    range_mode = bool(args.rng) and not args.docs_only
     for row in targets:
         errors.extend(check_doc(root, row))
         if not args.docs_only:
-            errors.extend(check_html(root, row))
             errors.extend(check_svg(root, row))
+            if range_mode:
+                rel = f"research/styles/{row['code']}-{row['slug']}.html"
+                errors.extend(check_site_page(root, rel))
+                errors.extend(check_style_page(root, row, rows))
     if args.docs_only:
         pass
-    elif not args.rng:
+    elif full_mode:
+        errors.extend(check_site(root, rows))
         errors.extend(check_gallery(root, rows))
-        errors.extend(check_reference_images(root, True))
         errors.extend(check_extra_files(root, rows))
+        errors.extend(check_reference_images(root, True))
+        errors.extend(check_build_drift(root))
     else:
         errors.extend(check_reference_images(root, False))
     if errors:

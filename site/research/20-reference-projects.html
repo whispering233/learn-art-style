@@ -55,9 +55,9 @@
 <li>最贴近本项目形态的是 <code>guoyunfeifeifei/style-atlas</code>：结构化数据 + 单页离线检索 + 逐条详情；但其仓库没有正式 LICENSE，文本/图片/JSON 不直接搬运，只借鉴字段与交互结构。</li>
 <li>最值得借鉴证据规范的是 <code>YanKaFei/art-aesthetic-vault-2.0</code>：来源—观察—提示词—证据等级—限制显式化；其多许可图片与自定义 L0–L6 不照搬。</li>
 <li><code>@genart-dev/styles</code> 提供 MIT 许可下清晰的数据模型与分层配方；规模仅 30 个运动，不引入 npm 包。</li>
-<li>本项目面向单文件离线画廊，运行时不需要 Rough.js、SVG.js、Excalidraw；原型与画廊用原生 HTML/CSS/SVG + 少量内联 JS。</li>
+<li>本项目面向离线静态站点，运行时不需要 Rough.js、SVG.js、Excalidraw；站点页面与画廊用原生 HTML/CSS/SVG + 少量内联 JS，Markdown 在构建期渲染。</li>
 <li>权威来源组合建议：Tate（术语，已核实）、The Met Open Access（CC0 数据与图像入口，已核实关键条款）；WikiArt/Britannica/MoMA 本轮访问失败，只作发现线索。</li>
-<li>合规路径：所有 SVG/原型原创；研究文档做原创转述并短引来源；不复制任何外部图片、词条文本或提示词。</li>
+<li>合规路径：所有 SVG 与站点页面原创；研究文档做原创转述并短引来源；不复制任何外部图片、词条文本或提示词。</li>
 </ul>
 <h2 id="sec-2">2. 主要参考项目</h2>
 <h3 id="sec-3">2.1 <code>guoyunfeifeifei/style-atlas</code></h3>
@@ -153,12 +153,47 @@
 <tr>
 <td class="align-left">原生 HTML/CSS/JS + 内联 SVG</td>
 <td class="align-left">浏览器原生能力，零依赖</td>
-<td class="align-left"><strong>采用</strong>：单文件离线画廊与原型</td>
+<td class="align-left"><strong>采用</strong>：静态站点页面与画廊内联原生 JS</td>
 </tr>
 <tr>
 <td class="align-left">Chrome headless</td>
 <td class="align-left">本机已安装，已验证 <code>--screenshot</code> 输出 1280×720 PNG</td>
-<td class="align-left"><strong>采用</strong>：生成 <code>preview.png</code> 与校验</td>
+<td class="align-left"><strong>仅作验证</strong>：人工/主会话检查页面渲染与交互，不参与构建，不生成站点资源</td>
+</tr>
+<tr>
+<td class="align-left"><code>mistune</code></td>
+<td class="align-left">BSD-3-Clause；3.4.0；本机已安装 3.3.4；纯 Python，无外部运行时依赖；提供 table 插件与 HTML 转义</td>
+<td class="align-left"><strong>采用</strong>：构建期 Markdown 渲染（<code>scripts/build_site.py</code>），不进入站点运行时</td>
+</tr>
+<tr>
+<td class="align-left"><code>marked</code></td>
+<td class="align-left">18.4.4；MIT；可用于浏览器/Node；raw HTML 不转义</td>
+<td class="align-left">不采用：浏览器端渲染与离线约束；raw HTML 不转义</td>
+</tr>
+<tr>
+<td class="align-left"><code>markdown-it</code></td>
+<td class="align-left">15.2.1；MIT；min UMD 约 105KB</td>
+<td class="align-left">不采用：站点不需要浏览器端 Markdown 运行时代码</td>
+</tr>
+<tr>
+<td class="align-left"><code>snarkdown</code></td>
+<td class="align-left">2.0.0；无表格支持</td>
+<td class="align-left">不采用：不支持研究文档中的表格</td>
+</tr>
+<tr>
+<td class="align-left"><code>zero-md</code></td>
+<td class="align-left">3.1.9；ISC；依赖 HTTP/CDN，<code>file://</code> 不可用</td>
+<td class="align-left">不采用：违反离线与无外部资源要求</td>
+</tr>
+<tr>
+<td class="align-left"><code>heti</code></td>
+<td class="align-left">MIT；约 23.9KB</td>
+<td class="align-left">仅参考中文排版思路，不整包引入</td>
+</tr>
+<tr>
+<td class="align-left"><code>han.css</code></td>
+<td class="align-left">MIT；约 61KB+字体</td>
+<td class="align-left">仅参考，不整包引入（字体与体积不符离线约束）</td>
 </tr>
 </tbody>
 </table>
@@ -175,7 +210,8 @@
 <li>风格索引字段参考 <code>style-atlas</code>（编号/中英文名/别名/分类/年代/视频原句/路径），但不照搬其数据。</li>
 <li>每篇研究文档固定来源—观察—提示词—限制链条，来源标【已核实】/【未核实】；不设自定义 L0–L6 等级。</li>
 <li>第 11 节提示词按 6 层 + 主体与负向词整理，声明为模板化整理。</li>
-<li>画廊单文件内联 JSON/JS + 相对路径引用 100 个预览与 SVG；不引入第三方库、不 fetch。</li>
+<li><code>site/</code> 为纯静态站点：<code>scripts/build_site.py</code> 在构建期用 <code>mistune</code> 把研究 Markdown 渲染为 103 篇阅读页，并生成首页与画廊；运行时不加载 Markdown 运行时或第三方库。</li>
+<li><code>site/css/site.css</code> 为全站唯一共享样式与视觉 tokens；<code>site/svg/NNN-slug.svg</code> 是唯一视觉示例，画廊卡片只使用 SVG 缩略图与相对路径离线链接。</li>
 <li><code>docs/design/architecture.md</code> 记录采用/不采用清单；所有产物原创，不搬运素材。</li>
 </ol>
       </div>

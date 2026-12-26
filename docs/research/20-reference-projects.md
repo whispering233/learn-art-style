@@ -7,9 +7,9 @@
 - 最贴近本项目形态的是 `guoyunfeifeifei/style-atlas`：结构化数据 + 单页离线检索 + 逐条详情；但其仓库没有正式 LICENSE，文本/图片/JSON 不直接搬运，只借鉴字段与交互结构。
 - 最值得借鉴证据规范的是 `YanKaFei/art-aesthetic-vault-2.0`：来源—观察—提示词—证据等级—限制显式化；其多许可图片与自定义 L0–L6 不照搬。
 - `@genart-dev/styles` 提供 MIT 许可下清晰的数据模型与分层配方；规模仅 30 个运动，不引入 npm 包。
-- 本项目面向单文件离线画廊，运行时不需要 Rough.js、SVG.js、Excalidraw；原型与画廊用原生 HTML/CSS/SVG + 少量内联 JS。
+- 本项目面向离线静态站点，运行时不需要 Rough.js、SVG.js、Excalidraw；站点页面与画廊用原生 HTML/CSS/SVG + 少量内联 JS，Markdown 在构建期渲染。
 - 权威来源组合建议：Tate（术语，已核实）、The Met Open Access（CC0 数据与图像入口，已核实关键条款）；WikiArt/Britannica/MoMA 本轮访问失败，只作发现线索。
-- 合规路径：所有 SVG/原型原创；研究文档做原创转述并短引来源；不复制任何外部图片、词条文本或提示词。
+- 合规路径：所有 SVG 与站点页面原创；研究文档做原创转述并短引来源；不复制任何外部图片、词条文本或提示词。
 
 ## 2. 主要参考项目
 
@@ -54,8 +54,15 @@
 | Rough.js | 官网自述 <9kB gzip；npm 4.6.6 MIT；手绘风 SVG/Canvas 图元 | 不作运行时依赖；如需草图抖动可在构建期使用后静态化 |
 | SVG.js | 文档 3.2：MIT、无依赖；npm 3.2.12 解包约 2.24 MB | 不引入；原生 SVG + CSS 足够 |
 | Excalidraw | npm 0.18.1 MIT，约 46.8 MB 解包，需 React；编辑器定位 | 仅可作作者手工草稿工具，不嵌入页面 |
-| 原生 HTML/CSS/JS + 内联 SVG | 浏览器原生能力，零依赖 | **采用**：单文件离线画廊与原型 |
-| Chrome headless | 本机已安装，已验证 `--screenshot` 输出 1280×720 PNG | **采用**：生成 `preview.png` 与校验 |
+| 原生 HTML/CSS/JS + 内联 SVG | 浏览器原生能力，零依赖 | **采用**：静态站点页面与画廊内联原生 JS |
+| Chrome headless | 本机已安装，已验证 `--screenshot` 输出 1280×720 PNG | **仅作验证**：人工/主会话检查页面渲染与交互，不参与构建，不生成站点资源 |
+| `mistune` | BSD-3-Clause；3.4.0；本机已安装 3.3.4；纯 Python，无外部运行时依赖；提供 table 插件与 HTML 转义 | **采用**：构建期 Markdown 渲染（`scripts/build_site.py`），不进入站点运行时 |
+| `marked` | 18.4.4；MIT；可用于浏览器/Node；raw HTML 不转义 | 不采用：浏览器端渲染与离线约束；raw HTML 不转义 |
+| `markdown-it` | 15.2.1；MIT；min UMD 约 105KB | 不采用：站点不需要浏览器端 Markdown 运行时代码 |
+| `snarkdown` | 2.0.0；无表格支持 | 不采用：不支持研究文档中的表格 |
+| `zero-md` | 3.1.9；ISC；依赖 HTTP/CDN，`file://` 不可用 | 不采用：违反离线与无外部资源要求 |
+| `heti` | MIT；约 23.9KB | 仅参考中文排版思路，不整包引入 |
+| `han.css` | MIT；约 61KB+字体 | 仅参考，不整包引入（字体与体积不符离线约束） |
 
 ## 4. 权威来源与许可提醒
 
@@ -69,5 +76,6 @@
 1. 风格索引字段参考 `style-atlas`（编号/中英文名/别名/分类/年代/视频原句/路径），但不照搬其数据。
 2. 每篇研究文档固定来源—观察—提示词—限制链条，来源标【已核实】/【未核实】；不设自定义 L0–L6 等级。
 3. 第 11 节提示词按 6 层 + 主体与负向词整理，声明为模板化整理。
-4. 画廊单文件内联 JSON/JS + 相对路径引用 100 个预览与 SVG；不引入第三方库、不 fetch。
-5. `docs/design/architecture.md` 记录采用/不采用清单；所有产物原创，不搬运素材。
+4. `site/` 为纯静态站点：`scripts/build_site.py` 在构建期用 `mistune` 把研究 Markdown 渲染为 103 篇阅读页，并生成首页与画廊；运行时不加载 Markdown 运行时或第三方库。
+5. `site/css/site.css` 为全站唯一共享样式与视觉 tokens；`site/svg/NNN-slug.svg` 是唯一视觉示例，画廊卡片只使用 SVG 缩略图与相对路径离线链接。
+6. `docs/design/architecture.md` 记录采用/不采用清单；所有产物原创，不搬运素材。

@@ -37,7 +37,7 @@
         <li class="toc__item toc__item--level-3"><a href="#sec-7">3.1 视频格式与时间线</a></li>
         <li class="toc__item toc__item--level-3"><a href="#sec-8">3.2 风格名称与说明转录</a></li>
         <li class="toc__item toc__item--level-3"><a href="#sec-9">3.3 英文名与 slug</a></li>
-        <li class="toc__item toc__item--level-3"><a href="#sec-10">3.4 工具与环境</a></li>
+        <li class="toc__item toc__item--level-3"><a href="#sec-10">3.4 调研阶段工具与环境</a></li>
         <li class="toc__item toc__item--level-2"><a href="#sec-11">4. 调研与证据规则</a></li>
         <li class="toc__item toc__item--level-2"><a href="#sec-12">5. 本项目已引入组件核查</a></li>
         <li class="toc__item toc__item--level-2"><a href="#sec-13">6. 制作调度与并发方案</a></li>
@@ -59,16 +59,16 @@
 <ol>
 <li>依据 B 站视频《100种艺术风格 × AI娘》（BV1iV1jzqEM5）与本地 100 张参考图，为 100 种艺术风格各撰写 1 篇调研分析文档。</li>
 <li>参考原图可复制进项目目录分析，但 <code>.gitignore</code> 必须忽略参考原图。</li>
-<li>每种风格各需 1 个低保真度原型和 1 张 SVG 格式图片示例。</li>
+<li>每种风格各需 1 篇研究文档和 1 张 SVG 格式图片示例，并提供可离线浏览的静态网站。</li>
 <li>用 subAgent 并行调研分析，合理安排子代理调度与最大并发数。</li>
 <li>前期调研 GitHub/网络上的参考项目或组件，并核查本项目已引入的可复用组件。</li>
 </ol>
 <h3 id="sec-3">1.2 交付物（范围）</h3>
 <ul>
-<li>100 篇 12 节深度研究文档（2000–3000 汉字，校验容差 1800–3300，≥5 来源，≥2 权威来源）。</li>
-<li>100 个风格化 HTML 低保真视觉原型（1280×720，单文件自包含，附 <code>preview.png</code>）。</li>
+<li>100 篇 12 节风格深度研究文档（2000–3000 汉字，校验容差 1800–3300，≥5 来源，≥2 权威来源）。</li>
+<li>3 篇顶部研究文档（总览、调研方法、外部参考）。</li>
 <li>100 张独立 SVG 图片示例（1280×720，纯矢量，无可见文字）。</li>
-<li>1 个离线汇总画廊（100 个风格，搜索 + 分类筛选 + 跳转）。</li>
+<li>静态网站：站点首页 <code>site/index.html</code>、离线汇总画廊 <code>site/gallery/index.html</code>、103 篇研究文档阅读页（100 篇风格 + 3 篇顶部）、共享样式 <code>site/css/site.css</code>。</li>
 <li>1 份 100 种风格唯一索引、调研方法、外部参考记录与设计/验证文档。</li>
 </ul>
 <h3 id="sec-4">1.3 范围假设与边界</h3>
@@ -102,8 +102,8 @@
 </tr>
 <tr>
 <td class="align-left"><strong>P0（前置规范）</strong></td>
-<td class="align-left">Q2 文档/原型/SVG/画廊按什么标准产出？</td>
-<td class="align-left">12 节模板；字数与来源规则；1280×720 单文件；纯矢量；画廊交互；验收</td>
+<td class="align-left">Q2 文档/SVG/站点页面/画廊按什么标准产出？</td>
+<td class="align-left">12 节模板；字数与来源规则；SVG 纯矢量；站点模板与离线可用；画廊交互；验收</td>
 <td class="align-left">主会话制定设计文档；独立子代理复核；提交后再开工</td>
 <td class="align-left">串行前置</td>
 <td class="align-left"><code>docs/design/*</code>、<code>docs/ui/DESIGN.md</code></td>
@@ -126,19 +126,19 @@
 </tr>
 <tr>
 <td class="align-left"><strong>P1（视觉生产）</strong></td>
-<td class="align-left">Q5 100 个 HTML 原型 + 100 张 SVG</td>
-<td class="align-left">每风格独立创作；预览渲染；SVG 纯矢量</td>
+<td class="align-left">Q5 100 张 SVG 与对应风格阅读页</td>
+<td class="align-left">每风格独立创作；SVG 纯矢量；阅读页由构建脚本生成</td>
 <td class="align-left">1 个 worker/风格（100 个任务），依赖同风格研究文档；每批独立验证</td>
 <td class="align-left">风格间可并行（并发上限 8）；依赖对应研究完成</td>
-<td class="align-left"><code>docs/ui/prototype/lowfi/*</code>、<code>svg/*</code></td>
+<td class="align-left"><code>site/svg/*</code>、<code>site/research/styles/*</code></td>
 </tr>
 <tr>
 <td class="align-left"><strong>P2（汇总展示）</strong></td>
-<td class="align-left">Q6 离线画廊</td>
-<td class="align-left">100 条数据内联、搜索、分类筛选、断链</td>
-<td class="align-left">全部视觉产物完成后由主会话/worker 单独制作并验收</td>
+<td class="align-left">Q6 静态网站首页与离线画廊</td>
+<td class="align-left">100 条数据内联、搜索、分类筛选、断链、共享样式</td>
+<td class="align-left">全部内容产物完成后由主会话/worker 生成站点并验收</td>
 <td class="align-left">必须串行到最后</td>
-<td class="align-left"><code>docs/ui/prototype/index.html</code></td>
+<td class="align-left"><code>site/index.html</code>、<code>site/gallery/index.html</code></td>
 </tr>
 <tr>
 <td class="align-left"><strong>P2（总验收）</strong></td>
@@ -151,7 +151,7 @@
 </tbody>
 </table>
 </div>
-<p><strong>优先级判断</strong>：Q1–Q3 决定其余工作是否可信，先处理；Q4 与 Q5 可分别在各自批次内并行流水（先调研后制作），但不能跳过规范；Q6 依赖 100 个视觉文件，单独留到最后处理；Q7 贯穿每批并在全部完成后复查。</p>
+<p><strong>优先级判断</strong>：Q1–Q3 决定其余工作是否可信，先处理；Q4 与 Q5 可分别在各自批次内并行流水（先调研后制作），但不能跳过规范；Q6 依赖 100 篇文档与 100 张 SVG，单独留到最后处理；Q7 贯穿每批并在全部完成后复查。</p>
 <h2 id="sec-6">3. 事实核查记录</h2>
 <h3 id="sec-7">3.1 视频格式与时间线</h3>
 <ul>
@@ -169,7 +169,7 @@
 <li>4 个 researcher 分段核对 100 个名称，<code>web_search</code> 只查不确定项；产出唯一 slug（无重复）。</li>
 <li>明确标为非标准/描述性英文名的条目：069 Chinese Oldcore（中文互联网本土概念）、086 Moebius-style sci-fi comics（艺术家风格描述）、087 Classical ornate shōjo manga（视频自拟细分名）；其余为公认术语或通用描述名；个别 <code>standard=true</code> 仅指英文术语公认，不表示其为独立艺术运动（如 064 早期电影手工着色、068 VHS 美学）。</li>
 </ul>
-<h3 id="sec-10">3.4 工具与环境</h3>
+<h3 id="sec-10">3.4 调研阶段工具与环境</h3>
 <ul>
 <li>ffmpeg 9.1、Python 3.13（标准库；已装 PIL/numpy）、Node 24、pnpm 12.4.2。</li>
 <li>Chrome：<code>C:/Program Files/Google/Chrome/Application/chrome.exe</code>；已验证 <code>--headless=new --screenshot</code> 输出 1280×720 PNG。</li>
@@ -188,29 +188,31 @@
 </ol>
 <h2 id="sec-12">5. 本项目已引入组件核查</h2>
 <ul>
-<li>本项目未引入运行时代码组件（无 <code>package.json</code>、无 <code>node_modules</code>）；唯一脚本是标准库为主的 <code>scripts/validate.py</code>。</li>
+<li>本项目未引入运行时代码组件（无 <code>package.json</code>、无 <code>node_modules</code>）；站点发布产物为纯静态 HTML/CSS/SVG 与画廊内联原生 JS。</li>
+<li>构建期使用 Python <code>mistune</code>（<code>scripts/build_site.py</code> 把研究 Markdown 渲染为站点 HTML；仅构建/维护期依赖，不是站点运行时依赖）；校验使用 Python 标准库与 <code>defusedxml</code>（<code>scripts/validate.py</code>）。</li>
+<li>全站共享样式为 <code>site/css/site.css</code>（手写资产，不由构建脚本生成或覆盖）。</li>
 <li>可参考的兄弟项目约定（只借鉴工作方法，不复制代码或内容）：<ul>
 <li><code>learn-ghost-imaging</code>：<code>docs/research/</code> + 执行摘要 + 证据标注的调研文档组织。</li>
-<li><code>interest-card/lone-highway</code>：<code>docs/ui/prototype/lowfi/</code> 的 HTML 视觉原型 + 联系表评审方法。</li>
-<li><code>interest-card/poetry-open-a-pack</code>：低保真线框与设计规范的组织方式。</li>
+<li><code>interest-card/lone-highway</code>：HTML 视觉页面与联系表评审方法。</li>
+<li><code>interest-card/poetry-open-a-pack</code>：设计规范与页面组织方式。</li>
 </ul>
 </li>
-<li>外部参考的可借鉴点与排除项见 <code>20-reference-projects.md</code>；本项目不引入 Rough.js、SVG.js、Excalidraw 等运行时依赖。</li>
+<li>外部参考的可借鉴点与排除项见 <code>20-reference-projects.md</code>；本项目不引入 Rough.js、SVG.js、Excalidraw 等运行时依赖，也不引入浏览器端 Markdown 渲染或第三方字体运行时。</li>
 </ul>
 <h2 id="sec-13">6. 制作调度与并发方案</h2>
 <ul>
 <li>最大同时并发子代理：<strong>8</strong>（<code>globalConcurrencyLimit: 8</code>）；每次 <code>tasks</code> fan-out ≤10 个任务，超出排队。</li>
-<li>生产按 11 批任务卡完成：<code>T01–T10</code> 每批 10 个风格（<code>001–010</code>、<code>011–020</code>、…、<code>091–100</code>），<code>T11</code> 负责汇总画廊与全局验收。每批在临时 worktree/branch 中执行，验证后合并 main、清理并提交一次 commit；<code>docs/design/tasks.md</code> 只由主会话维护（当前已清空）。</li>
-<li>前置步骤：先实现 <code>scripts/validate.py</code>，用 1 篇样例文档 + 1 个原型 + 1 张 SVG 自测通过，再启动首批任务。</li>
+<li>内容生产按每批 10 个风格推进（<code>001–010</code>、<code>011–020</code>、…、<code>091–100</code>），每批在临时 worktree/branch 中执行，验证后合并 main、清理并提交一次 commit；<code>docs/design/tasks.md</code> 只由主会话维护。</li>
+<li>前置步骤：先实现 <code>scripts/validate.py</code>，用 1 篇样例文档 + 1 张 SVG + 1 个站点页面自测通过，再启动首批任务。</li>
 <li>每批流程：<ol>
 <li>10 个 <code>researcher</code> 写研究文档（并发 8，排队 2）。</li>
 <li>自动校验研究文档 + <code>evidence-auditor</code> 抽 4 条主张；不通过则退回文档修改。</li>
-<li>10 个 <code>worker</code> 依据研究文档与本地原图创作 HTML 原型、渲染 <code>preview.png</code>、创作 SVG。</li>
-<li>自动校验全部产物 + 2 个 <code>reviewer</code> 各负责 5 个风格，在一次调用预算内（各 ≤25 次工具调用）覆盖文档、预览与 SVG 源码；大 SVG 可用 <code>grep</code> 扫描禁止项 + 分段读取头部与结构。</li>
+<li>10 个 <code>worker</code> 依据研究文档与本地原图创作 SVG。</li>
+<li>自动校验全部产物 + 2 个 <code>reviewer</code> 各负责 5 个风格，在一次调用预算内（各 ≤25 次工具调用）覆盖文档、SVG 源码与站点页面；大 SVG 可用 <code>grep</code> 扫描禁止项 + 分段读取头部与结构。</li>
 <li>主会话复核失败项，通过后合并 main、commit、删除任务卡。</li>
 </ol>
 </li>
-<li>画廊在 <code>T01–T10</code> 完成后由 <code>T11</code> 制作与验收。</li>
+<li>站点首页、画廊与 103 篇研究文档阅读页由 <code>scripts/build_site.py</code> 从索引与研究 Markdown 生成，并在全量内容完成后统一验收。</li>
 <li>失败处理：单任务失败重试 ≤2 次；同一外部端点连续失败 2 次即停止探测并标注【未核实】；遇到限流降并发或串行。</li>
 </ul>
       </div>

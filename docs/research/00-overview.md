@@ -1,6 +1,6 @@
 # 100 种艺术风格总览与索引
 
-> 本文件是 100 种风格的**唯一索引**：编号、中文名、英文名、slug、分类、视频起始时间码、视频原句。其他产物（研究文档、HTML 原型、SVG、画廊）的路径与命名以此为准。
+> 本文件是 100 种风格的**唯一索引**：编号、中文名、英文名、slug、分类、视频起始时间码、视频原句。其他产物（研究文档、SVG 与静态网站页面）的路径与命名以此为准。
 
 ## 来源与转录说明
 
@@ -136,6 +136,8 @@
 ## 产物路径规则
 
 - 研究文档：`docs/research/styles/NNN-slug.md`
-- 低保真 HTML 原型：`docs/ui/prototype/lowfi/NNN-slug/index.html`（同目录 `preview.png`）
-- SVG 示例：`docs/ui/prototype/svg/NNN-slug.svg`
-- 汇总画廊：`docs/ui/prototype/index.html`
+- 阅读页：`site/research/styles/NNN-slug.html`
+- SVG 示例：`site/svg/NNN-slug.svg`
+- 站点首页：`site/index.html`
+- 汇总画廊：`site/gallery/index.html`
+- 顶部研究阅读页：`site/research/00-overview.html`、`site/research/10-research-method.html`、`site/research/20-reference-projects.html`
