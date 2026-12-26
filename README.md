@@ -4,9 +4,9 @@
 
 以 100 种艺术风格为对象的调研与静态图鉴网站。风格索引来自 B 站视频《100种艺术风格 × AI娘》（BV1iV1jzqEM5）的 100 张参考图与画面标签；交付内容：
 
-- 100 篇 12 节风格研究文档（含来源与证据核验）与 3 篇顶部研究文档（总览、调研方法、外部参考）
+- 100 篇 12 节风格研究文档（含来源与证据核验），以及仓库内部保留的调研方法与外部参考文档（不发布到站点）
 - 100 张独立原创 SVG 图片示例（1280×720，纯矢量，无可见文字）
-- 离线可读的静态网站：站点首页、100 种风格画廊与 103 篇研究文档阅读页，共享样式 `site/css/site.css`
+- 离线可读的静态网站：画廊首页、研究总览与 100 篇风格研究阅读页，共享样式 `site/css/site.css`
 
 全部产物为原创内容与原创矢量/代码视觉，不包含参考原图、不搬运第三方素材。线上地址：<https://whispering233.github.io/learn-art-style/>
 
@@ -14,12 +14,10 @@
 
 | 想知道 | 打开 |
 | :--- | :--- |
-| 浏览站点首页 | `site/index.html`（直接双击，离线可用） |
-| 浏览 100 种风格画廊 | `site/gallery/index.html` |
+| 浏览画廊首页（站点入口） | `site/index.html`（直接双击，离线可用） |
+| 看 100 种风格清单与研究总览 | `site/research/00-overview.html` |
 | 读某一风格的研究 | `site/research/styles/NNN-slug.html`（源文档：`docs/research/styles/NNN-slug.md`） |
 | 看某一风格的 SVG 示例 | `site/svg/NNN-slug.svg` |
-| 看 100 种风格清单与研究总览 | `site/research/00-overview.html` |
-| 了解调研方法与外部参考 | `site/research/10-research-method.html`、`site/research/20-reference-projects.html` |
 | 查看文档地图、规范与设计 | `docs/docs-map.md` |
 
 本地离线直接打开 `site/index.html` 即可浏览全站；线上访问 `https://whispering233.github.io/learn-art-style/`。
@@ -28,15 +26,15 @@
 
 ```text
 site/                         # 对外发布的静态站点（生成物已提交）
-  index.html                  # 站点首页
-  gallery/index.html          # 100 种风格画廊（搜索、分类筛选）
-  research/                   # 103 篇研究文档阅读页（3 篇顶部 + styles/ 100 篇风格）
+  index.html                  # 画廊首页（站点入口，100 种风格卡片、搜索、分类筛选）
+  research/00-overview.html   # 研究总览（分类统计与 100 种风格索引）
+  research/styles/            # 100 篇风格研究阅读页
   css/site.css                # 全站唯一共享样式
   svg/NNN-slug.svg            # 100 张原创 SVG 示例
 docs/
   docs-map.md                 # 文档地图
   design/                     # 设计、规范与验证文档
-  research/                   # 调研方法、外部参考、100 篇风格研究 Markdown
+  research/                   # 调研方法、外部参考（内部文档）、100 篇风格研究 Markdown
     styles/NNN-slug.md        # 100 篇风格研究源文档
   ui/DESIGN.md                # 站点视觉规范（docs/ui/DESIGN.md）
 scripts/

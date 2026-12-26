@@ -4,7 +4,7 @@
 
 ## 这是什么
 
-`learn-art-style` 是以 100 种艺术风格为对象的调研与视觉演示静态网站：100 篇深度研究文档 + 100 张 SVG 图片示例 + 1 个静态网站（首页、画廊、文档阅读页）。定位与范围见 `design/00-master-design.md`。
+`learn-art-style` 是以 100 种艺术风格为对象的调研与视觉演示静态网站：100 篇深度研究文档 + 100 张 SVG 图片示例 + 1 个静态网站（画廊首页、研究总览与 100 篇风格阅读页）。定位与范围见 `design/00-master-design.md`。
 
 ## 从哪进
 
@@ -12,8 +12,8 @@
 | :--- | :--- |
 | 项目是什么、交付什么、验收标准 | `design/00-master-design.md` |
 | 100 种风格清单、编号、slug、分类 | `research/00-overview.md` |
-| 需求分类、调研方法、证据规则、局限 | `research/10-research-method.md` |
-| 外部参考项目与组件核查 | `research/20-reference-projects.md` |
+| 需求分类、调研方法、证据规则、局限（仓库内部文档，不发布到站点） | `research/10-research-method.md` |
+| 外部参考项目与组件核查（仓库内部文档，不发布到站点） | `research/20-reference-projects.md` |
 | 每篇研究文档写什么、12 节模板 | `design/10-style-doc-spec.md` |
 | SVG 规格与禁止项 | `design/20-prototype-spec.md` |
 | 画廊规格 | `design/30-gallery-spec.md` |
@@ -40,7 +40,7 @@
 | [10-style-doc-spec.md](design/10-style-doc-spec.md) | 研究文档 front matter、12 节模板、字数、提示词与来源规则 |
 | [20-prototype-spec.md](design/20-prototype-spec.md) | SVG 图片示例的规格与禁止项 |
 | [30-gallery-spec.md](design/30-gallery-spec.md) | 画廊的数据、结构、交互、可访问性与验收 |
-| [40-site-spec.md](design/40-site-spec.md) | 静态网站目录、生成规则、页面模板、作者声明与发布 |
+| [40-site-spec.md](design/40-site-spec.md) | 静态网站目录（画廊首页 + 研究总览 + 100 篇风格阅读页）、生成规则、页面模板、作者声明与发布 |
 | [architecture.md](design/architecture.md) | 技术栈、目录职责、数据流、约束与风险 |
 | [build.md](design/build.md) | 环境、浏览方式、站点生成、校验与发布 |
 | [test.md](design/test.md) | 自动校验项、独立复核限量、人工复核要点 |
@@ -51,9 +51,9 @@
 | 路径 | 内容 |
 | :--- | :--- |
 | [DESIGN.md](ui/DESIGN.md) | 站点视觉规范：颜色、字体、间距、组件、动效、可访问性 |
-| `site/index.html` | 站点首页（构建生成） |
-| `site/gallery/index.html` | 100 种风格画廊（构建生成） |
-| `site/research/**/*.html` | 103 篇研究文档阅读页（构建生成） |
+| `site/index.html` | 画廊首页（站点入口，构建生成） |
+| `site/research/00-overview.html` | 研究总览（构建生成） |
+| `site/research/styles/NNN-slug.html` | 100 篇风格研究阅读页（构建生成） |
 | `site/css/site.css` | 站点唯一共享样式与 tokens |
 | `site/svg/NNN-slug.svg` | 100 张 SVG 图片示例 |
 

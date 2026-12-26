@@ -76,6 +76,6 @@
 1. 风格索引字段参考 `style-atlas`（编号/中英文名/别名/分类/年代/视频原句/路径），但不照搬其数据。
 2. 每篇研究文档固定来源—观察—提示词—限制链条，来源标【已核实】/【未核实】；不设自定义 L0–L6 等级。
 3. 第 11 节提示词按 6 层 + 主体与负向词整理，声明为模板化整理。
-4. `site/` 为纯静态站点：`scripts/build_site.py` 在构建期用 `mistune` 把研究 Markdown 渲染为 103 篇阅读页，并生成首页与画廊；运行时不加载 Markdown 运行时或第三方库。
+4. `site/` 为纯静态站点：`scripts/build_site.py` 在构建期生成画廊首页 `site/index.html`、研究总览 `site/research/00-overview.html` 与 100 篇风格阅读页 `site/research/styles/*.html`；运行时不加载 Markdown 运行时或第三方库。
 5. `site/css/site.css` 为全站唯一共享样式与视觉 tokens；`site/svg/NNN-slug.svg` 是唯一视觉示例，画廊卡片只使用 SVG 缩略图与相对路径离线链接。
 6. `docs/design/architecture.md` 记录采用/不采用清单；所有产物原创，不搬运素材。

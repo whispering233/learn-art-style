@@ -5,7 +5,7 @@
 ## 项目状态
 
 - 当前版本 `v0.1.0`，变更记录见 `CHANGELOG.md`。
-- 已交付 100 篇风格深度研究文档、3 篇顶部研究文档（总览/调研方法/外部参考）、100 张 SVG 图片示例与 `site/` 静态网站（首页、画廊、103 篇研究文档阅读页）。
+- 已交付 100 篇风格深度研究文档、3 篇顶部研究文档（总览、调研方法、外部参考；其中调研方法与外部参考仅在仓库内部保留）、100 张 SVG 图片示例与 `site/` 静态网站（画廊首页 `site/index.html`、研究总览 `site/research/00-overview.html`、100 篇风格阅读页，共 102 个 HTML）。
 - 项目为纯静态内容站点：无后端、无数据库、无运行时第三方依赖；产物必须离线可用。构建期使用 Python `mistune` 生成站点 HTML，校验使用 Python 标准库与 `defusedxml`。
 
 ## 事实源与边界
@@ -13,7 +13,8 @@
 - 风格唯一索引：`docs/research/00-overview.md`（编号 `001–100`，与视频顺序及本地原图 `001.webp–100.webp` 一一对应）。
 - 参考原图只作本地分析：存放在 `references/art-styles/`，被 `.gitignore` 忽略；禁止提交、禁止在站点页面/SVG/画廊中引用或内嵌。
 - SVG 与站点视觉全部原创；禁止使用第三方图片、Logo、受版权保护角色或素材；不复制参考原图的角色造型。
-- 站点 HTML 以研究 Markdown 与索引为源，由 `scripts/build_site.py` 生成并提交；不得手工修改生成的 HTML；画廊数据以 `docs/research/00-overview.md` 为唯一来源；修改索引、文档或 SVG 后必须重新生成站点并校验。
+- 站点 HTML 以研究 Markdown 与索引为源，由 `scripts/build_site.py` 生成并提交；不得手工修改生成的 HTML；画廊数据与索引以 `docs/research/00-overview.md` 为唯一来源；修改索引、文档或 SVG 后必须重新生成站点并校验。
+- 站点不发布内部调研方法与外部参考页面，也不在站点导航、画廊、研究总览、文档元信息或页脚展示来源视频、视频时间码、视频原句列或来源视频链接；来源说明只保留在 `README.md`。
 
 ## 产物与命名
 
@@ -21,9 +22,10 @@
 | :--- | :--- |
 | 风格研究文档 | `docs/research/styles/NNN-slug.md` |
 | 顶部研究文档 | `docs/research/{00-overview,10-research-method,20-reference-projects}.md` |
-| 研究文档阅读页 | `site/research/styles/NNN-slug.html`、`site/research/{00-overview,10-research-method,20-reference-projects}.html` |
+| 研究总览 | `site/research/00-overview.html` |
+| 风格研究阅读页 | `site/research/styles/NNN-slug.html` |
 | SVG 示例 | `site/svg/NNN-slug.svg` |
-| 站点首页 / 画廊 | `site/index.html`、`site/gallery/index.html` |
+| 站点首页（画廊） | `site/index.html` |
 | 站点共享样式 | `site/css/site.css` |
 | 站点生成脚本 | `scripts/build_site.py`（`--check` 检查生成物漂移） |
 | 交付物校验脚本 | `scripts/validate.py` |
@@ -46,7 +48,8 @@
 
 - SVG 规格见 `docs/design/20-prototype-spec.md`；站点页面规范见 `docs/design/40-site-spec.md`，画廊规范见 `docs/design/30-gallery-spec.md`，视觉规范见 `docs/ui/DESIGN.md`。
 - SVG 固定 `viewBox="0 0 1280 720"`，纯矢量、无可见文字、无位图与外链；是唯一视觉示例。
-- 站点页面统一引用共享样式 `site/css/site.css`，使用相对路径与统一导航/页脚；不得引用外部脚本、字体、CDN、图片或外链资源；正文外部链接只作普通 `<a href>`。
+- 站点页面统一引用共享样式 `site/css/site.css`，使用相对路径与统一导航（画廊 / 研究总览）/页脚；不得引用外部脚本、字体、CDN、图片或外链资源；正文外部链接只作普通 `<a href>`。
+- 风格阅读页元信息包含 SVG 链接，并在元信息下方直接渲染对应 SVG 示例；站点不设独立着陆页，画廊即首页。
 - 站点页面不发起运行时 `fetch()`；画廊搜索/筛选使用内联原生 JS；生成页面不得含外部资源引用。
 - 作者声明：全站每个生成页面页脚、首页显眼区域与 `README.md` 顶部显示精确文案「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；所有站点页面 `<head>` 包含 `<meta name="author" content="deepseek-v4.1-flash-1214">`；不修改 100 张 SVG 的视觉内容与元数据。
 

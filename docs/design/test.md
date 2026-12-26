@@ -2,15 +2,15 @@
 
 ## 验证层级
 
-1. **自动校验（100% 覆盖）**：`python scripts/validate.py` 检查全部交付物的强制项，任何一项失败即阻断提交/合并；增量修改可用 `--range NNN-MMM`（只检查指定编号区间）或 `--docs-only`（只检查研究文档）。全量验证同时检查 `site/` 生成物与 Markdown 源一致（调用 `scripts/build_site.py --check` 或等价逻辑）。
+1. **自动校验（100% 覆盖）**：`python scripts/validate.py` 检查全部交付物的强制项，任何一项失败即阻断提交/合并；增量修改可用 `--range NNN-MMM`（只检查指定编号区间）或 `--docs-only`（只检查研究文档）。全量验证同时检查 `site/` 生成物与 Markdown/索引/模板源一致（调用 `scripts/build_site.py --check` 或等价逻辑）。
 2. **独立复核（批量新增/修改时）**：
    - 2 个 `reviewer` 各负责 5 个风格，检查研究文档结构/事实表述/引用格式与 SVG 源码；每人工具调用上限 **25 次**、超时 20 分钟。站点页面交互与 SVG 渲染由主会话检查。
    - 1 个 `evidence-auditor` 抽 **2 个风格 × 2 条主张 = 4 条主张**，最多 8 次检索；核对【已核实】来源是否支持正文表述，输出 supported / contradicted / unclear。
    - 站点改造/批量模板改动时，另派 1 个 `reviewer` 只读复核站点生成脚本、校验脚本与生成页面（工具调用上限 25 次）。
 3. **主会话复核**：
    - 查看自动校验输出、构建检查与独立复核报告；失败项退回修复。
-   - 抽样打开 10 张 SVG 检查 1280×720 实际渲染与风格可辨度；抽查 10 篇文档阅读页的正文、目录与来源。
-   - 在真实浏览器中以 375px 与 1280px 检查首页、画廊、文档页无横向溢出、无遮挡、可键盘操作。
+   - 抽样打开 10 张 SVG 检查 1280×720 实际渲染与风格可辨度；抽查 10 篇文档阅读页的正文、目录、SVG 展示与来源。
+   - 在真实浏览器中以 375px 与 1280px 检查画廊首页、研究总览、文档页无横向溢出、无遮挡、可键盘操作。
 4. **站点验收**：见 `40-site-spec.md` 与 `30-gallery-spec.md` 的验收条目；主会话需验证 `file://` 离线打开与 GitHub Pages 线上地址。
 
 ## 自动校验项（`scripts/validate.py`）
@@ -19,8 +19,8 @@
 
 - `docs/research/00-overview.md` 存在，含 100 行索引表；索引中 100 个 `NNN-slug` 唯一、连续 `001–100`。
 - 每个风格对应：`docs/research/styles/NNN-slug.md` 与 `site/svg/NNN-slug.svg` 存在；`docs/research/styles/` 无多余未登记 Markdown；`site/svg/` 无多余未登记 SVG。
-- 顶部研究 Markdown：`docs/research/00-overview.md`、`10-research-method.md`、`20-reference-projects.md` 存在。
-- 站点文件：`site/index.html`、`site/gallery/index.html`、`site/css/site.css`、3 篇顶部研究 HTML、100 篇风格 HTML 均存在；无多余未登记的生成 HTML。
+- 顶部研究 Markdown：`docs/research/00-overview.md`、`10-research-method.md`、`20-reference-projects.md` 存在（后两篇为内部文档，不生成站点页面）。
+- 站点文件：`site/index.html`、`site/research/00-overview.html`、`site/css/site.css`、100 篇风格 HTML 均存在；共 102 个站点 HTML，无多余未登记页面；`site/gallery/`、`site/research/10-research-method.html`、`site/research/20-reference-projects.html` 不存在。
 - 公开页面与资产只位于 `site/`；`docs/ui/prototype/` 目录不存在；`docs/ui/DESIGN.md` 保留为视觉规范文档。
 - `references/art-styles/` 下 100 张原图存在（本地全量校验要求）；GitHub Actions 等 CI 环境（`GITHUB_ACTIONS=true`）因原图不入库而跳过原图存在性检查；两种环境都校验 `.gitignore` 忽略 `references/art-styles/`、`git check-ignore` 命中与 `git ls-files` 未跟踪任何原图。
 
@@ -41,18 +41,20 @@
 
 ### 站点页面与作者声明
 
-- 105 个站点 HTML（首页 1 + 画廊 1 + 研究文档 103）均含 `<html lang="zh-CN">`、`<title>`、`meta description`、`<meta name="author" content="deepseek-v4.1-flash-1214">` 与共享样式 `<link rel="stylesheet" href="...site.css">`（相对路径且目标存在）。
-- 所有页面页脚含「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；首页显眼区域同样包含该声明。
+- 102 个站点 HTML（画廊首页 1 + 研究总览 1 + 风格阅读页 100）均含 `<html lang="zh-CN">`、`<title>`、`meta description`、`<meta name="author" content="deepseek-v4.1-flash-1214">` 与共享样式 `<link rel="stylesheet" href="...site.css">`（相对路径且目标存在）。
+- 所有页面页脚含「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；`site/index.html` 显眼区域同样包含该声明。
+- 所有页面均不包含来源视频信息：不得出现 `参考视频来源`、`视频起始时间码`、`BV1iV1jzqEM5`、B站来源链接；页脚无视频来源段落。
+- 统一页头导航只有「画廊」（`index.html`）与「研究总览」（`research/00-overview.html`），无「首页」/「调研方法」/「外部参考」导航项；不存在指向 `gallery/index.html`、`10-research-method.html`、`20-reference-projects.html` 的站内链接。
 - 无外部资源引用：无外链 `<script src>`、外链 `<link href="http(s)://...">`、外链 `<img>`、`fetch(`、`@import`；正文中的外部 URL 仅作为文字或普通 `<a href>` 允许。
 - 所有站内 `href`/`src` 相对路径解析后指向存在文件；页面不引用不存在的 `.md` 文件。
-- 风格文档阅读页包含编号与中英文名、元信息、目录链接、上一篇/下一篇（边界不越界）、返回画廊、查看 SVG、返回研究总览；顶部研究文档阅读页包含目录与导航。
-- 首页包含入口链接（画廊、研究总览、调研方法、外部参考）与分类统计；不生成 `docs/design/` 页面。
+- 风格文档阅读页包含编号与中英文名、分类、来源数量元信息；不含“视频起始时间码”；元信息内含 SVG 链接，且下方含 `<figure class="doc-svg">` 渲染对应 `../../svg/NNN-slug.svg`（带链接与 `img`）；含目录链接、上一篇/下一篇（边界不越界）、返回画廊（`../../index.html`）、查看 SVG、返回研究总览（`../00-overview.html`）。
+- 研究总览页含分类统计与 100 行风格索引（链接到 `styles/NNN-slug.html` 与 `../../svg/NNN-slug.svg`），不包含 `视频`、视频原句/时间码列、来源转录说明或内部产物路径规则；不生成 `docs/design/` 页面。
 
 ### 画廊
 
-- 内联 JSON 含 100 条记录，字段为 `index`/`code`/`name_zh`/`name_en`/`slug`/`category`/`svg`/`doc`，与 `00-overview.md` 一致。
-- `svg` 路径为 `../svg/NNN-slug.svg`，`doc` 路径为 `../research/styles/NNN-slug.html`，均存在；不含 `preview`/`prototype` 字段。
-- 含搜索框、分类筛选、`aria-live` 计数；每张卡片只使用 SVG 缩略图与两个链接。
+- `site/index.html` 内联 JSON 含 100 条记录，字段为 `index`/`code`/`name_zh`/`name_en`/`slug`/`category`/`svg`/`doc`，与 `00-overview.md` 一致。
+- `svg` 路径为 `svg/NNN-slug.svg`，`doc` 路径为 `research/styles/NNN-slug.html`，均存在；不含 `preview`/`prototype` 字段。
+- 含搜索框、分类筛选、`aria-live` 计数；每张卡片只使用 SVG 缩略图与两个链接；无 `gallery-source` 或来源视频链接。
 
 ### 构建漂移
 
@@ -67,6 +69,6 @@
 ## 人工目视要点
 
 - SVG：主体是否完整、风格是否可辨、是否存在可见文字/栅格化痕迹/过小细节。
-- 站点页面：首页与文档页排版是否清晰、导航/目录/上下篇是否可达、移动端表格是否可横向滚动、作者声明是否可见。
+- 站点页面：画廊首页、研究总览、文档页排版是否清晰；导航仅画廊/研究总览；文档页 SVG 示例是否正常显示；目录/上下篇/移动端表格是否可用；作者声明是否可见；是否出现任何视频来源/时间码信息。
 - 画廊：卡片是否只展示 SVG 且缩略图无变形；搜索/分类/空态/键盘操作是否正常。
 - 文档：第 4、5 节是否真正对应本地原图与风格语法；第 11 节提示词是否具体可执行；第 12 节来源是否可信。

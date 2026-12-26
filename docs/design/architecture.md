@@ -2,7 +2,7 @@
 
 ## 架构概览
 
-纯静态研究网站：`docs/research/` 保存 Markdown 研究内容与风格索引；`site/svg/` 保存 100 张原创 SVG；`scripts/build_site.py` 在构建期用 `mistune` 把研究文档渲染为 HTML，并生成首页、画廊与 100 篇风格阅读页；生成结果提交到 `site/`，由 GitHub Actions 发布到 GitHub Pages。站点运行时无后端、无第三方依赖、无浏览器端 Markdown 渲染，读者可直接双击 `site/index.html` 离线浏览。
+纯静态研究网站：`docs/research/` 保存 Markdown 研究内容与风格索引；`site/svg/` 保存 100 张原创 SVG；`scripts/build_site.py` 在构建期把研究总览、画廊与 100 篇风格研究渲染/生成为 HTML，并输出到 `site/`；生成结果提交到 git，由 GitHub Actions 发布到 GitHub Pages。站点运行时无后端、无第三方依赖、无浏览器端 Markdown 渲染，读者可直接双击 `site/index.html` 离线浏览。
 
 ```text
 视频 + 本地参考原图（仅本地分析）
@@ -10,13 +10,13 @@
         ├── 风格索引 docs/research/00-overview.md
         │        │
         │        ├── 100 篇风格研究 docs/research/styles/NNN-slug.md
-        │        ├── 3 篇研究文档 docs/research/{00,10,20}-*.md
+        │        ├── 内部调研文档 docs/research/{10-research-method,20-reference-projects}.md（不发布）
         │        └── 100 张 SVG 示例 site/svg/NNN-slug.svg
         │
         ├── scripts/build_site.py ──▶ site/
-        │        ├── index.html
-        │        ├── gallery/index.html
-        │        ├── research/**/*.html
+        │        ├── index.html                 # 画廊首页
+        │        ├── research/00-overview.html  # 研究总览
+        │        ├── research/styles/*.html     # 100 篇风格阅读页
         │        └── css/site.css
         │
         ├── scripts/validate.py（全量校验）
@@ -45,16 +45,17 @@
 - 站点页面在 `file://` 下完整工作：不依赖 `fetch()`、ES Module、Service Worker；画廊搜索使用内联经典 `<script>`。
 - 所有站内链接与资源使用相对路径，兼容 GitHub Pages 项目子路径 `/learn-art-style/`。
 - 所有页面不引用外部 URL、图片、字体或脚本作为资源；外部链接只作普通 `<a href>`。
+- 站点的导航、页脚、画廊、研究总览与文档元信息不显示来源视频、视频时间码、视频原句列或来源视频链接；来源说明只保留在 `README.md`。
 - 参考原图只存在于本地 `references/art-styles/`，不进入 git、不进入产物。
 - 不复制第三方数据集/词条/提示词/图片；外部参考只借鉴结构与证据方法（详见 `docs/research/20-reference-projects.md`）。
 - `site/css/site.css` 是全局共享样式与 tokens 的唯一样式源；不引入 `heti`/`han.css` 整包。
 
 ## 产物与数据流
 
-1. **索引**：`docs/research/00-overview.md` 维护 100 行唯一清单；画廊内联数据与首页统计由该索引生成。
+1. **索引**：`docs/research/00-overview.md` 维护 100 行唯一清单；画廊内联数据与研究总览由该索引生成。
 2. **研究文档**：按 `10-style-doc-spec.md` 撰写；第 12 节来源与证据核验可被证据审计子代理抽查。
 3. **SVG**：按 `20-prototype-spec.md` 原创绘制，存放在 `site/svg/`。
-4. **构建站点**：`python scripts/build_site.py` 生成 `site/index.html`、`site/gallery/index.html` 与 `site/research/**/*.html`；`scripts/build_site.py --check` 检查生成物与源一致。
+4. **构建站点**：`python scripts/build_site.py` 生成 `site/index.html`（画廊首页）、`site/research/00-overview.html`（研究总览）与 `site/research/styles/*.html`（100 篇风格阅读页），共 102 页；`scripts/build_site.py --check` 检查生成物与源一致。
 5. **校验**：`python scripts/validate.py` 自动校验 + 独立复核抽样 + 主会话浏览器/离线复核。
 6. **发布**：推送 `main` 后 `.github/workflows/pages.yml` 运行构建检查与校验，上传 `site/` 并部署 GitHub Pages。
 
@@ -64,6 +65,7 @@
 - 公开页面与资产全部在 `site/` 下；研究源在 `docs/research/`；设计规范在 `docs/design/` 与 `docs/ui/DESIGN.md`。
 - 文件命名遵循 `NNN-slug`；不允许空格、中文或大写（固定文件名除外）。
 - 生成的 HTML 不手工修改；`site/css/site.css` 与 `site/svg/*.svg` 为手写资产。
+- 站点不生成 `site/gallery/`、调研方法页、外部参考页或独立着陆页。
 
 ## 外部参考采用情况
 

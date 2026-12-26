@@ -7,20 +7,23 @@
 
 ### Highlights
 
-- 新增可直接离线浏览的静态网站：站点首页、100 种风格画廊与 103 篇研究文档阅读页，并支持通过 GitHub Pages 在线发布。
+- 新增可直接离线浏览的静态网站：画廊首页、研究总览与 100 篇风格研究阅读页，并支持通过 GitHub Pages 在线发布。
 
 ### Added
 
-- 静态网站产物 `site/`：首页 `site/index.html`、画廊 `site/gallery/index.html`、3 篇顶部研究阅读页、100 篇风格研究阅读页与共享样式 `site/css/site.css`。
-- 全站作者声明：站点每个生成页面页脚、首页显眼区域与 `README.md` 顶部显示「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」，页面包含 `meta author`。
+- 静态网站产物 `site/`：画廊首页 `site/index.html`（同时作为站点入口）、研究总览 `site/research/00-overview.html`、100 篇风格研究阅读页 `site/research/styles/NNN-slug.html` 与共享样式 `site/css/site.css`。
+- 全站作者声明：站点每个生成页面页脚、画廊首页显眼区域与 `README.md` 顶部显示「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」，页面包含 `meta author`。
 - 站点生成脚本 `scripts/build_site.py`（支持 `--check` 防漂移）与 GitHub Actions Pages 发布工作流 `.github/workflows/pages.yml`。
-- 校验脚本 `scripts/validate.py` 新增站点页面结构、站内链接、作者声明、画廊数据、SVG 位置与构建漂移校验。
+- 校验脚本 `scripts/validate.py` 新增站点页面结构、站内链接、作者声明、无来源视频信息、画廊数据、SVG 位置与构建漂移校验。
 
 ### Changed
 
-- 汇总画廊迁移到 `site/gallery/index.html`，卡片改为仅展示 `site/svg/NNN-slug.svg` 缩略图并提供 SVG 与研究文档链接。
+- 站点结构精简为画廊首页与研究总览两个顶层页面，移除独立着陆页、调研方法页与外部参考页；调研方法与外部参考文档仅作仓库内部资料保留。
+- 汇总画廊直接作为站点首页 `site/index.html`，卡片仅展示 `site/svg/NNN-slug.svg` 缩略图并提供 SVG 与研究文档链接。
 - SVG 示例迁移到 `site/svg/NNN-slug.svg`，继续作为唯一视觉示例交付物。
-- `README.md`、`AGENTS.md` 与 `docs/research/` 顶部三篇文档同步当前产物路径与站点/构建说明。
+- 站点导航、页脚、画廊、研究总览与风格阅读页元信息不再展示来源视频、视频起始时间码、视频原句列或来源视频链接；来源说明仅保留在 `README.md`。
+- 风格研究阅读页元信息移除视频起始时间码，新增 SVG 示例链接并在元信息下方直接渲染对应 SVG 示例。
+- `README.md`、`AGENTS.md` 与 `docs/research/` 文档同步当前产物路径与站点/构建说明。
 - 校验脚本改为基于新站点结构与 SVG-only 规范，不再依赖 PIL/numpy。
 
 ### Removed

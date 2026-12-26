@@ -16,8 +16,8 @@ python -m pip install mistune==3.3.4 defusedxml==0.7.1
 
 ## 直接浏览
 
-- 站点首页：双击 `site/index.html`（或访问 GitHub Pages 地址）。
-- 汇总画廊：双击 `site/gallery/index.html`。
+- 站点首页/画廊：双击 `site/index.html`（或访问 GitHub Pages 地址）。
+- 研究总览：双击 `site/research/00-overview.html`。
 - 任一风格阅读页：双击 `site/research/styles/NNN-slug.html`。
 - 任一 SVG：双击 `site/svg/NNN-slug.svg`。
 - 研究内容源：`docs/research/styles/NNN-slug.md`（Markdown）；修改后需重新生成站点 HTML。
@@ -27,12 +27,13 @@ python -m pip install mistune==3.3.4 defusedxml==0.7.1
 ## 生成站点
 
 ```bash
-python scripts/build_site.py          # 从研究 Markdown 重新生成 site HTML
+python scripts/build_site.py          # 从研究索引与 Markdown 重新生成 site HTML
 python scripts/build_site.py --check  # 只检查现有 site HTML 是否与源一致，不写文件
 ```
 
-- 生成范围：`site/index.html`、`site/gallery/index.html`、`site/research/**/*.html`（3 篇总览/方法/参考 + 100 篇风格文档）。
-- 不要手工修改生成的 HTML；修改 `docs/research/**/*.md` 或构建模板后运行构建脚本。
+- 生成范围：`site/index.html`（画廊首页）、`site/research/00-overview.html`（研究总览）、`site/research/styles/NNN-slug.html` ×100，共 102 个 HTML。
+- 站点不生成 `site/gallery/`、调研方法页、外部参考页；`docs/research/10-research-method.md` 与 `20-reference-projects.md` 仅作仓库内部文档保留。
+- 不要手工修改生成的 HTML；修改索引、研究 Markdown 或构建模板后运行构建脚本。
 - `site/css/site.css` 与 `site/svg/*.svg` 是手写资产，不由构建脚本生成或覆盖。
 - 构建命令在缺少 `mistune` 时会失败；按上文安装依赖后重试。
 
@@ -44,12 +45,13 @@ python scripts/validate.py --range 001-010  # 只校验指定编号区间的产�
 python scripts/validate.py --docs-only      # 只校验研究文档
 ```
 
-- 全量校验包含：文件数量与命名、文档 12 节/字数/来源计数、SVG 结构/禁止项/大小、站点页面存在性与结构、站内链接、作者声明、画廊内联数据、构建物漂移、原图忽略状态。
+- 全量校验包含：文件数量与命名、文档 12 节/字数/来源计数、SVG 结构/禁止项/大小、站点页面存在性与结构、站内链接、作者声明、无来源视频信息、画廊内联数据、风格页 SVG 链接与渲染、构建物漂移、原图忽略状态。
 - 校验内容与人工复核要点见 `test.md`。
 
 ## 画廊与站点
 
-- 画廊 `site/gallery/index.html` 由构建脚本从索引生成，内联 100 条数据；新增或修改风格后，按 `30-gallery-spec.md` 与 `40-site-spec.md` 同步索引、SVG 与站点页面，并运行构建与全量校验。
+- 画廊即首页 `site/index.html`，由构建脚本从索引生成并内联 100 条数据；研究总览为 `site/research/00-overview.html`。
+- 新增或修改风格后，按 `30-gallery-spec.md` 与 `40-site-spec.md` 同步索引、SVG 与站点页面，并运行构建与全量校验。
 - 站点规范见 `40-site-spec.md`；共享样式见 `site/css/site.css` 与 `docs/ui/DESIGN.md`。
 
 ## GitHub Pages 发布
