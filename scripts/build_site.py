@@ -269,6 +269,24 @@ def strip_video_timecode_info(markdown_text):
     return text
 
 
+def neutralize_video_attributions(markdown_text):
+    replacements = (
+        ("视频原句", "提示语"),
+        ("视频句", "提示语"),
+        ("视频说法", "提示语说法"),
+        ("视频说", "提示语"),
+        ("视频以", "提示语以"),
+        ("视频为便于识别", "索引提示为便于识别"),
+        ("视频主持形象", "额外动漫角色"),
+        ("视频索引", "索引"),
+        ("原句", "提示语"),
+    )
+    text = markdown_text
+    for old, new in replacements:
+        text = text.replace(old, new)
+    return text
+
+
 def md_cell(value):
     return str(value).replace("\\", "\\\\").replace("|", "\\|").replace("\n", " ")
 
@@ -559,7 +577,9 @@ def render_style_doc(root, rows, position):
         "verified_sources_count": fm["verified_sources_count"],
     }
     body_html, headings = render_markdown(
-        strip_video_timecode_info(strip_leading_h1(body))
+        neutralize_video_attributions(
+            strip_video_timecode_info(strip_leading_h1(body))
+        )
     )
     toc_html = render_toc(headings, include_h3=True)
     prev_row = rows[position - 1] if position > 0 else None
