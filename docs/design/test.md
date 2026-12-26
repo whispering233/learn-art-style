@@ -22,7 +22,7 @@
 - 顶部研究 Markdown：`docs/research/00-overview.md`、`10-research-method.md`、`20-reference-projects.md` 存在。
 - 站点文件：`site/index.html`、`site/gallery/index.html`、`site/css/site.css`、3 篇顶部研究 HTML、100 篇风格 HTML 均存在；无多余未登记的生成 HTML。
 - 公开页面与资产只位于 `site/`；`docs/ui/prototype/` 目录不存在；`docs/ui/DESIGN.md` 保留为视觉规范文档。
-- `references/art-styles/` 下 100 张原图存在（本地），且 `git check-ignore` 命中、`git ls-files` 未跟踪任何原图。
+- `references/art-styles/` 下 100 张原图存在（本地全量校验要求）；GitHub Actions 等 CI 环境（`GITHUB_ACTIONS=true`）因原图不入库而跳过原图存在性检查；两种环境都校验 `.gitignore` 忽略 `references/art-styles/`、`git check-ignore` 命中与 `git ls-files` 未跟踪任何原图。
 
 ### 研究文档
 

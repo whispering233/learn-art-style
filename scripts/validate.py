@@ -856,9 +856,11 @@ def check_reference_images(root, full):
         if "references/art-styles/" not in lines:
             errors.append(".gitignore 未忽略 references/art-styles/")
     ref_dir = os.path.join(root, "references", "art-styles")
+    github_actions = os.environ.get("GITHUB_ACTIONS", "").strip().lower() in ("true", "1")
     if full:
         if not os.path.isdir(ref_dir):
-            errors.append("缺少本地参考原图目录 references/art-styles/")
+            if not github_actions:
+                errors.append("缺少本地参考原图目录 references/art-styles/")
         else:
             expected = [f"{i:03d}.webp" for i in range(1, 101)]
             actual = sorted(
