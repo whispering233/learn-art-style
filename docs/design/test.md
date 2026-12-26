@@ -48,7 +48,7 @@
 - 无外部资源引用：无外链 `<script src>`、外链 `<link href="http(s)://...">`、外链 `<img>`、`fetch(`、`@import`；正文中的外部 URL 仅作为文字或普通 `<a href>` 允许。
 - 所有站内 `href`/`src` 相对路径解析后指向存在文件；页面不引用不存在的 `.md` 文件。
 - 风格文档阅读页包含编号与中英文名、分类、来源数量元信息；不含“视频起始时间码”；元信息内含 SVG 链接，且下方含 `<figure class="doc-svg">` 渲染对应 `../../svg/NNN-slug.svg`（带链接与 `img`）；含目录链接、上一篇/下一篇（边界不越界）、返回画廊（`../../index.html`）、查看 SVG、返回研究总览（`../00-overview.html`）。
-- 研究总览页含分类统计与 100 行风格索引（链接到 `styles/NNN-slug.html` 与 `../../svg/NNN-slug.svg`），不包含 `视频`、视频原句/时间码列、来源转录说明或内部产物路径规则；不生成 `docs/design/` 页面。
+- 研究总览页含分类统计与 100 行风格索引（链接到 `styles/NNN-slug.html` 与 `../svg/NNN-slug.svg`），不包含 `视频`、视频原句/时间码列、来源转录说明或内部产物路径规则；不生成 `docs/design/` 页面。
 
 ### 画廊
 
