@@ -43,7 +43,7 @@
 
 - 102 个站点 HTML（画廊首页 1 + 研究总览 1 + 风格阅读页 100）均含 `<html lang="zh-CN">`、`<title>`、`meta description`、`<meta name="author" content="deepseek-v4.1-flash-1214">` 与共享样式 `<link rel="stylesheet" href="...site.css">`（相对路径且目标存在）。
 - 所有页面页脚含「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；`site/index.html` 显眼区域同样包含该声明。
-- 所有页面均不包含来源视频信息：不得出现 `参考视频来源`、`视频起始时间码`、`BV1iV1jzqEM5`、B站来源链接；页脚无视频来源段落。
+- 所有页面均不包含来源视频信息：不得出现 `参考视频来源`、`视频起始时间码`、`视频时间码`、`视频原句`、`视频句`、`视频说`、`视频主持形象`、`BV1iV1jzqEM5`、B站来源链接；页脚无视频来源段落。研究正文中关于视频媒介本身的一般讨论（如视频艺术、短视频）允许保留。
 - 统一页头导航只有「画廊」（`index.html`）与「研究总览」（`research/00-overview.html`），无「首页」/「调研方法」/「外部参考」导航项；不存在指向 `gallery/index.html`、`10-research-method.html`、`20-reference-projects.html` 的站内链接。
 - 无外部资源引用：无外链 `<script src>`、外链 `<link href="http(s)://...">`、外链 `<img>`、`fetch(`、`@import`；正文中的外部 URL 仅作为文字或普通 `<a href>` 允许。
 - 所有站内 `href`/`src` 相对路径解析后指向存在文件；页面不引用不存在的 `.md` 文件。
