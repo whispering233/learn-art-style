@@ -5,8 +5,6 @@ name_zh: 哈莱姆文艺复兴·绘画
 name_en: Harlem Renaissance painting
 slug: harlem-renaissance-painting
 category: 绘画与纯艺术
-video_timecode: "05:36"
-reference_image: references/art-styles/098.webp
 sources_count: 15
 authoritative_sources_count: 15
 verified_sources_count: 15
@@ -16,7 +14,7 @@ verified_sources_count: 15
 
 哈莱姆文艺复兴·绘画（Harlem Renaissance painting），又称新黑人运动（New Negro Movement）绘画，编号 098，属绘画与纯艺术，盛于约 1919 年至 1930 年代末，中心为纽约哈莱姆，并波及芝加哥南区等黑人城市社区。一句话定义：以黑人的历史、劳动、音乐与社区生活为正题，用剪影、平涂色带、同心光环与几何切面把集体经验组织成现代主义图像。[1][2][13]
 
-视频原句「剪影、同心光环和叠层组织一段集体叙事」指向运动中最具辨识度的一端——Aaron Douglas 的壁画与插画：深色剪影沿分层色带与同心弧环排开，把奴役、重建与北迁编成可读的历史序列。[3][4][12] 这句只是入口，同期绘画还包括写实肖像、夜生活场景与粗笔油画。[9][11]
+索引提示语「剪影、同心光环和叠层组织一段集体叙事」指向运动中最具辨识度的一端——Aaron Douglas 的壁画与插画：深色剪影沿分层色带与同心弧环排开，把奴役、重建与北迁编成可读的历史序列。[3][4][12] 这句只是入口，同期绘画还包括写实肖像、夜生活场景与粗笔油画。[9][11]
 
 ## 2. 历史脉络与时代语境
 
@@ -53,13 +51,15 @@ verified_sources_count: 15
 | 细节密度 | 低到中等；五官常简化为侧脸与鼻梁，道具只保留少数可读符号，避免细碎写实。 |
 | 母题与符号 | 剪影人群、乐器、舞者、课本、镣铐、棉田、轮船、摩天楼与教堂，循环指向迁徙、劳动与解放。 |
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-观察对象为本地 `references/art-styles/098.webp`，仅作本地分析，不入库、不嵌入任何产物。画面为横幅室内群像，紫金配色：左前方一位白发、带角与繁复发饰的少女托腮读书；中景是萨克斯、小号、低音提琴与鼓组成的乐队，以及成对起舞的男女和低头阅读的人；背景排列同心金色弧环，右上方有高楼剪影与落日圆形；前景置台灯、花瓶与书堆，表面带厚涂质感。
+随包交付的 SVG 示例为深紫底横幅群像，以中央巨大的同心金色光环为视觉锚点。
 
-- 符合之处：人物与乐器以深色剪影压在亮环上，对应「剪影」；同心弧环充当光环与声波，对应「同心光环」；前景台灯与读者、中景乐手与舞者、背景弧环与城市分三层，把阅读、演奏、舞蹈并置成一段社群生活，对应「叠层」与「集体叙事」；紫金限色与几何化色面也贴合道格拉斯式语汇。[3][4][12]
-- 偏离或简化：主角是日系动漫式尖下巴、大眼与角状头饰的幻想角色，比例与五官精度远高于 1920–30 年代作品；蕾丝、珠饰与密集纹样更接近装饰插画，且缺少该运动常见的奴役、迁徙与劳动等历史重量。
-- AI 生成痕迹：小号手手指与号管接合含糊，弦乐器数量与持法不稳；舞者手臂交叠处结构不清；台灯结构左右不对称、灯罩与立柱错位；书本页数与握书手部粘连；背景高楼与弧环边缘融成一片。这些是生成噪声，不可当作风格特征。
+- **符合特征一（剪影）**：读书人、小号手、舞者与提灯者四组深色剪影立在色带上方，底部另有十五个深色人群剪影；人物拉长、侧脸化，五官与衣纹几乎全删，只靠姿态与少量金色饰线辨认身份。
+- **符合特征二（同心光环）**：光环由十层深浅相间的金色圆环与放射线组成，既是光源也像声波；主人物与底部人群的暗剪影压在亮环上，不以自然光塑形。
+- **符合特征三（叠层叙事）**：底部横向起伏色带、左侧阶梯状田垄与右侧几何城市分列三区，读书、演奏、舞蹈与提灯并置成一段社群生活，紫、靛、赭金与黑构成限色体系，人物与光环为平涂色块、背景取同色系渐变，直接对应索引提示语「剪影、同心光环和叠层组织一段集体叙事」。
+- **偏离或简化**：构图居中对称取景，光环几乎成为徽章，人物被规整排成一列且缺少场景互动；没有道格拉斯式的立体主义切面与历史场面，也没有劳伦斯式编号与短图注的系列读序。
+- **不应作为必要特征**：铺满全幅的细点底纹、城市窗格与底部四盏发光灯点只是点缀，不是风格必要特征。
 
 ## 6. 技法、媒介与制作流程
 
@@ -144,9 +144,9 @@ English: Silhouetted figures in violet and ochre stand before concentric halos, 
 
 **详细正向提示词**：Original modernist mural-inspired illustration in a limited palette of indigo, violet, ochre gold, black and warm cream: a horizontal frieze composition of silhouetted African American musicians, dancers, readers and laborers arranged along three stacked registers. A large concentric ring of light radiates behind the central figures like sound made visible, while flat geometric bands suggest fields, pavement and city skyline. Figures are elongated and simplified, shown in profile with minimal facial detail, edges clean and matte, surface recalling gouache or oil on canvas with subtle paper grain. Light is symbolic rather than naturalistic, warm gold against deep violet. The mood is dignified, hopeful and collective, recalling 1930s Harlem Renaissance narrative painting. No anime faces, no photorealistic shading.
 
-**负向提示词**：anime face, big glossy eyes, horned fantasy character, smooth gradient, photorealistic shading, lens flare, ornate lace, dense rococo ornament, 3D render, watermark, text, jittery hands, extra limbs
+**负向提示词**：anime face, big glossy eyes, smooth gradient, photorealistic shading, lens flare, ornate lace, dense rococo ornament, 3D render, watermark, text, jittery hands, extra limbs
 
-**依据声明**：以上提示词由本次调研归纳的视觉语法模板化整理而成，用于复现风格语言，不是从参考原图反推的原 prompt。
+**依据声明**：以上提示词由本次调研归纳的视觉语法模板化整理而成，用于复现风格语言，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
@@ -168,6 +168,6 @@ English: Silhouetted figures in violet and ochre stand before concentric halos, 
 
 ### 矛盾与缺口
 - 年代口径：海登《The Janitor Who Paints》在 Luce Center 标签记为约 1930 年，馆藏清册作约 1937 年、1940 年后重绘，本文并列两说。[11]
-- 范围口径：视频原句以剪影、同心光环与叠层概括该运动，实际更像 Aaron Douglas 一系的视觉语法；莫特利等芝加哥画家更偏表现性厚涂，本文在正文中分列。[9]
+- 范围口径：索引提示语以剪影、同心光环与叠层概括该运动，实际更像 Aaron Douglas 一系的视觉语法；莫特利等芝加哥画家更偏表现性厚涂，本文在正文中分列。[9]
 - 核验限制：本轮 nga.gov、metmuseum.org、moma.org、artic.edu、britannica.com 直接抓取返回 403，相关内容以检索服务返回的页面摘录核对，americanart.si.edu、phillipscollection.org 则直接读取全文。
-- 参考原图属 AI 生成的风格示意，幻想角色与生成瑕疵不作为史实或风格证据；第 11 节提示词为模板化整理。
+- 视觉示例为原创 SVG 示意，非历史作品，不作为史实证据；第 11 节提示词为模板化整理。

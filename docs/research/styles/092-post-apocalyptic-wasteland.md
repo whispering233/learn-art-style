@@ -5,8 +5,6 @@ name_zh: 后末日废土
 name_en: Post-apocalyptic wasteland
 slug: post-apocalyptic-wasteland
 category: 网络美学与亚文化
-video_timecode: "05:18"
-reference_image: references/art-styles/092.webp
 sources_count: 8
 authoritative_sources_count: 7
 verified_sources_count: 7
@@ -14,7 +12,7 @@ verified_sources_count: 7
 
 ## 1. 概览与定位
 
-**编号 092｜后末日废土（Post-apocalyptic wasteland）**。别名：废土风；中文网络语境也常称“废土朋克”（Wasteland Punk，词源未核实）。类别：网络美学与亚文化。地域与年代：叙事源头在 19 世纪末英语文学，视觉符号由 1979 年起的电影固定，2010 年后经游戏、时装与节庆扩散为亚文化。一句话定义：它描绘文明崩塌之后的干旱荒原，以及幸存者靠捡拾、拆解、缝补维持生存的一切物件；画面不展示灾难发生的那一刻，只展示灾难之后怎样继续过日子。视频原句「看衣物和设备的补丁，就能看出生活物资的稀缺。」点出它的叙事核心：补丁是可读的证据，布料的来源、针脚的方向与磨损的位置都在说明——这些东西本应换新，却被缝了又缝 [6]。
+**编号 092｜后末日废土（Post-apocalyptic wasteland）**。别名：废土风；中文网络语境也常称“废土朋克”（Wasteland Punk，词源未核实）。类别：网络美学与亚文化。地域与年代：叙事源头在 19 世纪末英语文学，视觉符号由 1979 年起的电影固定，2010 年后经游戏、时装与节庆扩散为亚文化。一句话定义：它描绘文明崩塌之后的干旱荒原，以及幸存者靠捡拾、拆解、缝补维持生存的一切物件；画面不展示灾难发生的那一刻，只展示灾难之后怎样继续过日子。索引提示语「看衣物和设备的补丁，就能看出生活物资的稀缺。」点出它的叙事核心：补丁是可读的证据，布料的来源、针脚的方向与磨损的位置都在说明——这些东西本应换新，却被缝了又缝 [6]。
 
 ## 2. 历史脉络与时代语境
 
@@ -46,17 +44,16 @@ verified_sources_count: 7
 | 细节密度 | 中高密度但有序：每件道具都有被使用的理由；重复母题是补丁、绳索、油桶、水容器与旧工具。 |
 | 母题与符号 | 水与储水容器（水即生命）、破败基础设施、改装或拼凑的载具、护目镜与面罩、褪色路牌、成堆的旧世界消费品。 |
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地参考图 `092.webp` 是横幅画面：一名蓝色长发的动漫少女蹲在沙地棚下，把变形金属罐里的水倒进一只大玻璃瓶。
+随包交付的 SVG 示例以低视平线横幅构图呈现干旱荒原上的拾荒营地，可核对以下要点。
 
-**符合特征之处**：① 头顶遮阳篷由多块帆布、编织布与塑料布手工拼缝，破口与线头清晰；② 左侧木箱、碎裂圆镜、旧提灯、搪瓷杯、白色塑料油桶与金属盆组成“被反复使用的旧物”群；③ 背景为龟裂泥地、远山与一座巨大的混凝土大坝，基础设施废墟与荒漠同框；④ 中景两辆驮着行李与油桶的自行车；⑤ 色彩为低饱和沙黄与赭石，逆光加尘霾，整体偏暖。
-
-**偏离或简化之处**：人物的女仆风花边裙与白围裙大体完整洁净，缺少典型废土的粗糙补丁、皮带改装与护具，气质偏安静日常，把暴力与匮乏柔化了。
-
-**AI 生成痕迹（不可当风格特征）**：角色身后冒出一条蓝色鱼尾状附肢；双手与金属罐的握持结构含混，水流从罐底外侧溢出；自行车车架与货架的连接关系不清。
-
-**与视频原句的对应**：拼缝遮阳篷与旧罐、旧桶正是“物资稀缺”的可读证据，画面把“补丁”从衣物扩展到居所与容器，与第 1 节修补逻辑一致。参考原图仅作本地分析，不入库、不在产物中引用。
+- **符合特征一（修补与物资）**：上方遮阳篷由四块不同色帆布拼缝，接缝与补丁清晰；营地旁摆着木箱、油桶与储水容器，棚下挂着提灯；自行车驮着行李与油桶，人物外衣也缝有异色补丁，手中提着水桶走向营地。这些都把“稀缺与缝补”变成可读证据。
+- **符合特征二（荒原与废墟）**：地平线压在画面上部约三分之一，龟裂地纹铺满前景，远处坍塌高架桥只剩断跨、残柱与外露钢筋，尘霾压低远景对比，太阳低悬于左上方。
+- **符合特征三（褪色暖灰与光位）**：沙黄、赭石、铁锈红与灰橄榄构成低饱和色板；低角度逆光给出短硬影，悬挂提灯是暖灰中唯一近点暖光。
+- **偏离或简化**：荒原显得空旷整洁，缺少成堆垃圾、废弃车辆和密集风化物；拾荒者仅为背影剪影，冲突与匮乏被处理得安静而温和。
+- **不应作为必要特征**：太阳柔光晕、飘散尘粒与前景零散旧轮胎属氛围点缀，不是废土风格的必要元素。
+- **与索引提示语的对应**：拼布篷顶、旧桶旧罐与衣物补丁共同说明生活物资稀缺，正对应索引提示语“看衣物和设备的补丁，就能看出生活物资的稀缺”。
 
 ## 6. 技法、媒介与制作流程
 
@@ -86,7 +83,7 @@ verified_sources_count: 7
 
 ## 9. 常见误区与识别要点
 
-**误区**：① 把废土当成“灰尘滤镜”，错在没有物资因果——每处破损都应解释为何没换新；② 把蘑菇云、骷髅与辐射标志当风格，错在只画灾难事件，而废土画的是事件之后的日常；③ 认为人物越凶悍越像，其实识别度来自收纳、计量与修补等生存细节；④ 把《Fallout》的 1950 年代复古未来当成全部，那只是分支；⑤ 把参考图里的动漫少女与鱼尾当作风格要素，那是风格混搭加生成伪影。
+**误区**：① 把废土当成“灰尘滤镜”，错在没有物资因果——每处破损都应解释为何没换新；② 把蘑菇云、骷髅与辐射标志当风格，错在只画灾难事件，而废土画的是事件之后的日常；③ 认为人物越凶悍越像，其实识别度来自收纳、计量与修补等生存细节；④ 把《Fallout》的 1950 年代复古未来当成全部，那只是分支；⑤ 把奇幻角色与动物附肢等混搭元素当作废土要素，那是风格混搭而非废土本身。
 
 **识别要点**：修补材料能说出出处（帆布、军袋、轮胎橡胶）；水与水容器占据视觉焦点；地面有龟裂或盐碱；远景至少一处大型基础设施废墟；主色为褪色暖灰且高光泛白；载具或工具经过拼装改装。
 
@@ -103,19 +100,19 @@ verified_sources_count: 7
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
 | 主体与母题 | 拾荒者、拼补衣物、改装载具、储水容器、旧世界遗物 | wasteland scavenger, patched clothing, scavenged gear, patched canvas shelter, jerrycans, salvaged bicycle, improvised water filter |
-| 构图与空间 | 低视平线、前景杂物、中景人物、远景大型废墟、空气透视 | low horizon, foreground clutter, midground figure, distant ruined dam, wide empty expanse, atmospheric haze |
+| 构图与空间 | 低视平线、前景杂物、中景人物、远景大型废墟、空气透视 | low horizon, foreground clutter, midground figure, distant collapsed viaduct, wide empty expanse, atmospheric haze |
 | 媒介、笔触与材质 | 写实概念设计或厚涂；帆布麻袋、皮革裂纹、锈蚀金属、龟裂土地、缝线 | painterly concept art, weathered canvas, frayed rope, cracked leather, rusted metal, scuffed plastic barrels, cracked earth, visible stitching |
 | 色彩与光影 | 低饱和暖灰、沙黄赭石铁锈、低角度逆光、提灯暖点、尘霾散射 | desaturated warm grey palette, ochre and rust tones, low backlight, hard short shadows, lantern glow, dusty diffusion |
 | 氛围与情绪 | 贫乏却有条理、沉默、坚忍、节制的希望 | austere, quiet endurance, resourceful, subdued hope, dusty stillness |
-| 负向词与避开项 | 洁净城市、霓虹赛博、茂盛绿植、全新无磨损表面、多余附肢、文字水印 | clean city, neon cyberpunk, lush greenery, pristine surfaces, glossy new plastic, extra limbs, fish tail, text, watermark |
+| 负向词与避开项 | 洁净城市、霓虹赛博、茂盛绿植、全新无磨损表面、畸形肢体、文字水印 | clean city, neon cyberpunk, lush greenery, pristine surfaces, glossy new plastic, deformed limbs, text, watermark |
 
-**简洁正向提示词**：低角度逆光的干旱荒原上，穿拼补衣物的拾荒者正把旧金属罐里的水倒进玻璃瓶，头顶是手工缝合的帆布遮篷，远处废弃的大坝退入尘霾，褪色暖灰调。English: A wasteland scavenger in patched clothing pours water from a battered tin into a glass jar under a stitched canvas awning, an abandoned concrete dam fading into dust haze, low backlight, desaturated ochre palette.
+**简洁正向提示词**：低角度逆光的干旱荒原上，身穿拼补衣物的拾荒者提着旧水桶走向营地，头顶是手工缝合的帆布遮篷，远处坍塌的高架桥退入尘霾，褪色暖灰调。English: A wasteland scavenger in patched clothing carries a worn bucket toward a camp under a stitched canvas awning, a collapsed concrete viaduct fading into dust haze, low backlight, desaturated ochre palette.
 
-**详细正向提示词**：English: A post-apocalyptic wasteland scene at late afternoon: a resourceful scavenger in hand-patched clothing crouches beside a salvaged camp, pouring scarce water from a dented metal can into a large glass jar, surrounded by jerrycans, an enamel mug, a cracked round mirror, a hanging kerosene lantern and wooden crates. Above, a patchwork canvas awning sewn from mismatched scraps cuts across the sky. A loaded bicycle with bedrolls and fuel cans rests nearby. Cracked dry earth stretches toward a colossal ruined concrete dam half dissolved in dust haze. Low warm backlight, hard short shadows, faded ochre, rust and grey-olive palette, quiet, austere, patiently enduring mood.
+**详细正向提示词**：English: A post-apocalyptic wasteland scene at late afternoon: a resourceful scavenger in hand-patched clothing carries a battered water bucket toward a salvaged camp, surrounded by jerrycans, wooden crates and a hanging kerosene lantern. Above, a patchwork canvas awning sewn from mismatched scraps cuts across the sky. A loaded bicycle with bedrolls and fuel cans rests nearby. Cracked dry earth stretches toward a colossal collapsed concrete viaduct half dissolved in dust haze. Low warm backlight, hard short shadows, faded ochre, rust and grey-olive palette, quiet, austere, patiently enduring mood.
 
-**负向提示词**：English: clean pristine surfaces, neon cyberpunk city, lush green vegetation, bright saturated colors, glamorous fashion pose, extra limbs, animal tail, merged fingers, text, watermark, logo.
+**负向提示词**：English: clean pristine surfaces, neon cyberpunk city, lush green vegetation, bright saturated colors, glamorous fashion pose, deformed hands, text, watermark, logo.
 
-**依据声明**：本组提示词由本次调研归纳的视觉语法（修补逻辑、物资母题、褪色暖调、低角度逆光）模板化整理并中英对照，不是从参考原图反推的原提示词。
+**依据声明**：本组提示词由本次调研归纳的视觉语法（修补逻辑、物资母题、褪色暖调、低角度逆光）模板化整理并中英对照，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 

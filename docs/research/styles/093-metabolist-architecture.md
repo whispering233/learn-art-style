@@ -5,8 +5,6 @@ name_zh: 日本新陈代谢派建筑
 name_en: Metabolist architecture
 slug: metabolist-architecture
 category: 建筑、工业与空间设计
-video_timecode: "05:20"
-reference_image: references/art-styles/093.webp
 sources_count: 11
 authoritative_sources_count: 9
 verified_sources_count: 8
@@ -14,7 +12,7 @@ verified_sources_count: 8
 
 ## 1. 概览与定位
 
-093 日本新陈代谢派建筑（Metabolist architecture），日文メタボリズム或新陳代謝，是 1960 年前后在战后日本形成的建筑与城市思潮及同名团体。索引把它归入“建筑、工业与空间设计”；其产出为建筑、城市规划、展览装置与宣言文本，并非绘画流派。一句话定义：建筑由长期使用的核心骨架与可更换单元组成，像有机体一样随时间生长与更新[4][6]。视频原句“可更换的舱体挂在长期使用的结构核心上”点出其最著名图式——中银胶囊塔的“核心＋舱体”层级[1][6]；但该概括不含海上城市、塔状城市等未建成提案[4][7]。
+093 日本新陈代谢派建筑（Metabolist architecture），日文メタボリズム或新陳代謝，是 1960 年前后在战后日本形成的建筑与城市思潮及同名团体。索引把它归入“建筑、工业与空间设计”；其产出为建筑、城市规划、展览装置与宣言文本，并非绘画流派。一句话定义：建筑由长期使用的核心骨架与可更换单元组成，像有机体一样随时间生长与更新[4][6]。索引提示语“可更换的舱体挂在长期使用的结构核心上”点出其最著名图式——中银胶囊塔的“核心＋舱体”层级[1][6]；但该概括不含海上城市、塔状城市等未建成提案[4][7]。
 
 ## 2. 历史脉络与时代语境
 
@@ -46,15 +44,15 @@ verified_sources_count: 8
 - **细节密度**：核心与节点密集，集中楼梯、管线与支架；舱体简洁标准，形成“复杂骨架＋简单单元”的对比[6]。
 - **母题与符号**：核心与舱体、可拆卸接头、螺旋生长的塔体、海上平台；后期黑川转向“共生”等柔性词[6][8]。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地 `references/art-styles/093.webp` 为 AI 生成的 16:9 动漫风示意图，仅作本地观察、不入库，人物与配色不可当作规范。左侧紫发猫耳少女坐在起居角落；浅灰混凝土弧形窗洞框出外部：竖向玻璃核心、外挂楼梯与平台、白色圆角舱体由支架和销钉固定，圆窗透暖光；远处是蓝天、楼群与红白铁塔。
+随包交付的 SVG 示例以浅灰网格纸面为底，把三座清水混凝土核心塔从左到右按高度排列，像一组生长阶段的对照图。
 
-符合之处有三：核心与楼梯、平台承担长期使用，舱体像插件外挂，层级对应原句与中银做法[1][6]；混凝土带模板缝与圆孔，支架螺栓外露，材料诚实[6][8]；舱体不规则累积、平台带绿化，暗示生长中的城市，远景地标提示东京语境[4]。
-
-偏离与简化：真实中银舱体是约 10 平方米的钢盒，密附两座核心筒，窗很小；图中舱体更像带大圆窗的小客厅，体量宽松、楼层关系简化。动漫人物占半幅画面，粉紫柔光近二次元插画，而非原运动的黑白轴测图、模型照片与冷灰混凝土[3][4]。
-
-AI 痕迹与不可当风格特征：部分支架落在楼梯或窗框上，荷载路径断开；重复舱体的圆窗与边梁近乎镜像；楼梯与平台交会缺收头；人物发饰与衣袖星纹融合。这些属生成瑕疵，不可写成风格特征。原句对应直接：画面是“长期核心＋外挂可换舱体”的直译，只是把工程悬挂换成了规整插接。
+- **符合特征一（核心与可换单元）**：左、中、右三塔的竖向混凝土核心逐级增高，带圆舷窗的圆角白盒舱体依次为二、四、七只，另有二、一、零处虚线标出的预留空接口，均托在带螺栓的挑梁上；清楚形成“长期核心＋可换单元”两级，直接对应索引提示语“可更换的舱体挂在长期使用的结构核心上”。
+- **符合特征二（材料与构造）**：塔面以水平分缝线与成排小圆孔表现清水混凝土与连接件，暖光竖向服务井与少数暖光窗点出使用痕迹，灰白混凝土配冷灰钢构，保持克制的工程感。
+- **符合特征三（生长序列）**：三塔高度、舱体数量与挂载位置自左向右递增，并立在同一地面基线上，暗示可增建与替换的时间过程。
+- **偏离或简化**：整幅采用整齐的图解式立面与浅色网格底，比真实工程照片更洁净明亮；舱体多为统一样式的规整盒体，缺少现场密集附着、烈日阴影与模板风化细节。
+- **不应作为必要特征**：纸面方格、淡色日轮、前景花箱与天际线剪影只是版式装饰，不是风格必要特征。
 
 ## 6. 技法、媒介与制作流程
 
@@ -101,7 +99,7 @@ AI 痕迹与不可当风格特征：部分支架落在楼梯或窗框上，荷�
 | 媒介、笔触与材质 | 清水混凝土模板缝与拉杆孔、钢与预制板；轴测线稿、模型照片或写实渲染 | fair-faced concrete, formwork seams, tie holes, exposed steel, prefabricated panels, axonometric drawing, model photograph |
 | 色彩与光影 | 灰白与冷灰为主，少量暖窗光，晴朗漫射光，悬挑硬影 | off-white and cool gray palette, warm lit windows, daylight, hard cast shadows, restrained saturation |
 | 氛围与情绪 | 理性、乐观、工程感，永久骨架与临时居所并存，略冷峻 | rational, optimistic, techno-utopian, structural honesty, growth over time, slightly austere |
-| 负向词与避开项 | 动漫人物、粉紫柔光、梦幻光斑、繁复装饰、对称正立面、无荷载的悬浮舱体 | anime girl, pastel glow, bokeh, ornate decoration, symmetrical facade, floating capsules, disconnected brackets |
+| 负向词与避开项 | 动漫人物、柔光滤镜、梦幻光斑、繁复装饰、对称正立面、无荷载的悬浮舱体 | anime girl, soft glow filter, bokeh, ornate decoration, symmetrical facade, floating capsules, disconnected brackets |
 
 **简洁正向提示词**
 
@@ -113,11 +111,11 @@ English: A Metabolist megastructure in clear daylight: a vertical service core o
 
 **负向提示词**
 
-English: anime girl, cat ears, pastel pink glow, bokeh, ornate baroque decoration, symmetrical facade, floating capsules, disconnected brackets, weightless parts, random sci-fi greebles, cluttered limbs, fantasy magic, painterly watercolor wash, no visible structure.
+English: anime girl, soft glow filter, bokeh, ornate baroque decoration, symmetrical facade, floating capsules, disconnected brackets, weightless parts, random sci-fi greebles, painterly watercolor wash, no visible structure.
 
 **依据声明**
 
-本提示词依据本次调研的代谢派视觉语法模板化整理，不是从参考原图反推的原 prompt；原图中的人物与柔光配色不作依据（研究整理）。
+本提示词依据本次调研的代谢派视觉语法模板化整理，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
@@ -137,4 +135,4 @@ English: anime girl, cat ears, pastel pink glow, bokeh, ornate baroque decoratio
 
 更换周期口径不一：MoMA 新闻稿写“每 25 至 35 年”更换一次[1]，AIJ 文章与 MOT TIMES 则写 25 年[6][8]。舱体尺寸也有出入：MOT TIMES 记 2.68×4.18 米[8]，MoMA 与英文报道多概称约 2.5×4 米、约 10 平方米[1][11]。成员边界属定义差异而非事实冲突：森美术馆页面以黑川、菊竹、槙及丹下影响叙述，未列川添登与设计师[4]；东文研与 AIJ 列出川添登、大高正人、粟津洁、荣久庵宪司与浅田孝[5][6]；矶崎新常被视为成员，但 AIJ 指出他与技术乐观保持距离[6]。此外，“2022 年 4 至 10 月拆解、23 个舱体获救”来自 MoMA 馆藏页与 Guardian 的检索片段，原页 403 或抓取失败，故正文只采用已核实的 14 个修复舱体与 2022 年拆解[1]。
 
-未核实项：来源 [9][10][11] 直接访问失败，仅据检索片段；正文提及的黑川纪章 1967 年回应 Archigram 一文也只见于检索片段，未作为核心论据。语言局限：已核实来源以英文机构页与日文网页为主，未查阅《METABOLISM/1960》原书或日文一手档案；参考图为 AI 生成的单张 16:9 图像，只能用于观察风格如何被图像化，不能反证史实，第 5 节的 AI 痕迹判断亦受单张样本限制。
+未核实项：来源 [9][10][11] 直接访问失败，仅据检索片段；正文提及的黑川纪章 1967 年回应 Archigram 一文也只见于检索片段，未作为核心论据。语言局限：已核实来源以英文机构页与日文网页为主，未查阅《METABOLISM/1960》原书或日文一手档案；视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。

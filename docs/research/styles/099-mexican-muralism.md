@@ -5,8 +5,6 @@ name_zh: 墨西哥壁画运动
 name_en: Mexican muralism
 slug: mexican-muralism
 category: 绘画与纯艺术
-video_timecode: "05:39"
-reference_image: references/art-styles/099.webp
 sources_count: 11
 authoritative_sources_count: 10
 verified_sources_count: 2
@@ -14,7 +12,7 @@ verified_sources_count: 2
 
 ## 1. 概览与定位
 
-墨西哥壁画运动（西语 Muralismo mexicano，英语 Mexican muralism）别名「墨西哥壁画复兴」，群体亦称「墨西哥绘画学派」。编号 099，归入绘画与纯艺术，主要活跃于 1920–1950 年代[1]，中心在墨西哥城与瓜达拉哈拉，1930 年代延伸至美国与阿根廷[2]。定义：以公共建筑墙面为载体、由政权或机构出资、向公众叙述民族历史、劳动与社会变革的纪念性绘画运动。视频原句「把劳动者、机器与社区历史画在同一面公共墙上。」点出三个内容支柱——劳动者、机器、社区历史——以及载体：公共墙面。这句话只是母题线索而非完整定义，运动中同样存在宗教寓意、战争控诉与对工业文明的犹疑[2]。
+墨西哥壁画运动（西语 Muralismo mexicano，英语 Mexican muralism）别名「墨西哥壁画复兴」，群体亦称「墨西哥绘画学派」。编号 099，归入绘画与纯艺术，主要活跃于 1920–1950 年代[1]，中心在墨西哥城与瓜达拉哈拉，1930 年代延伸至美国与阿根廷[2]。定义：以公共建筑墙面为载体、由政权或机构出资、向公众叙述民族历史、劳动与社会变革的纪念性绘画运动。索引提示语「把劳动者、机器与社区历史画在同一面公共墙上。」点出三个内容支柱——劳动者、机器、社区历史——以及载体：公共墙面。这句提示语只是母题线索而非完整定义，运动中同样存在宗教寓意、战争控诉与对工业文明的犹疑[2]。
 
 ## 2. 历史脉络与时代语境
 
@@ -45,13 +43,16 @@ verified_sources_count: 2
 - **细节密度**：主体巨大，边角塞满小场景、小肖像与道具，形成远看整体、近读故事的层次[2]。
 - **母题与符号**：劳动者躯体、工厂齿轮、玉米与龙舌兰、前哥伦布神像、殖民教堂、革命群众、骷髅与面具；写实形象与寓意人物并置。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地参考图为示意性 AI 生成图，仅作本地分析，不入库、不在任何产物中引用。
+随包交付的 SVG 示例把一整面灰泥公共墙分成大小不等的场次，接缝、龟裂与修补痕都留在画面里。
 
-- **符合之处**：其一，左上两组仰望的巨大头像、中央白袍寓意人物（一手指向机器、一手持表盘）、右侧抱图纸的妇女与搬木轮机械的工人、左下拧水管的工人与握操纵杆的老农，同框压缩了教堂、玉米地与放射状太阳，正是视频原句三要素合于一面墙；右下露出龟裂灰泥墙皮，指向「公共墙面」。其二，赭石、赤陶、米白、灰蓝与暗红的土性调色板，哑光粉质，无油彩高光。其三，人体纪念碑化，寓意人物远大于工人，符合「巨型寓意人物＋小场景」的做法[2]。
-- **偏离与简化**：整幅画按 16:9 取景，未贴合建筑转角、楼梯或灰泥接缝，更像「壁画风格插画」；中央女性以白长发、月牙角饰与奇幻服饰取代了里维拉式文艺复兴—前哥伦布混合寓意，民族与宗教符号被淡化。
-- **AI 痕迹（不可当风格特征）**：圆形表盘刻度与指针错乱；指向手的袖口与手指粘连；图纸轮组与旁边机器不对应；木轮与车架连接不符；右下空白边界为一条干净斜线，龟裂纹理均匀重复；左上头像朝向与受光不一致。
+- **符合特征一（劳动者、机器与社区历史同墙）**：中央巨型农工占据主位，一手举金色玉米，另一手伸向右侧工厂的齿轮；左侧是火山、小教堂、玉米田与耕牛，右侧是厂房与齿轮，底部行进人群高举红旗，三种内容被压缩进同一面墙。
+- **符合特征二（尺度反差与多场景）**：农工远大于底部行人与右侧工人，场景之间不依赖单一灭点，而以横向色带、接缝和人物手势串联，符合“巨型寓意人物＋小场景”的做法。
+- **符合特征三（土性调色与哑光墙面）**：赭石、赤陶、土黄、石灰白、灰蓝与暗红构成矿物色板，表面以平涂与轻微颗粒表现哑光灰泥，无油彩高光；墙面接缝与右下角浅色修补斑块、裂纹强化公共墙面属性。
+- **偏离或简化**：画面被直线接缝切成整齐的矩形格，更像 16:9 框内的壁画风插画，未结合建筑转角、楼梯与弧面；人物造型偏概括，缺少奥罗斯科式强对比与西凯罗斯式动态透视。
+- **不应作为必要特征**：顶部中央的回纹装饰带、天空云朵与飞鸟只是装饰点缀，不是风格必要特征。
+- **与索引提示语的对应**：劳动者、机器、社区历史与墙面接缝共同落在同一画面，正对应索引提示语「把劳动者、机器与社区历史画在同一面公共墙上」。
 
 ## 6. 技法、媒介与制作流程
 
@@ -117,7 +118,7 @@ English: A Mexican muralism fresco on a public wall, earth-pigment palette, musc
 
 **详细正向提示词**
 
-English: A panoramic Mexican muralism fresco painted directly on a lime-plaster public wall, 1930s social realism: muscular indigenous and mestizo laborers, farmers and factory workers operating gears, pipes and machinery, overseen by a monumental allegorical woman whose outstretched arm points across the wall; several episodes of community history, maize fields, a colonial church and pre-Columbian motifs overlap in one continuous composition with dramatic shifts of scale and no single vanishing point; palette of ochre, terracotta, lime white, slate blue and brick red with firm chiaroscuro modeling; matte mineral pigments absorbed into plaster, visible seams, hairline cracks and restored patches; solemn, monumental, socially charged atmosphere, wide mural-scale framing.
+English: A panoramic Mexican muralism fresco painted directly on a lime-plaster public wall, 1930s social realism: muscular indigenous and mestizo laborers, farmers and factory workers operating gears, pipes and machinery, dominated by a monumental worker raising a maize bundle, one arm reaching toward the factory machinery; several episodes of community history, maize fields, a colonial church and pre-Columbian motifs overlap in one continuous composition with dramatic shifts of scale and no single vanishing point; palette of ochre, terracotta, lime white, slate blue and brick red with firm chiaroscuro modeling; matte mineral pigments absorbed into plaster, visible seams, hairline cracks and restored patches; solemn, monumental, socially charged atmosphere, wide mural-scale framing.
 
 **负向提示词**
 
@@ -125,7 +126,7 @@ English: glossy oil paint, canvas weave, single-point perspective interior, anim
 
 **依据声明**
 
-依据声明：本提示词依据本次调研的视觉语法（公共墙面、多场景共框、土性调色板、劳动者与机器母题）模板化整理，属英文关键词的模板化转写，不是从参考原图反推的原 prompt。
+依据声明：本提示词依据本次调研的视觉语法（公共墙面、多场景共框、土性调色板、劳动者与机器母题）模板化整理，属英文关键词的模板化转写，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
