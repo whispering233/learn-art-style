@@ -11,8 +11,6 @@ from collections import Counter
 import mistune
 from mistune.renderers.html import HTMLRenderer
 
-AUTHOR = "deepseek-v4.1-flash-1214"
-AUTHOR_STATEMENT = f"本项目由 {AUTHOR} 调研分析与绘制。"
 SITE_NAME = "艺术风格图鉴"
 
 STYLE_ROW_RE = re.compile(
@@ -21,6 +19,7 @@ STYLE_ROW_RE = re.compile(
 VIDEO_TIMECODE_TOKEN = r"(?:对应视频时间码|视频起始时间码|视频时间码|视频时间|时间码)\s*\d{1,2}[:：]\d{2}"
 
 FORBIDDEN_TEXT = (
+    "deepseek-v4.1-flash-1214",
     "参考视频来源",
     "视频起始时间码",
     "视频起始",
@@ -392,16 +391,6 @@ def render_header(paths, current):
     )
 
 
-def render_footer():
-    return (
-        '<footer class="site-footer">\n'
-        '  <div class="wrap site-footer__inner">\n'
-        f'    <p class="site-footer__statement">{esc(AUTHOR_STATEMENT)}</p>\n'
-        "  </div>\n"
-        "</footer>"
-    )
-
-
 def render_page(meta, prefix, current, main_html, scripts=""):
     title, description = meta
     paths = site_paths(prefix)
@@ -414,13 +403,11 @@ def render_page(meta, prefix, current, main_html, scripts=""):
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         f"<title>{esc(title)}</title>\n"
         f'<meta name="description" content="{esc(description)}">\n'
-        f'<meta name="author" content="{AUTHOR}">\n'
         f'<link rel="stylesheet" href="{paths["css"]}">\n'
         "</head>\n"
         "<body>\n"
         f"{render_header(paths, current)}\n"
         f"{main_html}\n"
-        f"{render_footer()}\n"
         f"{script_block}"
         "</body>\n"
         "</html>\n"
@@ -555,7 +542,6 @@ def render_gallery(rows):
         '  <header class="gallery-head">\n'
         '    <h1 class="gallery-title">100 种艺术风格 · 调研与 SVG 图鉴</h1>\n'
         '    <p class="gallery-lede">100 篇研究文档 · 100 张 SVG 示例</p>\n'
-        f'    <p class="gallery-author">{esc(AUTHOR_STATEMENT)}</p>\n'
         "  </header>\n"
         '  <div class="toolbar">\n'
         '    <div class="toolbar__row">\n'

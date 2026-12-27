@@ -36,16 +36,16 @@
 
 ### 公共结构
 
-- `<html lang="zh-CN">`，UTF-8，含 `viewport`、`<title>`、`meta description` 与 `<meta name="author" content="deepseek-v4.1-flash-1214">`。
+- `<html lang="zh-CN">`，UTF-8，含 `viewport`、`<title>` 与 `meta description`；不包含 `meta author`。
 - 引用共享样式：首页 `css/site.css`，研究总览 `../css/site.css`，风格阅读页 `../../css/site.css`。
 - 统一页头：站点名链接到 `index.html`；导航仅两项——「画廊」（指向首页 `index.html`）与「研究总览」（指向 `research/00-overview.html`）；当前页使用 `aria-current="page"`。
-- 统一页脚：仅显示作者声明「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；**不显示来源视频、参考原图、本地路径或工程内部信息**。
+- 页面不设作者/模型声明页脚；**不显示来源视频、参考原图、本地路径或工程内部信息**。
 - 站点页面不出现对外内容禁词（来源视频信息、参考原图与本地路径、内部路径与流程词，完整清单见 `50-sale-package.md`），也不输出 `styles-data`。研究主题本身的视频媒介讨论（如 VHS、短视频、沙动画）允许保留。
 
 ### 画廊首页（`site/index.html`）
 
 - 站点入口即画廊页，不设额外首页说明、入口卡片、统计区块或着陆页。
-- 页头：标题「100 种艺术风格 · 调研与 SVG 图鉴」、说明“100 篇研究文档 · 100 张 SVG 示例”，下方显著展示作者声明；不显示来源视频信息。
+- 页头：标题「100 种艺术风格 · 调研与 SVG 图鉴」、说明“100 篇研究文档 · 100 张 SVG 示例”；不显示来源视频信息或模型/作者说明。
 - 页面主体直接是搜索/分类筛选工具条与 100 张风格卡片（详见 `30-gallery-spec.md`）；卡片链接指向相对站点根、但不以 `/` 开头的相对路径 `svg/NNN-slug.svg` 与 `research/styles/NNN-slug.html`。
 
 ### 研究总览（`site/research/00-overview.html`）
@@ -63,12 +63,11 @@
 - 风格文档底部提供上一篇/下一篇（按 001–100 顺序）、返回画廊（`../../index.html`）、查看该风格 SVG（`../../svg/NNN-slug.svg`）、返回研究总览（`../00-overview.html`）；首尾不渲染越界链接。
 - 正文表格在窄屏可横向滚动而不撑破页面；站内不提供指向未发布 `docs/**/*.md` 的链接。
 
-## 作者声明
+## 模型与作者说明
 
-- 全站每个生成页面的页脚显示：`本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。`
-- 画廊首页标题区显眼位置再次展示同一句声明。
-- 所有生成页面在 `<head>` 中包含 `<meta name="author" content="deepseek-v4.1-flash-1214">`。
-- `README.md` 顶部包含同一句声明。
+- 模型与作者说明仅在仓库 `README.md` 保留，不进入站点页面。
+- 站点所有生成页面不出现模型名称、作者声明、相关页脚元素或 `<meta name="author">`。
+- 售卖包 HTML 与 `README.txt` 同样不得出现模型名称或作者声明。
 - 不修改 100 张 SVG 的视觉内容与元数据。
 
 ## 发布
@@ -81,7 +80,7 @@
 
 1. `python scripts/build_site.py --check` 通过；`python scripts/validate.py` 全量通过。
 2. `site/index.html`、`site/research/00-overview.html` 与 100 篇风格研究 HTML 全部存在，所有站内相对链接指向存在的文件；`site/gallery/`、`site/research/10-research-method.html`、`site/research/20-reference-projects.html` 不存在。
-3. 全部 102 个站点 HTML 页面包含共享样式、导航、页脚作者声明、`meta author` 与 `meta description`，且无外部资源引用，也不包含来源视频、参考原图、本地路径与内部流程用语（禁止词见 `50-sale-package.md`）。
+3. 全部 102 个站点 HTML 页面包含共享样式、导航与 `meta description`，且无外部资源引用，不包含模型/作者说明、`meta author`、来源视频、参考原图、本地路径与内部流程用语（禁止词见 `50-sale-package.md`）。
 4. 风格阅读页包含 SVG 元信息链接与下方渲染的 SVG 示例；研究总览不含视频相关列或说明；画廊首页含搜索、分类筛选与 100 张 SVG 卡片。
 5. 375px 与 1280px 宽度下页面无横向溢出；目录、上下篇、画廊搜索筛选可键盘操作。
 6. 断网或 `file://` 直接打开 `site/index.html`、研究总览及抽样文档页可正常阅读，控制台无网络请求错误。

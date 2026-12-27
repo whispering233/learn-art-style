@@ -86,7 +86,7 @@
 - 离线与合规：站点无外部网络资源；`site/` 可在 `file://` 下浏览；仓库不跟踪 `references/art-styles/`；站点与 SVG 无外部素材。
 - 站点页面不含 `site/gallery/`、`10-research-method.html`、`20-reference-projects.html`；不出现来源视频引述、时间码、参考原图、本地路径或内部流程用语。
 - 售卖包符合 `50-sale-package.md`：仅含 7 类买家可见文件、无禁止词与工程文件、zip 与目录一致。
-- 作者声明：画廊首页、全站页脚与 README 显示「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」。
+- 模型与作者说明：仅保留在仓库 `README.md`；站点页面、页面元数据、页脚与售卖包不得出现模型名称、作者声明或 `meta author`。
 - 验证方式与验收项见 `test.md`；构建产物漂移由 `scripts/build_site.py --check` 检查；售卖包由 `scripts/build_package.py --check` 检查。
 
 ## 文档地图

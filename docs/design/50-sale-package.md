@@ -14,7 +14,7 @@
 
 | 路径 | 说明 |
 | :--- | :--- |
-| `README.txt` | 买家使用说明：顶部精确作者声明、`index.html` 打开方式、`markdown/` 与 `svg/` 用途；不列目录树、不写构建/校验/工程信息 |
+| `README.txt` | 买家使用说明：`index.html` 打开方式、`markdown/` 与 `svg/` 用途；不列目录树、不写构建/校验/工程信息、不含模型或作者说明 |
 | `index.html` | 画廊首页（画廊入口，离线可打开） |
 | `research/00-overview.html` | 研究总览 |
 | `research/styles/NNN-slug.html` | 100 篇风格研究阅读页 |
@@ -51,10 +51,10 @@
 - 画廊首页不输出内联 `styles-data` JSON；筛选脚本只读取卡片 DOM 的 `data-*` 属性。
 - 保留站点运行所需的公开相对链接（`css/site.css`、`svg/NNN-slug.svg`、`research/styles/NNN-slug.html`、`research/00-overview.html`）。
 
-## 作者声明
+## 模型与作者说明
 
-- 售卖包所有 HTML 页面保留 `<meta name="author" content="deepseek-v4.1-flash-1214">`、页脚作者声明「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」与首页显眼区域同一句声明。
-- `README.txt` 顶部包含同一句作者声明。
+- 售卖包所有 HTML 页面、页面元数据与 `README.txt` 不出现模型名称、作者声明或 `<meta name="author">`；说明仅保留在仓库 `README.md`。
+- 售卖包生成与检查时扫描并禁止模型名称、作者声明与 `meta author`。
 - 不修改 100 张 SVG 的视觉内容与元数据。
 
 ## 生成与检查
@@ -67,7 +67,7 @@
 ## 验收
 
 1. `python scripts/build_site.py --check`、`python scripts/validate.py`、`python scripts/build_package.py --check` 全部通过。
-2. 售卖包内不存在任何工程/设计/脚本/来源记录文件，也不存在 `styles-data` JSON、对外内容禁词或本地路径；`README.txt` 含作者声明、打开方式与 `markdown/`、`svg/` 用途。
+2. 售卖包内不存在任何工程/设计/脚本/来源记录文件，也不存在 `styles-data` JSON、对外内容禁词、模型/作者说明或本地路径；`README.txt` 含打开方式与 `markdown/`、`svg/` 用途。
 3. 包内画廊首页、研究总览、100 篇阅读页与 100 篇 Markdown 的标题、编号、正文一致；100 张 SVG 与源文件逐字节一致。
 4. `file://` 直接打开包内 `index.html`、研究总览与抽样阅读页可正常阅读与筛选，控制台无网络请求错误。
 5. `dist/art-style-collection.zip` 可解压出与目录一致的 `art-style-collection/` 内容。

@@ -51,8 +51,6 @@ PROMPT_LABELS = [
     "依据声明",
 ]
 AUTH_TYPES = ("博物馆", "学术", "百科", "机构")
-AUTHOR = "deepseek-v4.1-flash-1214"
-AUTHOR_STATEMENT = f"本项目由 {AUTHOR} 调研分析与绘制。"
 FORBIDDEN_SVG_TAGS = {
     "text",
     "tspan",
@@ -421,8 +419,8 @@ def check_site_page(root, rel):
             author = content
     if not description:
         errors.append(f"{label}: 缺少非空 meta description")
-    if author != AUTHOR:
-        errors.append(f'{label}: meta author 应为 "{AUTHOR}"，实际 {author!r}')
+    if author is not None:
+        errors.append(f"{label}: 不得包含 meta author")
     base_dir = os.path.dirname(path)
     expected_css = os.path.normpath(os.path.join(root, "site", "css", "site.css"))
     css_count = 0
@@ -448,12 +446,6 @@ def check_site_page(root, rel):
             errors.append(f"{label}: 共享样式文件不存在: {href}")
     if css_count == 0:
         errors.append(f'{label}: 缺少共享样式 <link rel="stylesheet" href="...site.css">')
-    required_statements = 2 if rel == "index.html" else 1
-    statement_count = text.count(AUTHOR_STATEMENT)
-    if statement_count < required_statements:
-        errors.append(
-            f"{label}: 作者声明应至少出现 {required_statements} 次，实际 {statement_count} 次"
-        )
     for forbidden in FORBIDDEN_TEXT:
         if forbidden in text:
             errors.append(f"{label}: 含对外内容禁词「{forbidden}」")

@@ -40,11 +40,11 @@
 - 无 `<text`、`<tspan`、`<image`、`<foreignObject`、`<script`、`http(s)://`、`data:image`、外部 `href`/`xlink:href`；无 `@import`。
 - 文件 ≤300 KB；含至少 8 个绘图元素（路径/形状/组等，排除 defs）且不是单一色块。
 
-### 站点页面与作者声明
+### 站点页面与页面结构
 
-- 102 个站点 HTML（画廊首页 1 + 研究总览 1 + 风格阅读页 100）均含 `<html lang="zh-CN">`、`<title>`、`meta description`、`<meta name="author" content="deepseek-v4.1-flash-1214">` 与共享样式 `<link rel="stylesheet" href="...site.css">`（相对路径且目标存在）。
-- 所有页面页脚含「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；`site/index.html` 显眼区域同样包含该声明。
-- 所有页面均不包含对外内容禁词（完整清单见 `50-sale-package.md`：来源视频词、参考原图与本地路径词、内部路径与流程词），也不包含 `styles-data`。研究正文中关于视频媒介本身的一般讨论（如 VHS、短视频、沙动画、录像艺术）允许保留。
+- 102 个站点 HTML（画廊首页 1 + 研究总览 1 + 风格阅读页 100）均含 `<html lang="zh-CN">`、`<title>`、`meta description` 与共享样式 `<link rel="stylesheet" href="...site.css">`（相对路径且目标存在）。
+- 所有页面不出现模型名称、作者声明或相关页脚声明，均不含 `<meta name="author">`；`site/index.html` 不显示画廊作者说明。
+- 所有页面均不包含对外内容禁词（完整清单见 `50-sale-package.md`：来源视频词、参考原图与本地路径词、内部路径与流程词、模型名称与作者声明），也不包含 `styles-data`。研究正文中关于视频媒介本身的一般讨论（如 VHS、短视频、沙动画、录像艺术）允许保留。
 - 统一页头导航只有「画廊」（`index.html`）与「研究总览」（`research/00-overview.html`），无「首页」/「调研方法」/「外部参考」导航项；不存在指向 `gallery/index.html`、`10-research-method.html`、`20-reference-projects.html` 的站内链接。
 - 无外部资源引用：无外链 `<script src>`、外链 `<link href="http(s)://...">`、外链 `<img>`、`fetch(`、`@import`；正文中的外部 URL 仅作为文字或普通 `<a href>` 允许。
 - 所有站内 `href`/`src` 相对路径解析后指向存在文件；页面不引用不存在的 `.md` 文件。
@@ -60,7 +60,7 @@
 ### 售卖包
 
 - `python scripts/build_package.py --check` 校验：`dist/art-style-collection/` 与 zip 内容一致，目录清单仅含 `50-sale-package.md` 规定的文件（README.txt、index.html、研究总览、100 阅读页、共享样式、100 SVG、100 Markdown）。
-- 售卖包中不存在工程/设计/脚本/来源记录文件，也不存在对外内容禁词与 `styles-data`；Markdown 无 YAML front matter 且文首为一级标题；HTML 链接均指向包内存在的文件。
+- 售卖包中不存在工程/设计/脚本/来源记录文件，也不存在对外内容禁词、模型/作者说明与 `styles-data`；Markdown 无 YAML front matter 且文首为一级标题；HTML 链接均指向包内存在的文件；`README.txt` 含打开方式与 `markdown/`、`svg/` 用途。
 - `validate.py` 仅在本地存在 `dist/art-style-collection/` 时检查售卖包合规与漂移；CI（`GITHUB_ACTIONS=true`）或 `dist/` 缺失时跳过，本地验收仍须运行 `build_package.py --check`。
 
 ### 构建漂移
@@ -77,7 +77,7 @@
 ## 人工目视要点
 
 - SVG：主体是否完整、风格是否可辨、是否存在可见文字/栅格化痕迹/过小细节。
-- 站点页面：画廊首页、研究总览、文档页排版是否清晰；导航仅画廊/研究总览；文档页 SVG 示例是否正常显示；目录/上下篇/移动端表格是否可用；作者声明是否可见；是否出现任何视频来源/时间码信息。
+- 站点页面：画廊首页、研究总览、文档页排版是否清晰；导航仅画廊/研究总览；文档页 SVG 示例是否正常显示；目录/上下篇/移动端表格是否可用；是否不出现模型/作者说明；是否出现任何视频来源/时间码信息。
 - 画廊：卡片是否只展示 SVG 且缩略图无变形；搜索/分类/空态/键盘操作是否正常。
 - 文档：第 4 节是否对应风格语法、第 5 节是否对应随包交付的 SVG 视觉示例；第 11 节提示词是否具体可执行；第 12 节来源是否可信。
 - 售卖包：解压 `dist/art-style-collection.zip`，用 `file://` 打开包内 `index.html`、研究总览与抽样阅读页，确认无外部请求、无工程/来源信息泄露。

@@ -84,7 +84,7 @@ def flatten_md_links(text):
 
 
 def build_readme():
-    return build_site.AUTHOR_STATEMENT + "\n\n" + README_BODY
+    return README_BODY
 
 
 def render_package_markdown(root, row):
@@ -167,8 +167,6 @@ def check_forbidden(contents):
 def check_readme(contents):
     errors = []
     text = contents.get("README.txt", b"").decode("utf-8", errors="replace")
-    if not text.startswith(build_site.AUTHOR_STATEMENT):
-        errors.append("包内文件 README.txt: 顶部缺少作者声明")
     for needle in ("index.html", "markdown/", "svg/"):
         if needle not in text:
             errors.append(f"包内文件 README.txt: 缺少说明 {needle}")
@@ -179,11 +177,6 @@ def check_html(contents, rel):
     errors = []
     text = contents[rel].decode("utf-8", errors="replace")
     label = f"包内页面 {rel}"
-    author_meta = f'<meta name="author" content="{build_site.AUTHOR}">'
-    if author_meta not in text:
-        errors.append(f"{label}: 缺少 meta author")
-    if build_site.AUTHOR_STATEMENT not in text:
-        errors.append(f"{label}: 缺少作者声明")
     if re.search(r"<script\b[^>]*\bsrc\s*=", text, re.IGNORECASE):
         errors.append(f"{label}: 禁止 <script src>")
     if re.search(r"\bfetch\s*\(", text):
