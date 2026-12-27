@@ -42,7 +42,7 @@
 
 ### 工程架构与文件组织
 
-- 对外内容禁词（研究文档与站点页面统一遵守）：来源视频词（`参考视频来源`、`视频起始时间码`、`视频时间码`、`视频原句`、`视频句`、`视频说`、`视频主持形象`、`视频索引`、`视频参考`、`参考视频`、`来源视频`、`原句`、`BV1iV1jzqEM5`、`bilibili.com`）；参考原图与本地路径词（`参考原图`、`参考原图精读`、`视频参考原图`、`原图精读`、`参考图`、`原图`、`references/art-styles`、`.webp`）；内部路径与流程词（`docs/research`、`docs/design`、`docs/ui`、`docs/docs-map`、`site/svg`、`site/research`、`scripts/build_site.py`、`scripts/validate.py`、`scripts/build_package.py`、`.github/`、`AGENTS.md`、`source_check`、`researcher`、`不入库`、`不嵌入`、`不提交`、`本地分析`、`本地观察`、`产物中引用`、`不在产物`、`校验脚本`、`shell 工具`）。
+- 对外内容禁词（研究文档与站点页面统一遵守）：来源视频词（`参考视频来源`、`视频起始时间码`、`视频起始`、`视频时间码`、`视频时间`、`视频原句`、`视频句`、`视频说`、`视频主持形象`、`视频索引`、`视频参考`、`参考视频`、`来源视频`、`原句`、`BV1iV1jzqEM5`、`bilibili.com`）；参考原图与本地路径词（`参考原图`、`参考原图精读`、`视频参考原图`、`原图精读`、`参考图`、`原图`、`references/art-styles`、`.webp`）；内部路径与流程词（`docs/research`、`docs/design`、`docs/ui`、`docs/docs-map`、`site/svg`、`site/research`、`scripts/build_site.py`、`scripts/validate.py`、`scripts/build_package.py`、`.github/`、`AGENTS.md`、`source_check`、`researcher`、`不入库`、`不嵌入`、`不提交`、`本地分析`、`本地观察`、`产物中引用`、`不在产物`、`校验脚本`、`shell 工具`）。
 - 第 5 节正文用「随包交付的 SVG 示例」或「视觉示例」指代观察对象，不写源文件路径。
 - 保留学术证据说明：来源 URL、访问日期、类型、已核实/未核实标记、403/访问受限与检索摘要限制等。
 - 售卖版 Markdown 不做站内 HTML 链接重写；源 Markdown 中若有相对 `.md` 链接，生成时扁平化为同目录 `NNN-slug.md`（或移除），不得保留 `../styles/` 等源仓库目录层级；`markdown/*.md` 不得出现指向不存在文件的相对链接。
