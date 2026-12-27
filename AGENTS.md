@@ -4,7 +4,7 @@
 
 ## 项目状态
 
-- 当前版本 `v0.2.0`，变更记录见 `CHANGELOG.md`。
+- 当前版本 `v0.3.0`，变更记录见 `CHANGELOG.md`。
 - 已交付 100 篇风格深度研究文档、3 篇顶部研究文档（总览、调研方法、外部参考；其中调研方法与外部参考仅在仓库内部保留）、100 张 SVG 图片示例与 `site/` 静态网站（画廊首页 `site/index.html`、研究总览 `site/research/00-overview.html`、100 篇风格阅读页，共 102 个 HTML）。
 - 项目为纯静态内容站点：无后端、无数据库、无运行时第三方依赖；产物必须离线可用。构建期使用 Python `mistune` 生成站点 HTML，校验使用 Python 标准库与 `defusedxml`。
 - 售卖包由 `scripts/build_package.py` 生成到 `dist/art-style-collection/` 与 zip（`dist/` 忽略，不提交）；包内仅含买家可见内容，不含工程脚手架、设计/内部文档与来源记录。
@@ -51,7 +51,7 @@
 
 - SVG 规格见 `docs/design/20-prototype-spec.md`；站点页面规范见 `docs/design/40-site-spec.md`，画廊规范见 `docs/design/30-gallery-spec.md`，视觉规范见 `docs/ui/DESIGN.md`。
 - SVG 固定 `viewBox="0 0 1280 720"`，纯矢量、无可见文字、无位图与外链；是唯一视觉示例。
-- 站点页面统一引用共享样式 `site/css/site.css`，使用相对路径与统一导航（画廊 / 研究总览）/页脚；不得引用外部脚本、字体、CDN、图片或外链资源；正文外部链接只作普通 `<a href>`。
+- 站点页面统一引用共享样式 `site/css/site.css`，使用相对路径与统一导航（画廊 / 研究总览）；不得引用外部脚本、字体、CDN、图片或外链资源；正文外部链接只作普通 `<a href>`。
 - 风格阅读页元信息包含 SVG 链接，并在元信息下方直接渲染对应 SVG 示例；站点不设独立着陆页，画廊即首页。
 - 站点页面不发起运行时 `fetch()`；画廊搜索/筛选使用内联原生 JS；生成页面不得含外部资源引用。
 - 模型与作者说明：仅在 `README.md` 保留；站点页面、页面元数据、页脚与售卖包（含 HTML 与 `README.txt`）不得出现模型名称、作者声明或 `<meta name="author">`；不修改 100 张 SVG 的视觉内容与元数据。

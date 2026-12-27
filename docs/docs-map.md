@@ -22,7 +22,7 @@
 | 技术架构与选型 | `design/architecture.md` |
 | 怎么生成站点、浏览、校验 | `design/build.md`、`design/test.md` |
 | 站点视觉规范 | `ui/DESIGN.md` |
-| 任务卡清单（当前为空）与维护约定 | `design/tasks.md` |
+| 任务卡清单（当前为空） | `design/tasks.md` |
 
 ## 调研文档（`docs/research/`）
 
@@ -41,12 +41,12 @@
 | [10-style-doc-spec.md](design/10-style-doc-spec.md) | 研究文档 front matter、12 节模板、字数、提示词与来源规则 |
 | [20-prototype-spec.md](design/20-prototype-spec.md) | SVG 图片示例的规格与禁止项 |
 | [30-gallery-spec.md](design/30-gallery-spec.md) | 画廊的数据、结构、交互、可访问性与验收 |
-| [40-site-spec.md](design/40-site-spec.md) | 静态网站目录（画廊首页 + 研究总览 + 100 篇风格阅读页）、生成规则、页面模板、作者声明与发布 |
+| [40-site-spec.md](design/40-site-spec.md) | 静态网站目录（画廊首页 + 研究总览 + 100 篇风格阅读页）、生成规则、页面模板、模型与作者说明及发布 |
 | [50-sale-package.md](design/50-sale-package.md) | 售卖包输出目录、净化规则、生成与验收 |
 | [architecture.md](design/architecture.md) | 技术栈、目录职责、数据流、约束与风险 |
 | [build.md](design/build.md) | 环境、浏览方式、站点生成、校验与发布 |
 | [test.md](design/test.md) | 自动校验项、独立复核限量、人工复核要点 |
-| [tasks.md](design/tasks.md) | 任务卡清单（当前为空）与维护约定 |
+| [tasks.md](design/tasks.md) | 任务卡清单（当前为空） |
 
 ## 站点与 UI（`site/`、`docs/ui/`）
 
