@@ -9,6 +9,7 @@
 - 100 篇 12 节风格研究文档（含来源与证据核验），以及仓库内部保留的调研方法与外部参考文档（不发布到站点）
 - 100 张独立原创 SVG 图片示例（1280×720，纯矢量，无可见文字）
 - 离线可读的静态网站：画廊首页、研究总览与 100 篇风格研究阅读页，共享样式 `site/css/site.css`
+- 可重复生成的售卖包：HTML 站点 + 100 张 SVG + 100 篇清洗版 Markdown + 买家使用说明（`dist/art-style-collection/`，不提交）
 
 全部产物为原创内容与原创矢量/代码视觉，不包含参考原图、不搬运第三方素材。线上地址：<https://whispering233.github.io/learn-art-style/>
 
@@ -41,6 +42,7 @@ docs/
   ui/DESIGN.md                # 站点视觉规范（docs/ui/DESIGN.md）
 scripts/
   build_site.py               # 从研究 Markdown 生成 site HTML（--check 检查漂移）
+  build_package.py            # 生成售卖包 dist/art-style-collection/ 与 zip（--check 检查）
   validate.py                 # 交付物自动校验
 .github/
   workflows/pages.yml         # GitHub Actions 校验并发布 site/ 到 GitHub Pages
@@ -57,9 +59,11 @@ python scripts/build_site.py --check  # 检查生成站点与源一致，不写�
 python scripts/validate.py            # 全量校验
 python scripts/validate.py --range 001-010
 python scripts/validate.py --docs-only
+python scripts/build_package.py       # 生成售卖包与 zip
+python scripts/build_package.py --check  # 检查售卖包与源一致且合规
 ```
 
-读者浏览 `site/` 不需要构建或联网，站点不发起运行时网络请求。构建与验证细节见 `docs/design/build.md` 与 `docs/design/test.md`。
+读者浏览 `site/` 不需要构建或联网，站点不发起运行时网络请求。构建与验证细节见 `docs/design/build.md` 与 `docs/design/test.md`；售卖包规范见 `docs/design/50-sale-package.md`。
 
 ## 参考来源与声明
 

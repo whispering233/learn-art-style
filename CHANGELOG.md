@@ -5,6 +5,17 @@
 
 ## [Unreleased]
 
+### Added
+
+- 新增售卖包构建脚本 `scripts/build_package.py` 与规范 `docs/design/50-sale-package.md`：生成 `dist/art-style-collection/` 与压缩包，包含离线 HTML 站点、共享样式、100 张 SVG、100 篇清洗版 Markdown 与买家使用说明（顶部保留作者声明）；构建产物不入库。
+
+### Changed
+
+- 100 篇风格研究文档与站点阅读页的第 5 节改为「视觉示例细读」，改为分析随包交付的对应 SVG 示例；其余章节中依赖来源画面观察的表述同步改写。
+- 研究文档与站点页面移除来源视频、参考原图、本地路径与内部流程/工具用语；风格文档 front matter 移除来源视频时间码与参考原图字段；提示词依据声明与证据局限说明同步中性化。
+- 画廊首页移除未使用的内联 `styles-data` JSON，筛选脚本直接读取卡片 DOM。
+- 校验与构建规范同步新增禁词、路径检查与售卖包一致性检查；`.gitignore` 新增 `dist/` 与 `.worktree/` 忽略。
+
 ## [v0.2.0] - 2026-12-26
 
 ### Highlights

@@ -7,6 +7,7 @@
 - 当前版本 `v0.2.0`，变更记录见 `CHANGELOG.md`。
 - 已交付 100 篇风格深度研究文档、3 篇顶部研究文档（总览、调研方法、外部参考；其中调研方法与外部参考仅在仓库内部保留）、100 张 SVG 图片示例与 `site/` 静态网站（画廊首页 `site/index.html`、研究总览 `site/research/00-overview.html`、100 篇风格阅读页，共 102 个 HTML）。
 - 项目为纯静态内容站点：无后端、无数据库、无运行时第三方依赖；产物必须离线可用。构建期使用 Python `mistune` 生成站点 HTML，校验使用 Python 标准库与 `defusedxml`。
+- 售卖包由 `scripts/build_package.py` 生成到 `dist/art-style-collection/` 与 zip（`dist/` 忽略，不提交）；包内仅含买家可见内容，不含工程脚手架、设计/内部文档与来源记录。
 
 ## 事实源与边界
 
@@ -14,7 +15,7 @@
 - 参考原图只作本地分析：存放在 `references/art-styles/`，被 `.gitignore` 忽略；禁止提交、禁止在站点页面/SVG/画廊中引用或内嵌。
 - SVG 与站点视觉全部原创；禁止使用第三方图片、Logo、受版权保护角色或素材；不复制参考原图的角色造型。
 - 站点 HTML 以研究 Markdown 与索引为源，由 `scripts/build_site.py` 生成并提交；不得手工修改生成的 HTML；画廊数据与索引以 `docs/research/00-overview.md` 为唯一来源；修改索引、文档或 SVG 后必须重新生成站点并校验。
-- 站点不发布内部调研方法与外部参考页面，也不在站点导航、画廊、研究总览、文档元信息、正文或页脚展示来源视频、视频时间码、视频原句列或来源视频链接；风格正文中的来源视频引述在渲染时中性化为「提示语」，来源说明只保留在 `README.md`。
+- 站点不发布内部调研方法与外部参考页面；研究文档与站点页面不出现来源视频、视频时间码、来源视频引述、参考原图、本地路径与内部工程/流程用语，索引线索统一写成「提示语」等中性表述（研究主题本身的视频媒介讨论保留）；来源说明只保留在 `README.md`、`docs/research/00-overview.md` 与 `10-research-method.md` 等内部文档中。
 
 ## 产物与命名
 
@@ -29,6 +30,8 @@
 | 站点共享样式 | `site/css/site.css` |
 | 站点生成脚本 | `scripts/build_site.py`（`--check` 检查生成物漂移） |
 | 交付物校验脚本 | `scripts/validate.py` |
+| 售卖包（忽略） | `dist/art-style-collection/`、`dist/art-style-collection.zip` |
+| 售卖包生成脚本 | `scripts/build_package.py`（`--check` 检查包与源一致且合规） |
 | 发布工作流 | `.github/workflows/pages.yml` |
 | 参考原图（忽略） | `references/art-styles/NNN.webp` |
 
@@ -38,7 +41,7 @@
 
 ## 文档规则
 
-- 每篇研究文档固定 12 节，正文 2000–3000 汉字（校验容差 1800–3300），至少 5 个来源（≥2 个权威来源），逐条标注【已核实】/【未核实】并写访问日期。规范见 `docs/design/10-style-doc-spec.md`。
+- 每篇研究文档固定 12 节，正文 2000–3000 汉字（校验容差 1800–3300），至少 5 个来源（≥2 个权威来源），逐条标注【已核实】/【未核实】并写访问日期。第 5 节标题为「视觉示例细读」，观察对象为随包交付的 SVG 示例；不写来源视频、参考原图与内部流程用语。规范见 `docs/design/10-style-doc-spec.md`。
 - 禁止编造艺术家、作品、年代、来源或 URL；无法核实就写【未核实】。
 - 设计文档不记录历史决策选项（不写“Qn=x”）；不复制实现代码；`docs/design/` 单文件不超过 300 行。
 - 数据模型、API 文档不适用本项目，不建立 `docs/db/`、`docs/api/`。
@@ -51,11 +54,12 @@
 - 站点页面统一引用共享样式 `site/css/site.css`，使用相对路径与统一导航（画廊 / 研究总览）/页脚；不得引用外部脚本、字体、CDN、图片或外链资源；正文外部链接只作普通 `<a href>`。
 - 风格阅读页元信息包含 SVG 链接，并在元信息下方直接渲染对应 SVG 示例；站点不设独立着陆页，画廊即首页。
 - 站点页面不发起运行时 `fetch()`；画廊搜索/筛选使用内联原生 JS；生成页面不得含外部资源引用。
-- 作者声明：全站每个生成页面页脚、首页显眼区域与 `README.md` 顶部显示精确文案「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；所有站点页面 `<head>` 包含 `<meta name="author" content="deepseek-v4.1-flash-1214">`；不修改 100 张 SVG 的视觉内容与元数据。
+- 作者声明：全站每个生成页面页脚、首页显眼区域、售卖包 `README.txt` 顶部与 `README.md` 顶部显示精确文案「本项目由 deepseek-v4.1-flash-1214 调研分析与绘制。」；所有站点页面 `<head>` 包含 `<meta name="author" content="deepseek-v4.1-flash-1214">`；不修改 100 张 SVG 的视觉内容与元数据。
 
 ## 验证与变更
 
-- 任何改动后运行 `python scripts/validate.py`；局部自查可用 `--range NNN-MMM` 或 `--docs-only`；提交前必须全量通过；全量校验包含 `scripts/build_site.py --check` 漂移检查。
+- 任何改动后运行 `python scripts/validate.py`；局部自查可用 `--range NNN-MMM` 或 `--docs-only`；提交前必须全量通过；全量校验包含 `scripts/build_site.py --check` 漂移检查，本地生成售卖包后须 `python scripts/build_package.py --check` 通过（CI 不生成、不检查 `dist/`）。
+- 售卖包规范见 `docs/design/50-sale-package.md`；对外研究文档与站点页面须通过禁词与路径检查。
 - 修改研究 Markdown 或索引后运行 `python scripts/build_site.py` 重新生成并提交 `site/`；`site/css/site.css` 与 `site/svg/*.svg` 为手写资产。
 - 修改索引、文档、SVG、站点或构建模板后，保持 `docs/docs-map.md`、相关设计文档与 `CHANGELOG.md` 同步。
 - 不删除或覆盖用户改动；不添加 Contributor；不擅自 bump 版本；发布时更新 `CHANGELOG.md` 并打 tag。

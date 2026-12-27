@@ -5,12 +5,12 @@
 纯静态研究网站：`docs/research/` 保存 Markdown 研究内容与风格索引；`site/svg/` 保存 100 张原创 SVG；`scripts/build_site.py` 在构建期把研究总览、画廊与 100 篇风格研究渲染/生成为 HTML，并输出到 `site/`；生成结果提交到 git，由 GitHub Actions 发布到 GitHub Pages。站点运行时无后端、无第三方依赖、无浏览器端 Markdown 渲染，读者可直接双击 `site/index.html` 离线浏览。
 
 ```text
-视频 + 本地参考原图（仅本地分析）
+视频 + 本地参考原图（仅内部调研，不进入对外内容）
         │
         ├── 风格索引 docs/research/00-overview.md
         │        │
-        │        ├── 100 篇风格研究 docs/research/styles/NNN-slug.md
-        │        ├── 内部调研文档 docs/research/{10-research-method,20-reference-projects}.md（不发布）
+        │        ├── 100 篇风格研究 docs/research/styles/NNN-slug.md（对外内容已净化）
+        │        ├── 内部调研文档 docs/research/{10-research-method,20-reference-projects}.md（不发布、不入包）
         │        └── 100 张 SVG 示例 site/svg/NNN-slug.svg
         │
         ├── scripts/build_site.py ──▶ site/
@@ -19,6 +19,7 @@
         │        ├── research/styles/*.html     # 100 篇风格阅读页
         │        └── css/site.css
         │
+        ├── scripts/build_package.py ──▶ dist/art-style-collection/ + zip（.gitignore 忽略）
         ├── scripts/validate.py（全量校验）
         ├── .github/workflows/pages.yml（校验并发布 site/）
         │
@@ -45,23 +46,25 @@
 - 站点页面在 `file://` 下完整工作：不依赖 `fetch()`、ES Module、Service Worker；画廊搜索使用内联经典 `<script>`。
 - 所有站内链接与资源使用相对路径，兼容 GitHub Pages 项目子路径 `/learn-art-style/`。
 - 所有页面不引用外部 URL、图片、字体或脚本作为资源；外部链接只作普通 `<a href>`。
-- 站点的导航、页脚、画廊、研究总览与文档元信息不显示来源视频、视频时间码、视频原句列或来源视频链接；风格正文中的来源视频引述在渲染时中性化为「提示语」；来源说明只保留在 `README.md`。
-- 参考原图只存在于本地 `references/art-styles/`，不进入 git、不进入产物。
+- 研究文档与站点页面不出现来源视频、视频时间码、来源视频引述、参考原图、本地路径与内部工程/流程用语；研究主题本身的视频媒介讨论（如 VHS、短视频、沙动画、录像艺术）保留；来源说明只保留在内部 `README.md`、`docs/research/00-overview.md`、`docs/research/10-research-method.md` 与 git 历史。
+- 参考原图只存在于本地 `references/art-styles/`，仅用于仓库内部调研与 SVG 设计观察，不进入 git、不进入站点或售卖包。
+- 售卖包只包含买家可见内容，不含脚本、设计/内部文档、来源记录与工程脚手架；`dist/` 不提交，CI 不生成也不检查售卖包。
 - 不复制第三方数据集/词条/提示词/图片；外部参考只借鉴结构与证据方法（详见 `docs/research/20-reference-projects.md`）。
 - `site/css/site.css` 是全局共享样式与 tokens 的唯一样式源；不引入 `heti`/`han.css` 整包。
 
 ## 产物与数据流
 
-1. **索引**：`docs/research/00-overview.md` 维护 100 行唯一清单；画廊内联数据与研究总览由该索引生成。
+1. **索引**：`docs/research/00-overview.md` 维护 100 行唯一清单；画廊卡片 DOM 与研究总览由该索引生成。
 2. **研究文档**：按 `10-style-doc-spec.md` 撰写；第 12 节来源与证据核验可被证据审计子代理抽查。
 3. **SVG**：按 `20-prototype-spec.md` 原创绘制，存放在 `site/svg/`。
 4. **构建站点**：`python scripts/build_site.py` 生成 `site/index.html`（画廊首页）、`site/research/00-overview.html`（研究总览）与 `site/research/styles/*.html`（100 篇风格阅读页），共 102 页；`scripts/build_site.py --check` 检查生成物与源一致。
-5. **校验**：`python scripts/validate.py` 自动校验 + 独立复核抽样 + 主会话浏览器/离线复核。
-6. **发布**：推送 `main` 后 `.github/workflows/pages.yml` 运行构建检查与校验，上传 `site/` 并部署 GitHub Pages。
+5. **生成售卖包**：`python scripts/build_package.py` 复用站点生成逻辑，输出 `dist/art-style-collection/`（HTML 站点 + CSS + 100 SVG + 100 篇清洗版 Markdown + README.txt）与 zip；`--check` 检查包内容与源一致、无禁止信息。
+6. **校验**：`python scripts/build_package.py --check` + `python scripts/validate.py` 自动校验 + 独立复核抽样 + 主会话浏览器/离线复核。
+7. **发布**：推送 `main` 后 `.github/workflows/pages.yml` 运行构建检查与校验，上传 `site/` 并部署 GitHub Pages。
 
 ## 存储与命名
 
-- 交付产物全部提交到 git；参考原图与临时文件（worktree、截图草稿）不提交。
+- 交付产物全部提交到 git；参考原图、`dist/` 售卖包产物与临时文件（worktree、截图草稿）不提交。
 - 公开页面与资产全部在 `site/` 下；研究源在 `docs/research/`；设计规范在 `docs/design/` 与 `docs/ui/DESIGN.md`。
 - 文件命名遵循 `NNN-slug`；不允许空格、中文或大写（固定文件名除外）。
 - 生成的 HTML 不手工修改；`site/css/site.css` 与 `site/svg/*.svg` 为手写资产。
@@ -85,6 +88,7 @@
 - **来源失真或幻觉**：强制 ≥2 权威来源、已核实/未核实标记、证据审计抽查、自动 URL 校验。
 - **100 篇文档质量波动**：固定 12 节模板 + 字数/来源自动校验 + 独立 reviewer 抽查。
 - **生成物与 Markdown 漂移**：`scripts/build_site.py --check` + `scripts/validate.py` + CI 双重检查；生成 HTML 提交进仓库。
+- **对外内容泄露来源或工程信息**：研究文档与站点页面写入中性表述；`scripts/validate.py` 与 `scripts/build_package.py` 做禁词/路径/清单检查。
 - **离线/子路径断链**：页面只用相对路径；自动检查站内链接存在；主会话在 `file://` 与 GitHub Pages 线上地址验证。
 - **视觉产物质量**：独立 reviewer 检查 SVG 源码；主会话抽样渲染检查 1280×720 构图与风格辨识度。
 - **网络取证失败**：外部来源访问失败标注【未核实】；同一 URL 连续失败 2 次即停止探测。

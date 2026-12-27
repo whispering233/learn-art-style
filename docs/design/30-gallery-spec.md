@@ -7,8 +7,8 @@
 ## 数据
 
 - 数据唯一来源为 `docs/research/00-overview.md` 的 100 行索引（编号、`name_zh`、`name_en`、`slug`、`category`）。
-- 画廊内嵌一份 JSON 数据（`<script type="application/json" id="styles-data">`），包含 100 条记录：`index`、`code`、`name_zh`、`name_en`、`slug`、`category`，以及相对路径 `svg`、`doc`；JSON 用于筛选匹配与自动校验，卡片 DOM 由构建期静态写入 HTML，不依赖 JS 生成内容。
-- `svg` 为 `svg/NNN-slug.svg`，`doc` 为 `research/styles/NNN-slug.html`；两项均必须指向已提交的站点文件。
+- 画廊卡片 DOM 由构建期静态写入 HTML，不依赖 JS 生成内容；搜索与分类筛选直接读取卡片 DOM 的 `data-category` 与 `data-search` 属性。
+- 页面不内嵌 JSON 数据块（`styles-data`）；卡片链接 `svg` 为 `svg/NNN-slug.svg`、`doc` 为 `research/styles/NNN-slug.html`，两项均必须指向已提交的站点文件。
 - 禁止运行时 `fetch()` 读取数据文件；禁止外链字体、CDN、统计脚本；不手工修改生成的画廊 HTML。
 
 ## 页面结构

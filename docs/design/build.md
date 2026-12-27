@@ -37,6 +37,17 @@ python scripts/build_site.py --check  # 只检查现有 site HTML 是否与源�
 - `site/css/site.css` 与 `site/svg/*.svg` 是手写资产，不由构建脚本生成或覆盖。
 - 构建命令在缺少 `mistune` 时会失败；按上文安装依赖后重试。
 
+## 售卖包
+
+```bash
+python scripts/build_package.py          # 生成 dist/art-style-collection/ 与压缩包
+python scripts/build_package.py --check  # 检查现有售卖包与源一致且合规
+```
+
+- 输出 `dist/art-style-collection/` 与 `dist/art-style-collection.zip`；`dist/` 不提交进仓库。
+- 包内只含买家可见内容（HTML 站点、共享样式、100 张 SVG、100 篇清洗版 Markdown 与 README.txt），不包含脚本、设计/内部文档、来源记录、本地路径或工程文件。
+- 包结构、净化规则与验收见 `50-sale-package.md`。
+
 ## 校验
 
 ```bash
@@ -45,12 +56,13 @@ python scripts/validate.py --range 001-010  # 只校验指定编号区间的产�
 python scripts/validate.py --docs-only      # 只校验研究文档
 ```
 
-- 全量校验包含：文件数量与命名、文档 12 节/字数/来源计数、SVG 结构/禁止项/大小、站点页面存在性与结构、站内链接、作者声明、无来源视频信息、画廊内联数据、风格页 SVG 链接与渲染、构建物漂移、原图忽略状态。
+- 全量校验包含：文件数量与命名、文档 12 节/字数/来源计数、SVG 结构/禁止项/大小、站点页面存在性与结构、站内链接、作者声明、无来源视频/参考原图/内部流程信息、画廊卡片数据、风格页 SVG 链接与渲染、构建物漂移、原图忽略状态；本地存在 `dist/` 时还检查售卖包合规与漂移。
+- 售卖包单独检查：`python scripts/build_package.py --check`（包内清单、禁词、链接、Markdown 与 zip 一致性）。CI 因 `dist/` 不入库不检查售卖包，本地交付前必须运行。
 - 校验内容与人工复核要点见 `test.md`。
 
 ## 画廊与站点
 
-- 画廊即首页 `site/index.html`，由构建脚本从索引生成并内联 100 条数据；研究总览为 `site/research/00-overview.html`。
+- 画廊即首页 `site/index.html`，由构建脚本从索引生成 100 张卡片 DOM（不内嵌 JSON 数据块），筛选脚本直接读取卡片属性；研究总览为 `site/research/00-overview.html`。
 - 新增或修改风格后，按 `30-gallery-spec.md` 与 `40-site-spec.md` 同步索引、SVG 与站点页面，并运行构建与全量校验。
 - 站点规范见 `40-site-spec.md`；共享样式见 `site/css/site.css` 与 `docs/ui/DESIGN.md`。
 
@@ -69,4 +81,4 @@ python scripts/validate.py --docs-only      # 只校验研究文档
 # 示例：将 C:/download/100张原图/N.webp 复制为 references/art-styles/NNN.webp
 ```
 
-分析时可直接用 `read` 读取本地 `.webp` 图片；若读图失败，读取同风格研究文档第 5 节文字，并用本机 Python/PIL 统计原图主色板/亮度分布（只取色彩与密度统计，不复制构图）。
+参考图仅用于仓库内部调研与 SVG 设计观察，不进入研究文档与站点页面；研究文档第 5 节观察对象为随包交付的 SVG 示例。需要读图时可用 `read` 读取本地 `.webp`；需要配色与密度统计时可用本机 Python/PIL（只取统计，不复制构图）。
