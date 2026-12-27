@@ -1,15 +1,5 @@
 # 任务卡片清单
 
-### T08 清洗风格文档 061–070
-- **目标**：061–070 十篇风格文档符合新研究规范：第 5 节为分析随包 SVG 的「视觉示例细读」；无来源视频、参考原图、本地路径与内部流程用语；front matter 移除来源字段；字数与来源校验通过。
-- **改动范围**：`docs/research/styles/061-*.md` 至 `docs/research/styles/070-*.md`（10 篇，按索引）
-- **依赖**：无
-- **验收**：
-  1. `python scripts/validate.py --docs-only --range 061-070` 通过。
-  2. 独立 reviewer 复核 10 篇 PASS：第 5 节对应各自 SVG、含 ≥3 条风格特征/≥1 条偏离或简化/≥1 条非风格必要元素，全文无对外内容禁词且保留证据说明。
-- **回滚**：`git revert <sha>`；无数据迁移
-- **参考**：`docs/design/10-style-doc-spec.md#正文结构（12 节，标题与顺序固定）`、`docs/design/50-sale-package.md#内容净化规则`
-
 ### T09 清洗风格文档 071–080
 - **目标**：071–080 十篇风格文档符合新研究规范：第 5 节为分析随包 SVG 的「视觉示例细读」；无来源视频、参考原图、本地路径与内部流程用语；front matter 移除来源字段；字数与来源校验通过。
 - **改动范围**：`docs/research/styles/071-*.md` 至 `docs/research/styles/080-*.md`（10 篇，按索引）
@@ -43,7 +33,7 @@
 ### T12 重建站点与生成售卖包
 - **目标**：由清洗后的研究文档重新生成 `site/`（移除 `styles-data` 与全部来源/工程表述），生成 `dist/art-style-collection/` 与 zip，并通过全量校验与售卖包检查。
 - **改动范围**：`site/index.html`、`site/research/00-overview.html`、`site/research/styles/*.html`（100 篇）；不改研究文档、脚本、SVG 与设计文档；`dist/` 为忽略产物不入库。
-- **依赖**：T08、T09、T10、T11
+- **依赖**：T09、T10、T11
 - **验收**：
   1. `python scripts/build_site.py` 生成成功且 `python scripts/build_site.py --check` 通过。
   2. `python scripts/validate.py` 全量通过。
