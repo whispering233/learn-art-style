@@ -5,8 +5,6 @@ name_zh: 童核
 name_en: Kidcore
 slug: kidcore
 category: 网络美学与亚文化
-video_timecode: "04:30"
-reference_image: references/art-styles/074.webp
 sources_count: 8
 authoritative_sources_count: 3
 verified_sources_count: 8
@@ -14,7 +12,7 @@ verified_sources_count: 8
 
 ## 1. 概览与定位
 
-编号 074，中文名童核（Kidcore），别称童年核，分类为网络美学与亚文化。时间上，它以 20 世纪 90 年代至 21 世纪初的儿童消费文化为怀旧对象，2010 年代中后期在 Tumblr 成形，2020 年前后在 TikTok、Instagram、Depop 与 Etsy 达到高峰；地域起于英语互联网，后扩散到其他平台[5][6]。一句话定义：童核是以高饱和原色、玩具与卡通图形、贴纸与串珠等童年物件为核心的网络美学与时尚风格，强调「越多越好」的明亮、拥挤、无忧。视频原句「用积木、蜡笔和塑料珠，把原色摆满画面。」把积木、蜡笔、塑料珠当作锚点，并点出「把原色摆满」的铺陈逻辑；调研确认这些材料确为童核常用母题，但本图配色比原句更偏紫粉。
+编号 074，中文名童核（Kidcore），别称童年核，分类为网络美学与亚文化。时间上，它以 20 世纪 90 年代至 21 世纪初的儿童消费文化为怀旧对象，2010 年代中后期在 Tumblr 成形，2020 年前后在 TikTok、Instagram、Depop 与 Etsy 达到高峰；地域起于英语互联网，后扩散到其他平台[5][6]。一句话定义：童核是以高饱和原色、玩具与卡通图形、贴纸与串珠等童年物件为核心的网络美学与时尚风格，强调「越多越好」的明亮、拥挤、无忧。索引提示语「用积木、蜡笔和塑料珠，把原色摆满画面。」把积木、蜡笔、塑料珠当作锚点，并点出「把原色摆满」的铺陈逻辑；调研确认这些材料确为童核常用母题，提示语只是入口而非穷尽清单。
 
 ## 2. 历史脉络与时代语境
 
@@ -48,9 +46,20 @@ verified_sources_count: 8
 | 细节密度 | 星星、心形、彩虹、笑脸、云、糖果密集重复 | 信息过载但每个元素可读，形成越多越好的喧闹 |
 | 母题与符号 | 积木、串珠、蜡笔、贴纸、毛绒、彩虹、卡通动物、零食包装 | 指向 90 年代至 2000 年代初的消费记忆，可任意拼贴 |
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地参考原图（074，仅本地分析、不入库、不引用）是堆满玩具的卧室：紫发少女坐在粉毯上，四周有彩虹圆毯、套圈、积木、蜡笔罐、串珠镜框与钩针靠垫。符合特征：一，积木、串珠、蜡笔、贴纸与彩虹高密度同框，正对视频原句的「积木、蜡笔和塑料珠」；二，彩虹、星星、爱心贴纸与手绘火箭画属 90 年代童年图库常见符号[1][8]；三，半透明珠高光、蜡笔颗粒与针织线圈并置，构成童核的触觉记忆[8]。偏离之处：画面由紫、粉、黄主导，原色只零星见于积木与套圈，整体更近日式动画糖果色，而非童核典型的白底原色满铺与贴纸拼贴；背景柔焦，缺少真实玩具的品牌与包装信息。AI 生成痕迹（不可当作风格特征）：镜框串珠大小与穿孔方向不一，局部熔连；右上角粉彩环链彼此粘连，环环穿插不成立；火箭画里彩虹与箭体线条互穿。猫耳与异色瞳属二次元设定，非童核要素。
+随包交付的 SVG 示例是一张白底满铺的童核贴纸拼贴：彩虹拱环从底部升起，三角彩旗横跨上方，木琴、蜡笔罐、扭蛋机、毛绒兔、沙滩球、串珠、积木与星星、爱心、云朵贴纸密布全幅。
+
+**符合风格特征**
+1. 童年物件满铺：蜡笔、积木、木琴、串珠、毛绒兔、扭蛋机、沙滩球同框，对应 90 年代玩具与文具母题，白底上以微旋转与贴纸白边叠压，呈「越多越好」的拥挤感。
+2. 原色主导：红、黄、蓝三原色作主体，辅以橙、绿、紫、粉、青的彩虹色，统一深蓝紫粗圆描边，平光少投影，情绪明亮。
+3. 手工符号：星星、爱心、云朵、笑脸、手绘波浪线与气泡式色块散布，粗圆轮廓和轻微旋转模拟剪贴手作。
+
+**偏离与简化**：示例是干净的数字矢量贴纸风，蜡笔颗粒只出现在手绘波浪笔触上，缺少纸纹、胶带与剪贴毛边；元素排列仍有留白、点阵底纹规整，未达到童核常见的过载密度，也没有实物照片质感。
+
+**不应作为必要特征的装饰**：彩虹拱环、淡色点阵背景与散落小圆点、星形贴纸属烘托装饰；核心是原色、童年物件与贴纸拼贴，不必固定出现彩虹拱或某种玩具。
+
+**与索引提示语的对应**：提示语「用积木、蜡笔和塑料珠，把原色摆满画面」——右下彩色积木、右侧蜡笔罐、顶部与底部串珠分别对应三项锚点，红黄蓝原色与彩虹贴纸铺满白底对应「把原色摆满」；毛绒兔、扭蛋机是补充母题。
 
 ## 6. 技法、媒介与制作流程
 
@@ -96,11 +105,11 @@ verified_sources_count: 8
 
 **简洁正向提示词**：90 年代游戏室一角，红黄蓝积木、罐装蜡笔、半透明串珠与彩虹贴纸铺满白底，粗圆描边与高饱和原色，童核拼贴。English: A 1990s playroom corner crowded with primary red, yellow and blue building blocks, a jar of crayons, translucent plastic beads and rainbow stickers on a white ground, chunky outlines and saturated colors, kidcore collage.
 
-**详细正向提示词**：A playful kidcore collage of a 1990s childhood bedroom and playroom: red, yellow and blue wooden blocks stacked beside a glass jar of thick crayons, chunky translucent plastic bead necklaces, a beaded mirror frame, rainbow stickers, smiley faces, stars, clouds and hearts, a plush bear and bunny, and a sheet of childlike crayon drawings on white paper. Saturated primary colors with rainbow and neon accents on a clean white ground, sticker-white borders, slightly rotated overlapping cut-paper layers, waxy crayon texture, glossy plastic highlights, fat rounded bubble lettering, high detail, dense more-is-more layout, bright nostalgic happy mood, flat lighting, no dark shadows.
+**详细正向提示词**：A playful kidcore collage of a 1990s childhood playroom: a rainbow arch and triangle bunting frame a colourful toy xylophone, a glass jar of thick crayons, a gumball machine, a striped beach ball, red, yellow and blue wooden building blocks, chunky translucent plastic bead necklaces and a plush bunny, surrounded by stickers of smiley faces, stars, clouds and hearts and a sheet of childlike crayon drawings on white paper. Saturated primary colors with rainbow and neon accents on a clean white ground, sticker-white borders, slightly rotated overlapping cut-paper layers, waxy crayon texture, glossy plastic highlights, fat rounded bubble lettering, high detail, dense more-is-more layout, bright nostalgic happy mood, flat lighting, no dark shadows.
 
 **负向提示词**：minimalism, muted pastels, sad beige, dark shadows, horror, distorted toys, melted beads, misspelled text, watermark, photorealistic adult, copyrighted cartoon characters, glossy AAA 3D render, thin elegant serif type.
 
-**依据声明**：本提示词依据本轮调研的童核视觉语法模板化整理，不是从参考原图反推的原 prompt；原图二次元角色与紫粉配色不属童核必要特征。
+**依据声明**：本提示词依据本次调研的童核视觉语法模板化整理，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
@@ -110,7 +119,7 @@ verified_sources_count: 8
 - 与日本的关系存在两解：评论把日本 kawaii、Decora 视为童核前身，也有资料把童核当作 TikTok 原生现象；NSS Mag 提醒 TikTok 上的童核是「纯粹而略显虚构」的版本，时装系列会稀释它[6]。
 - 数据口径不一：Etsy 同比 2,439%、Pinterest 增长 19 倍、Depop 各项增幅均为媒体转引平台口径[4][5]，未获平台原始报告，统计时段也不同，不能直接并列比较。
 - 未核实项：Lisa Frank 创立于 1979 年及 90 年代高峰仅见搜索摘要；Convergence 期刊 2024 年「#nostalgiacores」论文与「core aesthetics」相关外文论文均未成功读取正文；TikTok 话题播放量数据仅见搜索摘要。
-- 样本与语言局限：中文网络资料常把童核与梦核混称，本文按英语社群定义处理；参考原图为 AI 生成的风格示意，不是历史作品，图内角色与渲染方式不代表童核史实（仅本地分析）。
+- 样本与语言局限：中文网络资料常把童核与梦核混称，本文按英语社群定义处理；视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。
 
 - [1] Victoria and Albert Museum. 8 Most Popular 90s Toys and Collectibles. https://www.vam.ac.uk/mused/random/8-most-popular-90s-toys-and-collectibles/. 访问日期：2026-12-25. 类型：博物馆. 【已核实】. 支持：90 年代玩具清单（巴斯光年、丁丁、千年隼、菲比精灵、电子宠物、皮卡丘毛绒、辣妹合唱团娃娃）在 Young V&A 的收藏。
 - [2] Victoria and Albert Museum. Bolderwagen (beach buggy), designed by Gerrit Thomas Rietveld. https://collections.vam.ac.uk/item/O89395/bolderwagon-beach-buggy-rietveld-gerrit-thomas/. 访问日期：2026-12-25. 类型：博物馆. 【已核实】. 支持：德·斯蒂尔原色与几何的儿童玩具设计（1918/1923 年设计，约 1968 年复制，Young V&A 藏，编号 CIRC.85-1975）。

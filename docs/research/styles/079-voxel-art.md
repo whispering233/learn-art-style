@@ -5,8 +5,6 @@ name_zh: 体素
 name_en: Voxel art
 slug: voxel-art
 category: 数字艺术与游戏美术
-video_timecode: "04:43"
-reference_image: references/art-styles/079.webp
 sources_count: 14
 authoritative_sources_count: 7
 verified_sources_count: 5
@@ -16,7 +14,7 @@ verified_sources_count: 5
 
 ## 1. 概览与定位
 
-编号 079，中文名「体素」，英文名 Voxel art，又称体素艺术、方块艺术，归入数字艺术与游戏美术。它不是流派或运动，而是以等大立方体为最小单位、在三维网格上堆叠造型的数字媒介风格：形体、场景与光影都被拆成同尺寸方块，轮廓与曲面由阶梯状边界形成。视频时间码 04:43，原句「把空间拆成有体积的小方块，轮廓随方块改变。」点出两个核心：体素是有体积的像素，方块堆叠直接决定轮廓的锯齿。本报告将其作为索引线索，并补充其技术前史、工具生态与 AI 生成语境。
+编号 079，中文名「体素」，英文名 Voxel art，又称体素艺术、方块艺术，归入数字艺术与游戏美术。它不是流派或运动，而是以等大立方体为最小单位、在三维网格上堆叠造型的数字媒介风格：形体、场景与光影都被拆成同尺寸方块，轮廓与曲面由阶梯状边界形成。索引提示语「把空间拆成有体积的小方块，轮廓随方块改变。」点出两个核心：体素是有体积的像素，方块堆叠直接决定轮廓的锯齿。本报告将其作为索引线索，并补充其技术前史、工具生态与 AI 生成语境。
 
 ## 2. 历史脉络与时代语境
 
@@ -52,25 +50,20 @@ verified_sources_count: 5
 - **细节密度**：以最少方块数换取最高辨识度，密集花纹区与空白墙面互为节奏。
 - **母题与符号**：微缩建筑与地形、角色小雕像、机械载具；统一单元尺度带来玩具感。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-**符合体素特征之处**
+随包交付的 SVG 示例是等距视角的体素山巅天文台：深蓝夜空左上有像素化圆月与星点，山体由同一网格的等大方块层层堆起，山顶覆盖雪块，其上为青绿穹顶观测厅、外伸望远镜与下行阶梯，山坡点缀方块松树，底部铺开蓝色云海。
 
-- 长凳、台阶与拱形镜框全由等大方块拼成，弧线靠逐级错位，穹顶、立柱与水面倒影也留有方块接缝。
-- 暖橙灯笼与深蓝夜空、水面冷暖对冲；受光面偏白或暖橙，背光面偏蓝灰，接近单面一档色。
-- 少女坐在右侧台阶，左侧留出水面与远景的金色浑天仪状球体，像模型陈列；球体以方块链条拼出，是用方块近似曲线的典型做法。
+**符合风格特征**
+1. 统一方块网格：山岩、雪顶、观测厅墙体、穹顶、窗灯、台阶与松树都由等大立方体拼成，圆弧与斜边以逐层错位的方块形成阶梯轮廓。
+2. 按面分色：每个方块的顶面、左侧面、右侧面各用固定明度，如山岩顶面中灰蓝、左侧更深、右侧最暗，雪块顶白、侧灰，拐角压深，没有渐变与描边。
+3. 暖冷对照：观测厅与门灯的暖橙窗光、望远镜镜头的奶黄高光点亮深蓝山夜，冷蓝云海与星空作底，统一网格尺度带来玩具模型感。
 
-**偏离与简化**
+**偏离与简化**：夜空采用连续渐变，窗灯与镜头外有柔和径向光晕；月亮用更小的七像素方块、云海用大块横向色带，与山体方块尺度不统一。
 
-- 人物没有方块化：长发、五官与蕾丝由平滑的二次元线条和渐变画成，只留少量像素感；花藤、灯笼与水面波光也偏手绘。按体素规则，人物本应由同一网格的方块组成。
+**不应作为必要特征的装饰**：天文台题材、穹顶望远镜、松树、像素月亮、云海与暖色光晕都属场景选择；核心是统一立方网格与按面分色，换成别的建筑同样成立。
 
-**AI 生成痕迹（不可当作风格特征）**
-
-- 镜中倒影与本体姿态、发饰不对应，镜框边缘方块排列局部混乱；花朵为重复星形模板，属生成图的一致性与复用痕迹，不能当作规范体素花。
-
-**与原句的对应及声明**
-
-- 原句「把空间拆成有体积的小方块，轮廓随方块改变」对应建筑、道具与水面，人物未按此处理，可见原句是对整体风格的概括。参考原图仅作本地分析、不入库；它是 AI 生成的风格示意，不是历史作品。
+**与索引提示语的对应**：提示语「把空间拆成有体积的小方块，轮廓随方块改变」——山巅天文台由等大方块堆成，山脊、穹顶与台阶轮廓随方块错位呈阶梯状，体积感来自各面明度。
 
 ## 6. 技法、媒介与制作流程
 
@@ -144,30 +137,30 @@ verified_sources_count: 5
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 等大立方体搭成的微缩庭园：石阶、拱形镜框、灯笼、花藤、浑天仪状球体与少女 | equal-sized cubes, miniature night garden, stone stairs, arched mirror, lanterns, armillary sphere, seated girl |
-| 构图与空间 | 等距或略俯视的平行投影，主体偏右置于台阶，左侧留出水面与远景 | isometric projection, subject on right, open water on left, layered depth, model-stage layout |
+| 主体与母题 | 等大立方体搭成的山巅天文台：雪顶、青绿穹顶观测厅、外伸望远镜、下行阶梯、方块松树与云海 | equal-sized cubes, mountaintop observatory, snow-capped peak, teal dome, telescope, descending stairs, blocky pine trees, sea of clouds |
+| 构图与空间 | 等距平行投影，天文台居雪顶中央，阶梯向右下延伸，底部铺开云海 | isometric projection, observatory centered on snowy summit, stairs descending to the right, sea of clouds below, model-stage layout |
 | 媒介、笔触与材质 | 体素网格堆叠，面为无笔触平色块，边缘呈阶梯状，可加方块级浮雕与路径追踪光照 | voxel grid, flat per-face colors, stair-stepped edges, voxel relief, path-traced lighting |
-| 色彩与光影 | 有限调色板约八色，每面一档明度；暖橙灯光对深蓝夜色与水面，方块拐角加深 | limited palette, per-face shading, warm orange glow vs deep blue night, corner ambient occlusion |
-| 氛围与情绪 | 安静、梦幻、玩具感的夜间庭园，温暖与冷冽并存 | cozy, dreamlike, toy-like, quiet, whimsical |
+| 色彩与光影 | 有限调色板，每面一档明度；暖橙窗灯与镜头高光对深蓝夜空、冷蓝云海，方块拐角加深 | limited palette, per-face shading, warm orange window glow and lens highlight vs deep blue night and cold blue clouds, corner ambient occlusion |
+| 氛围与情绪 | 安静、清冷、玩具感的夜间山巅，温暖窗光与冷冽夜色并存 | quiet, crisp, toy-like, dreamy, warm windows against cold night |
 | 负向词与避开项 | 平滑曲面、连续渐变、非统一方块网格、写实照片质感、运动模糊、水印与乱码文字 | smooth curves, continuous gradients, uneven voxel sizes, photorealistic grain, motion blur, watermark, garbled text |
 
 **简洁正向提示词**
 
-中文：等距视角的体素微缩夜间庭园，等大方块堆出石阶、拱形镜框、灯笼与浑天仪，暖橙灯光映深蓝水面，一位少女坐在台阶上。
+中文：等距视角的体素山巅天文台，等大方块堆出雪顶、青绿穹顶观测厅、望远镜与阶梯，暖橙窗灯点亮深蓝夜空，底部是冷蓝云海。
 
-English: Isometric voxel diorama of a moonlit garden, equal-sized cubes building stone steps, an arched mirror, lanterns and an armillary sphere, warm orange light on deep blue water, a girl seated on the steps.
+English: Isometric voxel diorama of a mountaintop observatory, equal-sized cubes building a snowy summit, a teal dome, a telescope and stairs, warm orange windows glowing against a deep blue night sky above a cold blue sea of clouds.
 
 **详细正向提示词**
 
-English: Voxel art of a miniature night conservatory in isometric projection, everything built from equal-sized cubes on one strict grid. A white block-built bench and stair rises on the right; an arched mirror of stair-stepped voxels reflects a seated girl with long hair. Hanging lanterns, a golden armillary sphere made of cube chains and climbing orange flowers frame the scene. The left opens onto still blue water with blocky reflections and a distant vaulted glass dome. Limited palette of about eight hues, warm orange candle and lantern glow against deep blue night, per-face shading, darker ambient occlusion at block corners, flat untextured cube surfaces with small voxel relief. Cozy, dreamlike, toy-like mood, crisp readable silhouette, path-traced voxel render.
+English: Voxel art of a mountaintop observatory in isometric projection, everything built from equal-sized cubes on one strict grid. A snow-capped peak of stepped blocks rises above a sea of blocky blue clouds; on its summit stands a small observatory with a teal dome, an extended telescope tube with a warm lens, glowing orange windows and a door, with blocky stairs descending the slope. Blocky pine trees cling to the mountain, a pixelated round moon and scattered stars hang in the deep navy sky. Limited palette of about eight hues, warm orange lamplight against cold blue night, per-face shading with the top face brightest, darker ambient occlusion at block corners, flat untextured cube surfaces, crisp readable silhouette, path-traced voxel render.
 
 **负向提示词**
 
-smooth curves, rounded surfaces, continuous gradients, uneven voxel sizes, non-cubic geometry, photorealistic textures, motion blur, depth of field, watermark, signature, garbled text, distorted mirror reflection
+smooth curves, rounded surfaces, continuous gradients, uneven voxel sizes, non-cubic geometry, photorealistic textures, motion blur, depth of field, watermark, signature, garbled text, smooth moon disc
 
 **依据声明**
 
-以上提示词为模板化整理：依据第 4、5 节归纳的视觉语法（统一方块网格、阶梯轮廓、有限调色板、按面明暗、暖冷对冲）与参考图观察写成，属模板化转写，不是从参考原图反推的原始提示词。
+以上提示词为模板化整理：依据第 4、5 节归纳的视觉语法（统一方块网格、阶梯轮廓、有限调色板、按面明暗、暖冷对冲）写成，属模板化转写，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 

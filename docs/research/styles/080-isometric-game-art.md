@@ -5,8 +5,6 @@ name_zh: 等距游戏美术
 name_en: Isometric game art
 slug: isometric-game-art
 category: 数字艺术与游戏美术
-video_timecode: "04:46"
-reference_image: references/art-styles/080.webp
 sources_count: 12
 authoritative_sources_count: 10
 verified_sources_count: 11
@@ -20,7 +18,7 @@ verified_sources_count: 11
 
 **一句话定义**：用平行投影把三维场景压到二维画面，平行线保持平行、没有灭点，物体不随距离缩小，整幅图像一张可拼接的游戏地图。
 
-**视频原句**：「用平行投影，让远近的台阶与人物保留相近尺度。」它点出核心约束：没有近大远小，空间靠网格、遮挡与三面明暗来读。需补充的是，游戏界所称的等距多为二轴测（dimetric），像素游戏更常取 2:1 斜率（约 26.6°）[1][6]。
+**索引提示语**：「用平行投影，让远近的台阶与人物保留相近尺度。」它点出核心约束：没有近大远小，空间靠网格、遮挡与三面明暗来读。需补充的是，游戏界所称的等距多为二轴测（dimetric），像素游戏更常取 2:1 斜率（约 26.6°）[1][6]。
 
 ## 2. 历史脉络与时代语境
 
@@ -64,21 +62,20 @@ verified_sources_count: 11
 | 细节密度 | 高密度但受网格约束：每块瓦片都有信息，单体按 1×1、2×2、3×3 格分级，大场景靠模块复制 [2][4]。 |
 | 母题与符号 | 阶梯、高台、栏杆、拱廊、棋盘地面与地牢房间；台阶是表达高差与可通行性的基本符号 [1][2]。 |
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-参考图 `080.webp` 为 16:9 日系插画：云海上的白色大理石露台与拱廊，中景一道橙红砖环形楼梯，左侧圆台立着金色浑天仪，中部站着一位抱书少女。
+随包交付的 SVG 示例是一间等距地牢石室：2:1 菱形地砖铺成菱形地面，石墙竖直立起，中央多层石台带台阶、拱门、青绿挂旗与金边地毯，点缀火盆、木箱与碎石，前景站着银甲小骑士与绿色史莱姆。
 
-**符合等距游戏美术的特征**
-1. 地砖接缝沿两组斜向平行线延伸，立柱竖直，线条到远处不汇于灭点。
-2. 环形楼梯踏步等宽，与近景小台阶尺寸接近，没有近大远小。
-3. 左侧圆台、右侧拱券与云中柱廊同一比例，人物与建筑同尺度，像沙盘精灵。
-4. 大理石顶白、侧灰紫，砖阶顶亮、立面暗，符合方块三面分色，右下有硬边树影。
+**符合风格特征**
+1. 平行投影无灭点：地面两组斜向平行线构成菱形瓦片，所有竖边保持垂直，线条到远处不汇聚；台阶踏步、墙体与两个小精灵尺寸相近。
+2. 三面分色与统一主光：每块石砖、石台与台阶顶面最亮，左、右侧面分别用中灰与紫灰，全图共用左上方平行光，阴影为沿网格的硬边深蓝多边形。
+3. 像素硬边与受限配色：边缘为关闭抗锯齿的阶梯直线，2:1 斜边规整；冷灰石色配青绿旗帜、金色镶边与火盆暖橙点缀。
 
-**偏离与简化**：光影用柔和渐变、泛光与云雾柔化，云层带空气透视，削弱硬边三阶色；人物按日系立绘比例，并非网格化的小人。
+**偏离与简化**：示例是纯矢量重绘的高细节像素风，密度高于早期等距像素游戏；地砖与墙体没有可复用瓦片边界，更像等距概念场景，而非可直接拼装的游戏地图。
 
-**AI 生成痕迹（不可当风格特征）**：环形楼梯无起点与支撑、梯段走向矛盾；栏杆柱距不匀；拱廊柱础被云吞没；浑天仪环圈互相穿插；握书手指粘连；树影与受光方向不一致。
+**不应作为必要特征的装饰**：火盆火焰、拱门、旗帜、地毯花纹、木箱与史莱姆属地牢题材装饰；核心是平行投影、2:1 网格、竖直边、三面分色与同尺度，换成城市或房间同样成立。
 
-**与视频原句的对应**：平行投影对应地砖两组平行斜线与竖直立柱，相近尺度对应踏步等宽与人物、建筑同比例。原图仅作本地分析，不入库、不引用。
+**与索引提示语的对应**：提示语「用平行投影，让远近的台阶与人物保留相近尺度」——菱形地砖与竖直石墙是无灭点平行投影，平台与近处台阶踏步等宽，小骑士、史莱姆与建筑保持相近尺度。
 
 ## 6. 技法、媒介与制作流程
 
@@ -114,7 +111,7 @@ verified_sources_count: 11
 **影响领域**
 - **游戏**：从街机、8 位电脑到策略、战棋与角色扮演，形成一整套类型语法 [1][2][3]；今天仍是独立与像素作品的常用取景 [5]。
 - **平面设计与插画**：eBoy 把等距像素城市做成海报、服装与品牌合作 [4]；塩谷歩波把建筑轴测图法用于书籍与展览 [11]。
-- **数字工具与图像生成**：引擎把等距瓦片标准化为 Cell Size 选项 [9]，教程把 2:1 规则写成步骤 [10]；生成模型常把等距当风格词，却易混入透视与柔光（本图即如此，属研究推断）。
+- **数字工具与图像生成**：引擎把等距瓦片标准化为 Cell Size 选项 [9]，教程把 2:1 规则写成步骤 [10]；生成模型常把等距当风格词，却易混入透视与柔光（属研究推断）。
 
 ## 9. 常见误区与识别要点
 
@@ -122,7 +119,7 @@ verified_sources_count: 11
 1. **凡斜着看的都叫等距**：错在术语泛化，多数游戏是二轴测，真等距要三轴 120° 且同比例 [1][6]。
 2. **等距必由三维渲染**：错在它可以是像素瓦片、预渲染精灵或正交三维 [1][6]。
 3. **没有透视就不必管空间**：错在去掉大小线索后遮挡与排序决定一切，排序错乱即破坏可信度 [1]。
-4. **把柔光与动漫人物当风格要素**：错在那属于与日系插画的混合，本参考图即例。
+4. **把柔光与动漫人物当风格要素**：错在那属于与日系插画的混合，并非等距语法本身。
 5. **2:1 的 26.6° 是画错**：错在它是像素画为避开 30° 线抖动的主动标准 [10]。
 
 **识别要点**
@@ -155,24 +152,24 @@ verified_sources_count: 11
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 等距排列的台阶、高台、栏杆、拱廊与小型人物，可拼接的关卡组件 | isometric staircase, terraced platform, balustrade, arcade, small character sprite, modular game assets |
-| 构图与空间 | 平行投影、无灭点，地砖沿两组斜向平行线铺开，竖边垂直，远近同尺度 | parallel projection, no vanishing point, 2:1 dimetric grid, vertical edges stay vertical, constant scale |
+| 主体与母题 | 等距地牢石室：菱形地砖、竖直石墙、多层石台、台阶、拱门、旗帜、火盆、小骑士与史莱姆精灵 | isometric dungeon room, diamond floor tiles, vertical stone walls, stepped dais, stairs, archway, banners, braziers, small knight and slime sprites |
+| 构图与空间 | 平行投影、无灭点，2:1 菱形地砖沿两组斜向平行线铺开，竖边垂直，远近同尺度 | parallel projection, no vanishing point, 2:1 dimetric diamond grid, vertical edges stay vertical, constant scale |
 | 媒介、笔触与材质 | 像素硬边瓦片或预渲染精灵，2:1 阶梯边线，顶面与两侧各一色，可平铺 | pixel art tiles, pre-rendered sprite, crisp 2:1 pixel edges, no anti-aliasing, three-tone faces, tileable texture |
-| 色彩与光影 | 单一主光的平行光，三阶明暗，硬边投影，受限调色板 | single directional key light, three value steps, hard cast shadows, limited palette |
-| 氛围与情绪 | 有序、清晰、工整，带沙盘的可掌控感 | orderly, readable, tidy, diorama-like, calm, miniature world feeling |
+| 色彩与光影 | 单一主光的平行光，三面分色三阶明暗，硬边投影，冷灰石色配青绿与金色 | single directional key light, three-tone faces, hard cast shadows, cold grey stone with teal and gold accents |
+| 氛围与情绪 | 有序、清晰、工整，带沙盘与地下城探索的可掌控感 | orderly, readable, tidy, diorama-like, dungeon-crawl atmosphere |
 | 负向词与避开项 | 灭点、透视压缩、空气透视、景深模糊、柔光泛光、渐变 | vanishing point, perspective foreshortening, atmospheric haze, depth of field, soft bloom, gradients |
 
 **简洁正向提示词**
-中文：等距视角的阶梯露台与拱廊，平行投影无灭点，远近台阶与人物同样大小，每个方块顶亮侧暗，像素边缘干净。
-English: An isometric terraced arcade with stairs, parallel projection with no vanishing point, near and far steps and figure at the same scale, three-tone faces on every block, crisp pixel edges.
+中文：等距视角的地牢石室，平行投影无灭点，近处台阶与平台上的人物保持相近尺度，每块石砖顶亮侧暗，像素边缘干净。
+English: An isometric dungeon room with diamond floor tiles, parallel projection with no vanishing point, near stairs and small sprites kept at the same scale, three-tone faces on every stone block, crisp pixel edges.
 
 **详细正向提示词**
-English: An isometric pixel-art diorama of a classical terraced arcade floating among clouds, drawn on a strict 2:1 dimetric grid so every parallel edge stays parallel and no vanishing point appears. Near and far staircases keep the same step size, and a small character sprite is drawn at the same scale as the columns. Every block shows three faces: a bright top, a mid-tone left side and a shaded right side, lit by one parallel key light with hard cast shadows. Tileable floor tiles, crisp non-antialiased pixel edges, limited palette of cream, lavender and warm terracotta, orderly and readable like a strategy-game map.
+English: An isometric pixel-art diorama of a small dungeon chamber, drawn on a strict 2:1 dimetric grid so every parallel edge stays parallel and no vanishing point appears. Diamond floor tiles spread between vertical stone walls; a stepped stone dais with short stairs, an archway, teal banners with gold trim, a patterned rug, braziers, crates and rubble fill the room, with a small knight sprite and a green slime at the same scale as the architecture. Every block shows three faces: a bright top, a mid-tone left side and a shaded right side, lit by one parallel key light from the upper left with hard cast shadows falling along the grid. Cold grey stone palette with teal, gold and warm orange fire accents, crisp non-antialiased pixel edges, dark navy background, orderly and readable like a strategy-game map.
 
 **负向提示词**
 vanishing point, perspective convergence, foreshortening, atmospheric haze, soft bloom, depth of field, smooth gradients, anti-aliased diagonal edges, inconsistent tile directions, impossible staircase loops, fused details, painterly brushwork, photorealistic textures
 
-**依据声明**：本提示词为模板化整理，依据本次调研第 4、6 节归纳的视觉语法，不是从参考原图反推的原 prompt；中英文对应。
+**依据声明**：本提示词为模板化整理，依据本次调研第 4、6 节归纳的视觉语法，非对既有图像或原始提示词的逆向转写；中英文对应。
 
 ## 12. 参考资料与证据核验
 
@@ -194,4 +191,4 @@ vanishing point, perspective convergence, foreshortening, atmospheric haze, soft
 - **首作之争**：英文版维基以 1982 年 1 月的《Zaxxon》为国际起点 [1]，乌克兰语版指出 Data East 的《Treasure Island》早在 1981 年 9 月已在日本推出 [5]；两者分指不同市场，本文并列保留。
 - **趋势判断**：英文版维基称等距因图形系统增强而变得不那么常见 [1]，乌克兰语版却强调独立游戏中的复兴 [5]；本文折中为"主流系列转向三维、手工路线在独立与像素领域延续"（属研究推断）。
 - **术语指认**：Larochelle 把初代《SimCity》列为斜投影例子 [6]，而《SimCity 2000》的记载是近等距二轴测 [2]；两者分指不同作品，也说明"等距"标签常被泛指。
-- **缺口**：Farish 1822 年的具体提法只见检索摘要，标【未核实】[12]；参考图为 AI 生成示意，不能当历史作品；该领域缺少博物馆馆藏级的原始游戏美术资料，权威来源以百科、学术期刊与引擎官方手册为主；《EGA》一文仅读到摘要与关键词，正文例证与图版尚待核查。
+- **缺口**：Farish 1822 年的具体提法只见检索摘要，标【未核实】[12]；视觉示例为原创 SVG 示意，非历史作品，不作为史实证据；该领域缺少博物馆馆藏级的原始游戏美术资料，权威来源以百科、学术期刊与引擎官方手册为主；《EGA》一文仅读到摘要与关键词，正文例证与图版尚待核查。

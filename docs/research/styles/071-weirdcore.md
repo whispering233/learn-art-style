@@ -5,8 +5,6 @@ name_zh: 怪核
 name_en: Weirdcore
 slug: weirdcore
 category: 网络美学与亚文化
-video_timecode: "04:22"
-reference_image: references/art-styles/071.webp
 sources_count: 9
 authoritative_sources_count: 4
 verified_sources_count: 8
@@ -19,7 +17,7 @@ verified_sources_count: 8
 - **编号与名称**：071，中文名「怪核」，英文名 Weirdcore；社群文献中亦见 Oddcore、Strangecore 等别名 [4]。
 - **类别与时空**：网络美学与亚文化；约 2010 年代中后期出现于英语互联网，2010 年代末至 2020 年代早期扩散到 Tumblr、Reddit、Discord、YouTube 与 TikTok [1][2][6]。
 - **一句话定义**：一种以业余或低质量摄影、原始数字图形、粗劣编辑与图像压缩为中心的超现实主义网络美学，用来制造混乱、迷失、疏离、不安与怀旧 [1][2]。
-- **视频原句**：「粗糙的拼贴和错放的眼睛打断熟悉场景。」这句话给出三个入口——粗糙拼贴手法、眼睛母题，以及日常场景被陌生化的效果；它是索引式提示，并不意味着眼睛与文字是构成该风格的必要条件 [2]。
+- **索引提示语**：「粗糙的拼贴和错放的眼睛打断熟悉场景。」这句话给出三个入口——粗糙拼贴手法、眼睛母题，以及日常场景被陌生化的效果；它是索引式提示，并不意味着眼睛与文字是构成该风格的必要条件 [2]。
 
 ## 2. 历史脉络与时代语境
 
@@ -57,21 +55,20 @@ verified_sources_count: 8
 | 细节密度 | 背景整体稀疏寡淡，关键处突然堆叠文字、重复图案或不完整图形，留下「没做完」的痕迹 |
 | 母题与符号 | 眼睛、门洞、走廊、云与天空、旧界面窗口、黑影人形，以及缺少上下文的短句 [2][3] |
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本节仅基于本地参考图 `references/art-styles/071.webp` 的观察，原图不入库，也不在任何产物中引用或嵌入。
+随包交付的 SVG 示例是一间深夜无人的旧公寓电梯厅：苍绿墙裙与青绿瓷砖地面上亮着一根过曝荧光灯管，半开的电梯门缝漏出品红光，左上悬浮一颗粉紫像素眼睛，右上贴着亮绿像素阶梯边框与一扇空白旧式对话框。
 
 **符合风格特征**
-1. 熟悉的日常商业空间被清空：蓝色地毯、成排空货架、天花格栅灯与墙面卡通云朵壁画，看不到人，属于典型的阈限空间式布景，对应原句的「熟悉场景」。
-2. 粗糙拼贴：画面正中贴着一个亮绿色像素阶梯边框，框内嵌一张普通办公室照片，尺度、光线与周边卖场都不匹配，对应「粗糙的拼贴」。
-3. 错放的眼睛：右上角悬浮一颗巨大的粉紫色像素化眼睛，没有面孔承托，也没有投影，对应「错放的眼睛」。
-4. 低质数字感：眼睛与绿框的锯齿、色彩溢出，背景的过饱和蓝与白墙，共同指向旧网络图像质感。
+1. 熟悉场景被清空：电梯半开、门缝漏光、荧光灯平光过曝，无人且有过渡空间的不安，对应提示语的「熟悉场景」。
+2. 粗糙拼贴：右上亮绿像素框内嵌暖黄客厅片段，尺度与光线同电梯厅不符；左上粉紫像素眼睛无面孔承托也无投影，是「错放的眼睛」。
+3. 低质数字感：硬边像素阶梯、品红与青色错位边、旧式灰色窗口与压缩块纹理并置，指向旧网络图像质感。
 
-**偏离与简化**
-左侧的紫发猫耳少女是完成度很高的二次元插画形象，与怪核「业余低质量摄影＋原始图形」的语汇不符；它更像生成模型自带的动漫角色图层，而不是风格要素 [2]。
+**偏离与简化**：画面偏对称整洁，绿色像素框与对话框块面规整、边缘锐利，缺少严重压缩色带与手抖抠图残边；配色偏统一冷绿加霓虹，不如典型怪核杂乱褪色。
 
-**AI 生成痕迹（不可当风格特征模仿）**
-货架单元与天花灯格排列不齐；绿色边框的「像素阶梯」块面大小不一，并非真实像素网格；眼睛方块方向混乱；人物发丝与绿框边缘互相穿插；裙摆星形饰件重复黏连。这些是模型对「像素边框」「悬浮眼睛」的近似拼接。
+**不应作为必要特征的装饰**：墙面白色卡通云朵、暖黄客厅陈设与左侧黑色人影属于场景布置，可替换或省略；提示语只强调拼贴与错放眼睛，并不要求云朵、对话框或特定电梯厅。
+
+**与索引提示语的对应**：提示语「粗糙的拼贴和错放的眼睛打断熟悉场景」——空电梯厅是被打断的熟悉场景，绿色像素框内客厅是粗糙拼贴，左上粉紫眼睛是错放的眼睛；但眼睛与文字并非必要条件 [2]。
 
 ## 6. 技法、媒介与制作流程
 
@@ -96,7 +93,7 @@ verified_sources_count: 8
 | 维度 | 怪核 | 对照风格 | 判别点 |
 | :--- | :--- | :--- | :--- |
 | 情绪 | 冷、错位、轻度压迫 | 梦核：柔和、空灵、怀旧 | 怪核更「不对劲」，梦核更「像梦」[3][6] |
-| 手法 | 主动叠字、剪贴、涂黑 | 阈限空间：以原图为主 | 阈限空间可无后期，怪核几乎必编辑 [6] |
+| 手法 | 主动叠字、剪贴、涂黑 | 阈限空间：以原始照片为主 | 阈限空间可无后期，怪核几乎必编辑 [6] |
 | 质感 | 低分辨率加压缩 | 故障艺术：数字错误本身 | 故障艺术强调信号错误，怪核强调拼贴编辑 [2] |
 
 ## 8. 跨文化比较与影响
@@ -138,20 +135,20 @@ verified_sources_count: 8
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 空无一人的超市、走廊或教室，悬浮的单只眼睛，门洞，旧显像管显示器，无上下文短句 | empty big-box store, lone floating eye, doorway, old CRT monitor, cryptic caption |
-| 构图与空间 | 平视广角、大片空场、主体偏离中心、拼贴层互相错位 | eye-level wide shot, empty space, off-center subject, mismatched collage layers |
-| 媒介、笔触与材质 | 低保真数码照片、低分辨率、JPEG 压缩块、像素阶梯边、剪贴画与默认系统字体 | lo-fi digital photo, low resolution, JPEG artifacts, pixelated edges, clip art, default system font |
-| 色彩与光影 | 荧光灯平光、过曝白墙、高饱和品红与荧光绿点缀、褪色的蓝 | flat fluorescent light, blown-out white walls, saturated magenta and neon green accents, faded blue |
+| 主体与母题 | 空无一人的旧公寓电梯厅、门缝漏出的品红光、悬浮的粉紫像素眼睛、亮绿像素阶梯边框内的暖黄客厅片段、空白旧式对话框 | empty old apartment elevator lobby, lone floating pixel eye, bright green stepped pixel border framing a warm living room snapshot, blank old dialog window |
+| 构图与空间 | 平视、电梯居中的空场、拼贴块偏置悬空、尺度与光线错位 | eye-level shot, centered elevator doors in an empty lobby, off-center pasted collage panels, mismatched scale and light |
+| 媒介、笔触与材质 | 低保真数码照片、低分辨率、JPEG 压缩块、像素阶梯边、旧式系统窗口与默认界面 | lo-fi digital photo, low resolution, JPEG artifacts, pixelated edges, old system dialog window, default UI |
+| 色彩与光影 | 苍绿墙裙、过曝荧光灯、高饱和品红与荧光绿点缀、暗角与扫描纹理 | faded teal wainscot, blown-out fluorescent light, saturated magenta and neon green accents, vignette and scan texture |
 | 氛围与情绪 | 熟悉却不对劲、怀旧、迷失、轻微不安 | uncanny familiarity, nostalgia, disorientation, quietly unsettling |
 | 负向词与避开项 | 高精度动漫插画、干净商业摄影、血腥怪物、精致电影光 | high-detail anime illustration, clean stock photo, gore monster, polished cinematic lighting |
 
-**简洁正向提示词**：中文：空无一人的蓝色卖场里，贴着一个亮绿色像素边框和一颗悬浮的像素眼睛，粗糙压缩，像旧网络图片。English: An empty blue big-box store interrupted by a crude green pixel border and a single floating pixelated eye, heavily compressed like an old internet image.
+**简洁正向提示词**：中文：深夜无人的旧公寓电梯厅里，门缝漏出品红光，左上悬浮一颗粉紫像素眼睛，右上贴着亮绿像素边框与空白旧式对话框，粗糙压缩，像旧网络图片。English: An empty old apartment elevator lobby at night with magenta light leaking from the doors, a floating pink-purple pixel eye and a bright green stepped pixel border beside a blank old dialog window, heavily compressed like an old internet image.
 
-**详细正向提示词**：English: Amateur low-resolution digital photograph of an empty big-box store at night, blue carpet, rows of bare grey shelving, humming fluorescent ceiling lights and a faded cartoon cloud mural. A single oversized pixelated human eye floats in the upper right corner, slightly out of scale and casting no shadow. A crude bright green stepped pixel border is pasted in the centre of the frame, enclosing a mismatched snapshot of a small office. Plain default sans-serif caption reads "where did the time go". Heavy JPEG compression, visible macroblocks, blown-out highlights, slight colour bleed, off-kilter perspective, no people, quiet uncanny nostalgia.
+**详细正向提示词**：English: Amateur low-resolution digital photograph of an empty old apartment elevator lobby at night, faded teal tiled walls, a single overexposed fluorescent tube on the ceiling, half-open elevator doors leaking a bright magenta slit of light. A single oversized pink-purple pixelated eye floats in the upper left corner, slightly out of scale and casting no shadow. In the upper right a crude bright green stepped pixel border is pasted over the wall, enclosing a mismatched warm yellow living room snapshot, next to a blank grey old-style dialog window. Heavy JPEG compression, visible macroblocks, blown-out highlights, slight colour bleed, off-kilter perspective, no people, quiet uncanny nostalgia.
 
 **负向提示词**：English: high-detail anime illustration, clean stock photo, gore, monster, cinematic lighting, sharp HDR, professional typography, flawless perspective, extra limbs, watermark
 
-**依据声明**：以上提示词系基于本次调研归纳的视觉语法所做的模板化整理，并非从参考原图反推的原始提示词。
+**依据声明**：以上提示词系基于本次调研归纳的视觉语法所做的模板化整理，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 

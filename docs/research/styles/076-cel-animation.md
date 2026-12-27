@@ -5,8 +5,6 @@ name_zh: 赛璐珞分层动画
 name_en: Cel animation
 slug: cel-animation
 category: 动画
-video_timecode: "04:35"
-reference_image: references/art-styles/076.webp
 sources_count: 14
 authoritative_sources_count: 11
 verified_sources_count: 7
@@ -16,7 +14,7 @@ verified_sources_count: 7
 
 赛璐珞分层动画（Cel animation，又译赛璐珞动画、透明片动画）编号 076，类别动画：一套工业化手绘动画工艺及其视觉惯例，1910 年代中期在美国定型，1930—1990 年代是美、日、中、欧商业动画的默认做法，1990 年代末被数码上色与合成取代【8】【12】。定义：运动角色画在可更换的透明赛璐珞或醋酸片上，正面墨线、背面填色，叠在独立绘制的背景板前逐格拍摄。
 
-视频原句「透明片承载人物线与色，手绘背景在后方独立成层。」点出两个支点：人物的线与色拆到可更换的透明片上，换片即可改动作；背景是独立成层的另一件作品，自带笔触与光影，与人物层形成材质差。
+索引提示语「透明片承载人物线与色，手绘背景在后方独立成层。」点出两个支点：人物的线与色拆到可更换的透明片上，换片即可改动作；背景是独立成层的另一件作品，自带笔触与光影，与人物层形成材质差。
 
 ## 2. 历史脉络与时代语境
 
@@ -51,16 +49,20 @@ verified_sources_count: 7
 - 细节密度：静止层画一次可反复用，动层与配角被简化；《白蛇传》动画 65213 枚对原画 16474 枚，即繁简分配的结果【7】。
 - 母题与符号：童话、冒险、都市日常与科幻通用；可回收的背景、道具与停格层本身即是风格语汇。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-参考图 076.webp 是 AI 生成的风格示意：站台上持书的橙发少女，左上有圆形反射镜，远处铁轨与山城、蓝天积云。原图仅本地分析，存于被忽略目录，不入库、不引用。
+随包交付的 SVG 示例是月夜渔港：深蓝星空与圆月下，木栈桥伸向前景，左侧灯塔射出光束，右侧一排亮窗村舍，前景一条带定位孔的半透明赛璐珞片上，站着提灯的黄雨衣孩子。
 
-- 符合一：人物以干净统一的墨线勾边，肤色、发束与衣裙是均匀平涂色块加一档硬边阴影，对应「透明片承载人物线与色」。
-- 符合二：背景独立成层且更具绘画性，遮棚木梁、窗格、站台、山体与云皆不透明笔触与混色，质地高于人物且不共享笔触。
-- 符合三：层次清楚，镜框与柱、人物、站台、轨道与远山依次后退，铁轨收束到右侧消失点；发丝高光与地面光斑的暖侧光方向一致。
-- 偏离与简化：真赛璐珞受描线与平涂约束，少有大面积柔和渐变；图中头发却有成片渐变与游离发丝，衣料纹样过密，硬边分色被数码柔化。
-- AI 痕迹：圆镜里的窗格与主画面不一致且不见主角；窗棂与栏杆接头处线条融化；柱脚斜撑结构不合理；书脊与刺绣左右不对称。这些属生成噪声，不可当风格特征。
-- 与原句的对应：原图坐实「人物层＋独立背景层」的视觉关系，却丢失透明片的物理性（片缘、叠层微灰、定位抖动），只复刻分层结果而未复刻媒介。
+**符合风格特征**
+1. 人物层墨线平涂：孩子用统一深色墨线勾边，黄雨衣、蓝帽、深蓝裤与红靴为均匀平涂色块，只加深一档硬边阴影，对应提示语的「透明片承载人物线与色」。
+2. 背景独立成层：灯塔、村舍、海面、月亮与云由数层蓝灰色块叠出，带笔触、暗部与暖窗光，与人物层净色不共享笔触，对应「手绘背景在后方独立成层」。
+3. 片层痕迹与光线统一：人物被略偏移的半透明圆角片框住，片缘、定位孔与轻微叠影可见，画面叠胶片颗粒；提灯暖光与背景窗光方向一致。
+
+**偏离与简化**：背景的水粉笔触与纸纹较克制，更接近数字矢量色块的归纳；片层只以透明框、片缘与定位孔象征，没有真实赛璐珞的颜料不均与拍摄抖动。
+
+**不应作为必要特征的装饰**：渔港、灯塔、村舍、圆月与提灯孩子这套题材，以及胶片颗粒和暗角，都不是必要特征；赛璐珞动画是可承载任意题材的分层工艺。
+
+**与索引提示语的对应**：提示语「透明片承载人物线与色，手绘背景在后方独立成层」——孩子在带定位孔的透明片上层以墨线与平涂色呈现，灯塔、村舍、海面独立成层并保留笔触。
 
 ## 6. 技法、媒介与制作流程
 
@@ -91,14 +93,14 @@ verified_sources_count: 7
 
 比较：日本体系与美国同源，却把有限动画与素材复用推到极致，以更少作画枚数支撑周播电视【3】【8 未核实】；中国上美影叠加水墨、年画与戏曲线条，使工艺服务民族形式【6】【13 未核实】；法国报告记录欧洲以 cellulo 之名沿用近六十年的脉络【12 未核实】。差别在于形象性由谁承担：美国付给摄影机与色彩，日本付给节奏与配色，中国付给造型与装饰。
 
-影响：动画与影视中，硬边分色成为动画本体语言，消退后转为怀旧母题与修复标准，东映 4K 复原《白蛇传》即以「只有赛璐珞画才有的彩色粘稠感」为目标【7】；插画与平面设计以墨线、平涂、颗粒与片层光晕组成「九〇年代动画风」；游戏业三维着色算法沿用 cel 之名（本文推断）；AI 绘图以 cel animation 为风格标签，却常如参考图般只保住分层而丢失媒介。
+影响：动画与影视中，硬边分色成为动画本体语言，消退后转为怀旧母题与修复标准，东映 4K 复原《白蛇传》即以「只有赛璐珞画才有的彩色粘稠感」为目标【7】；插画与平面设计以墨线、平涂、颗粒与片层光晕组成「九〇年代动画风」；游戏业三维着色算法沿用 cel 之名（本文推断）；AI 绘图以 cel animation 为风格标签，却常只保住分层而丢失媒介。
 
 ## 9. 常见误区与识别要点
 
 1. 把赛璐珞动画当作全部手绘动画：错在忽略媒介，纸上逐张重画背景不属此工艺。
 2. 把赛璐珞着色当作赛璐珞动画：错在它只是三维渲染着色，无片层与摄影台。
 3. 以为人物必须全无渐变、色数极少：错在历史做法允许两三档阴影与喷修，吉卜力时代已有 580 色颜料【3】。
-4. 以为数码上色即赛璐珞：错在数码消除颜料不均、片缘与定位抖动，AI 图的错位属生成噪声。
+4. 以为数码上色即赛璐珞：错在数码消除颜料不均、片缘与定位抖动；作画错位与结构失误不属于风格特征。
 
 识别要点：看人物与背景的材质差，人物无笔触、背景有笔触；看阴影是否一两档硬边；看有无叠片发灰、边缘光晕与定位抖动；看背景是否被整段重复使用；看有无片缘划痕、灰尘与胶片颗粒。
 
@@ -128,11 +130,11 @@ verified_sources_count: 7
 
 **简洁正向提示词**：中文：九〇年代赛璐珞动画静帧，平涂人物叠在不透明手绘背景前，硬边阴影、墨线均匀。English: A 1990s cel animation still, flat-colored inked character layered over an opaque hand-painted background with hard-edged shadows.
 
-**详细正向提示词**：English: A 16:9 still in the manner of 1990s cel animation. A young traveler stands in the mid-foreground of an old railway platform, drawn with even black ink outlines, flat skin and clothing colors and a single hard-edged shadow tone. The figure is layered over separately painted background planes: an opaque gouache canopy, tiled roof, curving rails, distant hills and cumulus clouds, all showing visible brushwork and paper grain. Muted grey background against a saturated character, one warm side light, faint cel sheen, dust and film grain, nostalgic broadcast mood.
+**详细正向提示词**：English: A 16:9 still in the manner of 1990s cel animation. A child in a yellow raincoat and blue hat holds a glowing lantern on a wooden pier at night, drawn with even black ink outlines, flat clothing colors and a single hard-edged shadow tone. The figure sits on a translucent cel sheet with visible edge, registration holes and faint sheen, layered over separately painted background planes: an opaque gouache lighthouse with light beams, a row of houses with warm windows, moonlit sea, clouds and stars, all showing visible brushwork and paper grain. Muted blue-grey background against a saturated character, one warm side light, dust and film grain, nostalgic broadcast mood.
 
-**负向提示词**：English: 3D render, glossy plastic shading, airbrushed gradients on characters, broken window grids, impossible mirror reflections, inconsistent light, modern flat vector icons, text, watermark.
+**负向提示词**：English: 3D render, glossy plastic shading, airbrushed gradients on characters, mismatched cel opacity, inconsistent light direction, inconsistent light, modern flat vector icons, text, watermark.
 
-**依据声明**：本提示词依据本次调研归纳的视觉语法（平涂、硬边分色、独立手绘背景、片层痕迹）模板化整理，属模板化转写，非从参考原图反推的原 prompt。
+**依据声明**：本提示词依据本次调研归纳的视觉语法（平涂、硬边分色、独立手绘背景、片层痕迹）模板化整理，属模板化转写，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
@@ -153,4 +155,4 @@ verified_sources_count: 7
 
 **矛盾与缺口**
 
-其一，「最后一部赛璐珞动画」口径不一：2007 年报道称《海螺小姐》是最后使用赛璐珞的电视动画【8 未核实】，吉卜力官方只说明自身用到《幽灵公主》【3】，另有宣传称 2000 年《人狼》为最后的手绘赛璐珞长篇（未取得一手来源），统计范围（电视与电影、全片与局部）不同。其二，多层摄影机 1933 年研发【2】与迪士尼相关系列专利的年份之间存在未核对的时间差。其三，赛璐珞「1914 年发明」的归属只见于检索摘要【12 未核实】【10 未核实】，未取得专利一手文本。其四，Met、国会图书馆、史密森学会与 CNAP 均拒绝抓取或超时，[8] 至 [14] 只依据检索摘要；[5] 的 J-STAGE 页面直连超时，正文片段经检索通道取得。其五，参考原图为 AI 生成示意，不能当作历史赛璐珞的形态证据。
+其一，「最后一部赛璐珞动画」口径不一：2007 年报道称《海螺小姐》是最后使用赛璐珞的电视动画【8 未核实】，吉卜力官方只说明自身用到《幽灵公主》【3】，另有宣传称 2000 年《人狼》为最后的手绘赛璐珞长篇（未取得一手来源），统计范围（电视与电影、全片与局部）不同。其二，多层摄影机 1933 年研发【2】与迪士尼相关系列专利的年份之间存在未核对的时间差。其三，赛璐珞「1914 年发明」的归属只见于检索摘要【12 未核实】【10 未核实】，未取得专利一手文本。其四，Met、国会图书馆、史密森学会与 CNAP 均拒绝抓取或超时，[8] 至 [14] 只依据检索摘要；[5] 的 J-STAGE 页面直连超时，正文片段经检索通道取得。其五，视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。
