@@ -3,7 +3,6 @@ import argparse
 import contextlib
 import difflib
 import html
-import json
 import os
 import re
 import sys
@@ -20,6 +19,55 @@ STYLE_ROW_RE = re.compile(
     r"^\|\s*(\d{3})\s*\|\s*\[([^\]]+)\]\(styles/(\d{3})-([a-z0-9-]+)\.md\)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(\d{2}:\d{2})\s*\|\s*(.*?)\s*\|\s*$"
 )
 VIDEO_TIMECODE_TOKEN = r"(?:对应视频时间码|视频起始时间码|视频时间码|视频时间|时间码)\s*\d{1,2}[:：]\d{2}"
+
+FORBIDDEN_TEXT = (
+    "参考视频来源",
+    "视频起始时间码",
+    "视频起始",
+    "视频时间码",
+    "视频时间",
+    "视频原句",
+    "视频句",
+    "视频说",
+    "视频主持形象",
+    "视频索引",
+    "视频参考",
+    "参考视频",
+    "来源视频",
+    "原句",
+    "BV1iV1jzqEM5",
+    "bilibili.com",
+    "参考原图",
+    "参考原图精读",
+    "视频参考原图",
+    "原图精读",
+    "参考图",
+    "原图",
+    "references/art-styles",
+    ".webp",
+    "docs/research",
+    "docs/design",
+    "docs/ui",
+    "docs/docs-map",
+    "site/svg",
+    "site/research",
+    "scripts/build_site.py",
+    "scripts/validate.py",
+    "scripts/build_package.py",
+    ".github/",
+    "AGENTS.md",
+    "source_check",
+    "researcher",
+    "不入库",
+    "不嵌入",
+    "不提交",
+    "本地分析",
+    "本地观察",
+    "产物中引用",
+    "不在产物",
+    "校验脚本",
+    "shell 工具",
+)
 
 GALLERY_SCRIPT = """(function () {
   var searchInput = document.getElementById('gallery-search');
@@ -249,7 +297,12 @@ class SiteRenderer(HTMLRenderer):
 def render_markdown(markdown_text):
     renderer = SiteRenderer()
     md = mistune.create_markdown(renderer=renderer, plugins=["table"], escape=True)
-    md.renderer.register("table_cell", render_table_cell)
+    if md is None:
+        raise BuildError("无法初始化 Markdown 渲染器")
+    renderer_api = getattr(md, "renderer", None)
+    if renderer_api is None:
+        raise BuildError("无法初始化 Markdown 渲染器")
+    renderer_api.register("table_cell", render_table_cell)
     body_html = md(markdown_text)
     return body_html, renderer.headings
 
@@ -284,6 +337,18 @@ def neutralize_video_attributions(markdown_text):
     text = markdown_text
     for old, new in replacements:
         text = text.replace(old, new)
+    return text
+
+
+def neutralize_reference_terms(markdown_text):
+    text = markdown_text.replace("参考原图精读", "视觉示例细读")
+    text = text.replace("视频参考原图", "视觉示例")
+    text = text.replace("原图精读", "视觉示例细读")
+    text = text.replace("参考原图", "视觉示例")
+    text = text.replace("参考图", "视觉示例")
+    text = re.sub(r"references/art-styles(?:/[A-Za-z0-9._-]+)?", "视觉示例", text)
+    text = re.sub(r"[A-Za-z0-9._/-]*\.webp", "视觉示例", text)
+    text = text.replace("原图", "视觉示例")
     return text
 
 
@@ -337,7 +402,8 @@ def render_footer():
     )
 
 
-def render_page(title, description, prefix, current, main_html, scripts=""):
+def render_page(meta, prefix, current, main_html, scripts=""):
+    title, description = meta
     paths = site_paths(prefix)
     script_block = f"{scripts}" if scripts else ""
     return (
@@ -436,8 +502,10 @@ def render_overview(rows):
         "</main>"
     )
     return render_page(
-        title="100 种艺术风格总览与索引 · 100 种艺术风格",
-        description="100 种艺术风格总览与唯一索引：编号、中英文名、分类、研究文档与 SVG 示例链接。",
+        (
+            "100 种艺术风格总览与索引 · 100 种艺术风格",
+            "100 种艺术风格总览与唯一索引：编号、中英文名、分类、研究文档与 SVG 示例链接。",
+        ),
         prefix="../",
         current="overview",
         main_html=main_html,
@@ -475,22 +543,6 @@ def render_gallery_card(row):
 
 def render_gallery(rows):
     categories = category_stats(rows)
-    records = []
-    for row in rows:
-        records.append(
-            {
-                "index": row["index"],
-                "code": row["code"],
-                "name_zh": row["name_zh"],
-                "name_en": row["name_en"],
-                "slug": row["slug"],
-                "category": row["category"],
-                "svg": f'svg/{row["code"]}-{row["slug"]}.svg',
-                "doc": f'research/styles/{row["code"]}-{row["slug"]}.html',
-            }
-        )
-    data_json = json.dumps(records, ensure_ascii=False, separators=(",", ":"))
-    data_json = data_json.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
     cards_html = "\n".join(render_gallery_card(row) for row in rows)
     chips = ['      <button type="button" class="chip" data-category="" aria-pressed="true">全部</button>']
     for name, _count in categories:
@@ -535,13 +587,12 @@ def render_gallery(rows):
         "  </div>\n"
         "</main>"
     )
-    scripts = (
-        f'<script type="application/json" id="styles-data">{data_json}</script>\n'
-        f"<script>\n{GALLERY_SCRIPT}</script>\n"
-    )
+    scripts = f"<script>\n{GALLERY_SCRIPT}</script>\n"
     return render_page(
-        title="100 种艺术风格 · 调研与 SVG 图鉴",
-        description="100 种艺术风格调研与 SVG 图鉴：100 篇风格研究文档、100 张原创 SVG 示例、9 个类别，可离线浏览与分类检索。",
+        (
+            "100 种艺术风格 · 调研与 SVG 图鉴",
+            "100 种艺术风格调研与 SVG 图鉴：100 篇风格研究文档、100 张原创 SVG 示例、9 个类别，可离线浏览与分类检索。",
+        ),
         prefix="",
         current="gallery",
         main_html=main_html,
@@ -577,8 +628,10 @@ def render_style_doc(root, rows, position):
         "verified_sources_count": fm["verified_sources_count"],
     }
     body_html, headings = render_markdown(
-        neutralize_video_attributions(
-            strip_video_timecode_info(strip_leading_h1(body))
+        neutralize_reference_terms(
+            neutralize_video_attributions(
+                strip_video_timecode_info(strip_leading_h1(body))
+            )
         )
     )
     toc_html = render_toc(headings, include_h3=True)
@@ -654,8 +707,10 @@ def render_style_doc(root, rows, position):
         "常见误区、学习要点与 AI 绘图提示词。"
     )
     return render_page(
-        title=f'{meta["code"]} {meta["name_zh"]}（{meta["name_en"]}）· 100 种艺术风格',
-        description=description,
+        (
+            f'{meta["code"]} {meta["name_zh"]}（{meta["name_en"]}）· 100 种艺术风格',
+            description,
+        ),
         prefix="../../",
         current=None,
         main_html=main_html,
@@ -732,11 +787,15 @@ def main():
             return 1
         print(f"PASS: {len(pages)} 个生成文件与源一致")
         return 0
-    for rel in sorted(pages):
-        path = os.path.join(root, "site", rel)
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write(pages[rel])
+    try:
+        for rel in sorted(pages):
+            path = os.path.join(root, "site", rel)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(pages[rel])
+    except OSError as exc:
+        print(f"FAIL: 写入站点失败: {exc}")
+        return 1
     print(f"WROTE: {len(pages)} 个生成文件")
     return 0
 

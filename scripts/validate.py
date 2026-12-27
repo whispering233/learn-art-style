@@ -2,7 +2,6 @@
 import argparse
 import contextlib
 import html
-import json
 import os
 import re
 import subprocess
@@ -11,12 +10,14 @@ from collections import Counter
 
 from defusedxml import ElementTree as ET
 
+import build_site
+
 SECTION_TITLES = [
     "概览与定位",
     "历史脉络与时代语境",
     "关键人物、团体与代表作品",
     "视觉语法拆解",
-    "参考原图精读",
+    "视觉示例细读",
     "技法、媒介与制作流程",
     "变体、分支与相邻风格",
     "跨文化比较与影响",
@@ -32,12 +33,11 @@ FM_KEYS = [
     "name_en",
     "slug",
     "category",
-    "video_timecode",
-    "reference_image",
     "sources_count",
     "authoritative_sources_count",
     "verified_sources_count",
 ]
+OBSOLETE_FM_KEYS = ("video_timecode", "reference_image")
 PROMPT_LABELS = [
     "主体与母题",
     "构图与空间",
@@ -69,18 +69,8 @@ CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 STYLE_ROW_RE = re.compile(
     r"^\|\s*(\d{3})\s*\|\s*\[([^\]]+)\]\(styles/(\d{3})-([a-z0-9-]+)\.md\)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(\d{2}:\d{2})\s*\|\s*(.*?)\s*\|\s*$"
 )
-FORBIDDEN_PAGE_TEXT = (
-    "参考视频来源",
-    "视频起始时间码",
-    "视频时间码",
-    "视频原句",
-    "视频句",
-    "视频说",
-    "视频主持形象",
-    "原句",
-    "BV1iV1jzqEM5",
-    "bilibili.com",
-)
+FORBIDDEN_TEXT = build_site.FORBIDDEN_TEXT
+
 OBSOLETE_SITE_TARGETS = (
     "gallery/index.html",
     "10-research-method.html",
@@ -166,7 +156,7 @@ def parse_overview(root):
         m = STYLE_ROW_RE.match(line)
         if not m:
             continue
-        code, name_zh, code2, slug, name_en, category, timecode, desc = m.groups()
+        code, name_zh, code2, slug, name_en, category, _timecode, _desc = m.groups()
         if code != code2:
             errors.append(f"索引行编号不一致: {line}")
             continue
@@ -178,9 +168,6 @@ def parse_overview(root):
                 "name_en": name_en,
                 "slug": slug,
                 "category": category,
-                "video_timecode": timecode,
-                "video_desc_zh": desc,
-                "reference_image": f"references/art-styles/{code}.webp",
             }
         )
     if len(rows) != 100:
@@ -231,6 +218,12 @@ def check_doc(root, row):
     for k in FM_KEYS:
         if k not in fm:
             errors.append(f"{rel}: front matter 缺字段 {k}")
+    for k in OBSOLETE_FM_KEYS:
+        if k in fm:
+            errors.append(f"{rel}: front matter 不应再含旧字段 {k}")
+    for forbidden in FORBIDDEN_TEXT:
+        if forbidden in text:
+            errors.append(f"{rel}: 含对外内容禁词「{forbidden}」")
     if all(k in fm for k in FM_KEYS):
         checks = [
             ("index", str(row["index"])),
@@ -239,8 +232,6 @@ def check_doc(root, row):
             ("name_en", row["name_en"]),
             ("slug", row["slug"]),
             ("category", row["category"]),
-            ("video_timecode", row["video_timecode"]),
-            ("reference_image", row["reference_image"]),
         ]
         for k, expected in checks:
             if fm.get(k) != expected:
@@ -263,6 +254,9 @@ def check_doc(root, row):
         count = len(CJK_RE.findall(s1_11))
         if not (1800 <= count <= 3300):
             errors.append(f"{rel}: 第1-11节汉字数 {count} 不在 1800–3300")
+        s5 = sections[4]
+        if "视觉示例" not in s5 and "SVG" not in s5:
+            errors.append(f"{rel}: 第5节应包含「视觉示例」或 SVG 示例的说明")
         s11 = sections[10]
         for label in PROMPT_LABELS:
             if label not in s11:
@@ -441,7 +435,7 @@ def check_site_page(root, rel):
         if not href:
             errors.append(f"{label}: 共享样式 link 缺少 href")
             continue
-        if re.match(r"^[a-z][a-z0-9+.-]*:", href, re.IGNORECASE) or href.startswith("//") or href.startswith("/"):
+        if re.match(r"^[a-z][a-z0-9+.-]*:", href, re.IGNORECASE) or href.startswith(("//", "/")):
             errors.append(f"{label}: 共享样式 href 必须为相对路径，实际 {href!r}")
             continue
         if not href.endswith("site.css"):
@@ -460,9 +454,11 @@ def check_site_page(root, rel):
         errors.append(
             f"{label}: 作者声明应至少出现 {required_statements} 次，实际 {statement_count} 次"
         )
-    for forbidden in FORBIDDEN_PAGE_TEXT:
+    for forbidden in FORBIDDEN_TEXT:
         if forbidden in text:
-            errors.append(f"{label}: 含禁止的来源视频信息「{forbidden}」")
+            errors.append(f"{label}: 含对外内容禁词「{forbidden}」")
+    if "styles-data" in text:
+        errors.append(f"{label}: 不得包含 styles-data")
     for obsolete in OBSOLETE_SITE_TARGETS:
         if obsolete in text:
             errors.append(f"{label}: 含已移除的旧站内页面引用「{obsolete}」")
@@ -822,66 +818,15 @@ def check_gallery(root, rows):
     text = safe_read_text(path)
     if text is None:
         return [f"{rel}: 无法读取画廊"]
-    script_match = re.search(
-        r'(<script\b[^>]*\bid=["\']styles-data["\'][^>]*>)([\s\S]*?)</script>',
+    if "styles-data" in text:
+        errors.append(f"{rel}: 不得包含 styles-data 内联 JSON")
+    if re.search(
+        r'<script\b[^>]*\btype\s*=\s*["\']application/json["\']',
         text,
         re.IGNORECASE,
-    )
-    if not script_match:
-        return [f'{rel}: 缺少 <script type="application/json" id="styles-data"> 内联 JSON']
-    if (attr_value(script_match.group(1), "type") or "").strip().lower() != "application/json":
-        errors.append(f'{rel}: styles-data 脚本缺少 type="application/json"')
-    try:
-        data = json.loads(script_match.group(2))
-    except json.JSONDecodeError as exc:
-        return errors + [f"{rel}: styles-data JSON 解析失败: {exc}"]
-    if not isinstance(data, list) or len(data) != 100:
-        errors.append(
-            f"{rel}: styles-data 应为 100 条，实际 {len(data) if isinstance(data, list) else type(data)}"
-        )
-        return errors
-    if not all(isinstance(item, dict) for item in data):
-        errors.append(f"{rel}: styles-data 每条记录必须为对象")
-        return errors
-    expected_fields = {
-        "index",
-        "code",
-        "name_zh",
-        "name_en",
-        "slug",
-        "category",
-        "svg",
-        "doc",
-    }
+    ):
+        errors.append(f'{rel}: 不得包含 <script type="application/json">')
     base_dir = os.path.dirname(path)
-    for item in data:
-        if set(item.keys()) != expected_fields:
-            errors.append(
-                f"{rel}: 记录 {item.get('code', '?')} 字段集合应为 {sorted(expected_fields)}，实际 {sorted(item.keys())}"
-            )
-        if "preview" in item or "prototype" in item:
-            errors.append(f"{rel}: 记录 {item.get('code', '?')} 不得含 preview/prototype 字段")
-    sorted_data = sorted(data, key=lambda item: to_int(item.get("index")))
-    for row, item in zip(rows, sorted_data):
-        for key in ("index", "code", "name_zh", "name_en", "slug", "category"):
-            if item.get(key) != row[key]:
-                errors.append(
-                    f"{rel}: 第 {row['code']} 条字段 {key}={item.get(key)!r} 与索引不一致"
-                )
-        expected_svg = f"svg/{row['code']}-{row['slug']}.svg"
-        expected_doc = f"research/styles/{row['code']}-{row['slug']}.html"
-        if item.get("svg") != expected_svg:
-            errors.append(
-                f"{rel}: 第 {row['code']} 条 svg 应为 {expected_svg!r}，实际 {item.get('svg')!r}"
-            )
-        elif not os.path.isfile(os.path.normpath(os.path.join(base_dir, expected_svg))):
-            errors.append(f"{rel}: 第 {row['code']} 条 svg 文件不存在: {expected_svg}")
-        if item.get("doc") != expected_doc:
-            errors.append(
-                f"{rel}: 第 {row['code']} 条 doc 应为 {expected_doc!r}，实际 {item.get('doc')!r}"
-            )
-        elif not os.path.isfile(os.path.normpath(os.path.join(base_dir, expected_doc))):
-            errors.append(f"{rel}: 第 {row['code']} 条 doc 文件不存在: {expected_doc}")
     inputs = re.findall(r"<input\b[^>]*>", text, re.IGNORECASE)
     has_search = any(
         (attr_value(tag, "type") or "").strip().lower() == "search"
@@ -914,7 +859,7 @@ def check_gallery(root, rows):
             f'{rel}: 静态卡片应为 100 张 <article class="card">，实际 {len(card_matches)} 张'
         )
     if len(card_matches) == 100:
-        for row, card_match in zip(rows, card_matches):
+        for row, card_match in zip(rows, card_matches, strict=True):
             tag = card_match.group(1)
             body = card_match.group(2)
             card_label = f"{rel}: 卡片 {row['code']}"
@@ -923,6 +868,20 @@ def check_gallery(root, rows):
             if (attr_value(tag, "data-category") or "") != row["category"]:
                 errors.append(
                     f"{card_label}: data-category 应为 {row['category']!r}，实际 {attr_value(tag, 'data-category')!r}"
+                )
+            expected_search = " ".join(
+                [
+                    row["code"],
+                    row["name_zh"],
+                    row["name_en"],
+                    row["category"],
+                    row["slug"],
+                ]
+            ).lower()
+            actual_search = html.unescape(attr_value(tag, "data-search") or "")
+            if actual_search != expected_search:
+                errors.append(
+                    f"{card_label}: data-search 应为 {expected_search!r}，实际 {actual_search!r}"
                 )
             img_tags = re.findall(r"<img\b[^>]*>", body, re.IGNORECASE)
             if len(img_tags) != 1:
@@ -951,16 +910,8 @@ def check_gallery(root, rows):
                 errors.append(f"{card_label}: 缺少研究文档链接 {expected_doc}")
             if re.search(r"preview|prototype|lowfi|\.png", body, re.IGNORECASE):
                 errors.append(f"{card_label}: 卡片含旧原型/preview 资源")
-    for forbidden in (
-        "参考视频来源",
-        "视频起始时间码",
-        "视频时间码",
-        "BV1iV1jzqEM5",
-        "bilibili.com",
-        "gallery-source",
-    ):
-        if forbidden in text:
-            errors.append(f"{rel}: 不得包含 {forbidden!r}")
+    if "gallery-source" in text:
+        errors.append(f"{rel}: 不得包含 'gallery-source'")
     for bad in ("lowfi", "preview.png", "docs/ui/prototype"):
         if bad in text.lower():
             errors.append(f"{rel}: 含旧原型资源路径 {bad}")
@@ -975,8 +926,9 @@ def check_reference_images(root, full):
         errors.append("缺少 .gitignore")
     else:
         lines = [ln.strip() for ln in ignore_text.splitlines()]
-        if "references/art-styles/" not in lines:
-            errors.append(".gitignore 未忽略 references/art-styles/")
+        for entry in ("references/art-styles/", "dist/", ".worktree/"):
+            if entry not in lines:
+                errors.append(f".gitignore 未忽略 {entry}")
     ref_dir = os.path.join(root, "references", "art-styles")
     github_actions = os.environ.get("GITHUB_ACTIONS", "").strip().lower() in ("true", "1")
     if full:
@@ -1119,6 +1071,39 @@ def check_build_drift(root):
     return errors
 
 
+def check_package_drift(root):
+    package_dir = os.path.join(root, "dist", "art-style-collection")
+    if not os.path.isdir(package_dir):
+        return []
+    script = os.path.join(root, "scripts", "build_package.py")
+    if not os.path.isfile(script):
+        return [f"缺少售卖包构建脚本: {script}"]
+    try:
+        proc = subprocess.run(
+            [sys.executable, script, "--root", root, "--check"],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+    except OSError as exc:
+        return [f"运行 build_package.py --check 失败: {exc}"]
+    if proc.returncode == 0:
+        return []
+    errors = [
+        f"售卖包不合规或与源不一致（build_package.py --check 返回 {proc.returncode}）"
+    ]
+    output = (proc.stdout or "") + (proc.stderr or "")
+    lines = [line.rstrip() for line in output.splitlines() if line.strip()]
+    if lines:
+        for line in lines:
+            errors.append(f"build_package.py --check: {line}")
+    else:
+        errors.append("build_package.py --check 无输出")
+    return errors
+
+
 def parse_range(value):
     m = re.fullmatch(r"(\d{3})-(\d{3})", value)
     if not m:
@@ -1164,6 +1149,7 @@ def main():
         errors.extend(check_extra_files(root, rows))
         errors.extend(check_reference_images(root, True))
         errors.extend(check_build_drift(root))
+        errors.extend(check_package_drift(root))
     else:
         errors.extend(check_reference_images(root, False))
     if errors:
