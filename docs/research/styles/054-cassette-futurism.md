@@ -5,8 +5,6 @@ name_zh: 磁带未来主义
 name_en: Cassette Futurism
 slug: cassette-futurism
 category: 网络美学与亚文化
-video_timecode: "03:38"
-reference_image: references/art-styles/054.webp
 sources_count: 12
 authoritative_sources_count: 8
 verified_sources_count: 9
@@ -16,7 +14,7 @@ verified_sources_count: 9
 
 编号 054；中文名磁带未来主义，英文 Cassette Futurism，别名 Formicapunk、Cassettepunk（流通度低，【未核实】）；类别为网络美学与亚文化；视觉素材取自约 1963–1995 年的模拟电子设备，作为标签在 2010 年代网络社群中定型；语境为欧美与日本的科幻影视、动画与消费电子。一句话定义：用 1970–80 年代笨重、可触摸的模拟电子设备想象未来的复古未来主义分支。[4][7]
 
-视频原句「用磁带、按键和单色显像管操作未来的机器」指向其辨识三件套：磁带承担存储与"记忆"意象，按键与旋钮承担交互，单色磷光屏承担信息界面；"未来的机器"把场景限定在飞船、控制室与机房。该句准确，但只列视觉素材，未提其"用过、可修"的叙事气质与网络命名的来历。
+索引提示语「用磁带、按键和单色显像管操作未来的机器」指向其辨识三件套：磁带承担存储与"记忆"意象，按键与旋钮承担交互，单色磷光屏承担信息界面；"未来的机器"把场景限定在飞船、控制室与机房。该句准确，但只列视觉素材，未提其"用过、可修"的叙事气质与网络命名的来历。
 
 ## 2. 历史脉络与时代语境
 
@@ -52,15 +50,14 @@ verified_sources_count: 9
 - 细节密度：高——每块面板都排满开关、拨杆、标签与警示条纹；但屏幕信息极稀疏，只有字符、刻度或线框。
 - 母题与符号：带盘与卡带、单色屏与示波器、拨动开关与背光按键、工业象形符号、点阵打印纸、对讲机与天线。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地 054.webp（仅作本地分析，不入库）为横幅构图：左侧红发女性穿灰绿工作服倚坐台前，背景被带盘机柜、圆屏与方屏占满。
+观察对象为随包交付的 SVG 示例：暗色工作台上的米色模拟终端机，左列卡带仓与绿色单色圆屏，右列琥珀波形屏与十二键键盘，前景斜放一盒磁带，右侧盘着螺旋线缆，上方一盏暖灯与屏光共同照明。
 
-符合特征：1）中心圆形屏与右侧方形屏均为黑底绿光，带同心圆刻度与扫描线，对应"单色显像管"；2）左上、右上共四组银灰带盘配棕色磁带，左中还可见卡带匣位，对应"磁带"；3）斜面键盘的米色方键、橙色功能键、右侧琥珀背光键列、拨动开关与铆钉面板，对应"按键"；人物倚坐台前操作深空雷达与天线画面，对应"操作未来的机器"。
-
-偏离与简化：人物偏插画化，橙红头发与白色发花属人物审美，而非 1970–80 年代蓝领船员造型；机柜统一为暖米色，缺少黑与银灰塑料同屏色的对照；屏内星球与碟形天线属具象风景，真实单色显像管难以呈现，且缺数码管、点阵打印与可读字符。
-
-AI 生成痕迹：整幅厚涂油画笔触覆盖皮肤、头发与金属，属模型画风而非风格特征；带盘轮辐数与走带路径不自洽，卡带匣孔洞含糊；键帽大小与透视不齐，右下台面虚化为无内容笔触；圆镜反射与空间不符。此类元素不可当作风格规范。
+- 符合特征：其一，左列卡带仓内双带盘与卡匣窗口清晰，下方的绿色七段字符与红、绿、琥珀指示灯点亮，对应磁带存储；其二，中央绿色圆形显像管带同心刻度环、十字线与扇形扫描高光，右侧琥珀方屏显示网格与折线波形，两块屏均为黑底单色磷光；其三，米色与炭黑机柜、圆角方键、三枚琥珀背光键、四枚旋钮与三支滑杆构成密集实体控件；其四，黑底绿光屏与暖灯构成双光源，面板以铆钉与分缝分格。
+- 偏离或简化：画面没有人物操作员，终端以静物方式居中陈列，缺少「人操作机器」的包围关系；屏内只有雷达环、轨道线与波形等抽象线框，未呈现可读文字或具体深空机械。
+- 不应作为必要特征：前景斜放的散装磁带、右侧螺旋线缆、全幅扫描线与四角暗角属于静物陈设和后期质感，不应视为必要元素。
+- 与索引提示语的对应：磁带、实体按键与单色显像管同框，屏幕正在「操作」机器，对应「用磁带、按键和单色显像管操作未来的机器」。
 
 ## 6. 技法、媒介与制作流程
 
@@ -99,7 +96,7 @@ AI 生成痕迹：整幅厚涂油画笔触覆盖皮肤、头发与金属，属�
 
 观察方法：按"屏—键—存储—外壳—光"五层拆解任一场景，记录每层的颜色与功能；再对比《异形》（1979）与《信号》（2022）同一要素的差别。[3][5]
 
-练习：1）只用一种屏色（绿）与三种外壳色，把现代手机界面改画成 1980 年代终端；2）为一段六格连环画设计同一台控制台，保证各格按钮布局连贯；3）仅本地临摹 5 张真实旧设备照片的面板分缝与标签，再自创一套象形符号。
+练习：1）只用一种屏色（绿）与三种外壳色，把现代手机界面改画成 1980 年代终端；2）为一段六格连环画设计同一台控制台，保证各格按钮布局连贯；3）临摹 5 张真实旧设备照片的面板分缝与标签，再自创一套象形符号。
 
 可复用配方：米色六成、炭黑两成半、灰一成、磷光绿或琥珀半成；屏占画面四分之一到三分之一；每块面板三种控件密度；一盏低照度暖灯加屏光作双光源；全画面叠轻微扫描线与磨损。
 
@@ -107,8 +104,8 @@ AI 生成痕迹：整幅厚涂油画笔触覆盖皮肤、头发与金属，属�
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 控制台、磁带盘、单色显像管、按键与操作员 | retro control console, reel-to-reel tape decks, cassette tapes, monochrome CRT, tactile toggle switches, operator |
-| 构图与空间 | 设备填满背景，屏幕居中，人物侧置 | dense instrument wall, centered circular monitor, figure in left third, cramped control room |
+| 主体与母题 | 控制台、卡带仓与散放磁带、单色显像管、实体按键与旋钮 | retro analog terminal console, cassette deck and loose cassette tape, monochrome CRT, tactile keys, knobs and toggle switches |
+| 构图与空间 | 设备居中占满画面，圆屏与方屏并列，前景为工作台与线缆 | centered beige console filling the frame, circular CRT beside square CRT, workbench foreground with coiled cable |
 | 媒介、笔触与材质 | 喷塑塑料、烤漆金属、玻璃管与轻微扫描线 | injection-molded beige plastic, painted metal panels, rivets, glass CRT, subtle scanlines, worn edges |
 | 色彩与光影 | 米色与炭黑为主，屏光绿或琥珀 | warm beige and charcoal palette, phosphor green glow, amber indicator lights, low-key lighting |
 | 氛围与情绪 | 安静、专注、略压抑的工业感 | quiet, focused, utilitarian, slightly claustrophobic, lived-in future |
@@ -116,21 +113,21 @@ AI 生成痕迹：整幅厚涂油画笔触覆盖皮肤、头发与金属，属�
 
 **简洁正向提示词**
 
-中文：在米色机柜环绕的控制室里，操作员用磁带盘、实体按键与绿色单色显像管操作一台深空通讯机器，低照度暖灯与屏光照明。
+中文：暗色工作台上的米色模拟终端机，左侧卡带仓与绿色单色圆屏，右侧琥珀波形屏与实体按键，暖灯与屏光照明。
 
-English: A late-1970s analog control room where an operator runs a deep-space machine with magnetic tape reels, physical switches and green monochrome CRT screens, lit by warm lamps and phosphor glow.
+English: A beige analog terminal on a dark workbench, cassette deck and green monochrome CRT on the left, amber waveform screen and chunky physical keys on the right, lit by a warm lamp and screen glow.
 
 **详细正向提示词**
 
-English: Retro-futuristic analog mission control room, mid-1970s to early 1980s, an operator in a grey utility jumpsuit at a slanted console, surrounded by reel-to-reel tape decks and cassette racks. A large circular monochrome CRT glows phosphor green with crosshair ticks, concentric rings and a wireframe planetary track; a smaller square CRT beside it shows a line-drawn radar dish. Beige and warm grey injection-moulded plastic panels, riveted painted steel, chunky square keycaps, one orange function key, amber backlit push-buttons, toggle switches and coiled cords. Low-key lighting, a single warm lamp above, green screen glow rim-lighting hands and cheeks, soft shadows, visible scanlines, faint dust. Dense greebled instrument walls, lived-in, repairable, quiet, utilitarian, cinematic 16:9 composition, subtle painterly texture.
+English: Retro-futuristic analog terminal on a dark workbench, mid-1970s to early 1980s. A beige injection-moulded console fills the frame: on the left a recessed cassette deck with two brown tape reels and a paper label, a small green seven-segment display with red, green and amber indicator lamps, three slider switches and a row of vent grilles; in the centre a large circular monochrome CRT glowing phosphor green with concentric range rings, crosshair lines, a sweep wedge and a few bright blips; on the right an amber square CRT showing a fine grid and a single waveform trace, above a grid of twelve chunky square keycaps with one orange function key, three amber backlit push-buttons, knobs and toggle switches. A loose cassette tape lies tilted on the desk at lower left, a coiled cord at right, a warm hanging lamp above. Low-key lighting, green and amber screen glow, faint scanlines, dust, dense riveted panels, lived-in, repairable, quiet, utilitarian, cinematic 16:9 composition, subtle painterly texture.
 
 **负向提示词**
 
-English: touchscreen, holographic display, neon purple and cyan, sleek flat glass, smartphone, wireless earbuds, cyberpunk implants, glossy plastic, modern flat GUI, clean 4K render, readable long text, watermark, extra fingers, deformed hands.
+English: touchscreen, holographic display, neon purple and cyan, sleek flat glass, smartphone, wireless earbuds, cyberpunk implants, glossy plastic, modern flat GUI, clean 4K render, readable long text, watermark, operator hand, distorted hands.
 
 **依据声明**
 
-本提示词基于第 4、5 节视觉语法与所引来源模板化整理，不是从参考原图反推的 prompt（英文关键词为整理所得）。
+本提示词基于第 4、5 节视觉语法与所引来源模板化整理，非对既有图像或原始提示词的逆向转写（英文关键词为整理所得）。
 
 ## 12. 参考资料与证据核验
 
@@ -155,4 +152,4 @@ English: touchscreen, holographic display, neon purple and cyan, sleek flat glas
 
 ### 其他说明
 
-本文 12 个二级标题编号与顺序符合规范，第 1–11 节正文汉字数控制在 2300–2800 区间；第 5 节观察仅针对本地参考图，图片不入库、不在任何产物中引用；文中年代、人物与作品信息均以上表来源为准，未核实项已逐条标注。
+文中年代、人物与作品信息均以上表来源为准，未核实项已逐条标注；视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。

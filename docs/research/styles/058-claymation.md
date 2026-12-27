@@ -5,8 +5,6 @@ name_zh: 黏土定格
 name_en: Claymation
 slug: claymation
 category: 动画
-video_timecode: "03:47"
-reference_image: references/art-styles/058.webp
 sources_count: 9
 authoritative_sources_count: 6
 verified_sources_count: 9
@@ -16,7 +14,7 @@ verified_sources_count: 9
 
 黏土定格（Claymation，亦称黏土动画或胶泥动画）是定格动画的一个分支：以油泥（plasticine）等可反复塑形的材料塑成立体角色与布景，动画师每拍一格就用手微调姿态，逐格拍摄后连续播放形成运动。
 
-编号 058，索引分类为「动画」，视频时间码 03:47。视频原句「指纹和柔软边缘保留逐格塑形的痕迹。」点出三个后果：泥面留下按压指纹，轮廓被捏成圆弧而不完全对称，细节每格重捏而略有漂移。须补充：Claymation 长期是 Will Vinton 为其工艺注册的商标[1]，后来才被当作黏土偶定格动画的通称。
+编号 058，索引分类为「动画」。索引提示语「指纹和柔软边缘保留逐格塑形的痕迹。」点出三个后果：泥面留下按压指纹，轮廓被捏成圆弧而不完全对称，细节每格重捏而略有漂移。须补充：Claymation 长期是 Will Vinton 为其工艺注册的商标[1]，后来才被当作黏土偶定格动画的通称。
 
 ## 2. 历史脉络与时代语境
 
@@ -44,24 +42,17 @@ verified_sources_count: 9
 - **线条与形状**：轮廓圆钝、无锐利直边，头与手略放大，转折处带拇指按出的缓坡；同一物体左右不完全对称，形成手捏的「歪一点」。
 - **光影与明暗**：多由真实小灯照明，主光集中、光比明显而阴影短软；泥面作漫反射，只有玻璃与上釉道具出现孤立亮点。
 - **材质、笔触与纹理**：指纹、指压凹窝、刮刀平行痕、混泥云纹与织物压印并存；表面哑光，局部因手汗油润而微亮。
-- **细节密度**：角色与主道具密度高，背景留大色块；珠、罐、花、箱包等小物按略不统一的尺寸摆放，暗示尺度与生活感。
+- **细节密度**：角色与主道具密度高，背景留大色块；石径、蘑菇、烟团等小物按略不统一的尺寸摆放，暗示尺度与生活感。
 - **母题与符号**：家宅、夜行列车、童年玩具与拟人动物反复出现；「不完美」被当作签名式符号，痕迹越清楚越像人手所做。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地参考图描述夜行列车卧铺：深蓝长发少女背对观众坐在铺位上，对带珠饰与贝壳的圆镜整理珍珠耳饰；镜中映出她的正面，梳妆台上有蓝纹小罐、玻璃水瓶和蓝纹花瓶；车窗外是满月、山影与一列亮窗火车。
+观察对象为随包交付的 SVG 示例：夜蓝微缩油泥布景中，一栋圆钝手捏小屋透出暖黄窗光，黑猫蹲在门前石径旁，旁有池塘、树丛、蘑菇与树旁小灯，月亮与烟团悬在上方。
 
-符合黏土定格的特征：
-1. **指纹与工具痕**：深蓝头发、衣袖与米色窗帘布满指压和刮痕，发束由粗泥条搓成，符合人手逐格塑形的表面状态[5]。
-2. **柔软边缘**：镜框圆珠、小罐、铺位靠背与桌角都被捏圆，几乎没有工业直边，正对应视频原句的「柔软边缘」。
-3. **微缩布景逻辑**：桌面器物比例略放大，让手有空间摆放与改动，符合布景为手让位的制作约束[6]。
-4. **哑光油泥与暖冷对照**：暖灯落在赭红墙面和奶油色桌面，窗外冷蓝夜色压出纵深，只有玻璃瓶和珍珠泛出小亮点。
-
-偏离与简化：镜中面部明显更光滑对称，接近树脂手办而非可捏油泥；窗外山景偏插画绘景，缺少泥面颗粒；光影过渡也过于干净。
-
-AI 生成痕迹：倒影与背影姿态对不上，背影双手在镜中变成正面双手且偏移；鳍状发饰两侧位置不一致；左下角疑似尾鳍的形状与身体连接含混；指纹状噪声均匀铺满全画面，而非集中在被手触摸处。
-
-以上观察仅针对本地参考图，原图不入库、不在产物中引用。原句中「指纹」与「柔软边缘」在静帧里直接可见，「逐格」属时间维度，只能由不对称、接缝与位移间接推断。
+- 符合特征：其一，指纹、指压凹窝与刮刀平行痕遍布屋顶、墙面、门窗框、黑猫、树干、烟团与月亮表面，并能看出手捏留下的轻微歪斜；其二，轮廓圆钝柔软，屋顶、烟囱、拱门、窗框、石径、蘑菇与猫身都没有工业直边，形变略不对称；其三，暖黄圆窗与门边小灯在冷蓝夜色中晕出光晕与地面暖光，短而柔的阴影符合微缩实景小灯照明；其四，石径三块、烟团五枚与蘑菇大小错落，呈手工摆放的不统一尺度。
+- 偏离或简化：画面以数字矢量叠加手捏抖动与柔焦滤镜，没有真实泥偶的替换嘴型接缝与逐格位移；月亮、光晕与烟团过渡过于平滑，缺少油泥颗粒与实物接缝。
+- 不应作为必要特征：月亮、黑猫、蘑菇与小屋的具体题材，以及均匀铺在天空等非手触位置的指纹贴纹，不应作为风格必要特征。
+- 与索引提示语的对应：指纹与指压凹窝直接可见，「柔软边缘」体现在圆钝屋檐、门框与石径；「逐格塑形」在静帧里只能由不对称、接缝与表面指痕间接暗示。
 
 ## 6. 技法、媒介与制作流程
 
@@ -126,17 +117,17 @@ AI 生成痕迹：倒影与背影姿态对不上，背影双手在镜中变成�
 | 负向词与避开项 | 光滑塑料、锐利 CG 边、均匀噪声、磨皮皮肤、镜头光晕 | smooth plastic, sharp CG edges, uniform noise, airbrushed skin, lens flares |
 
 **简洁正向提示词**
-中文：手捏油泥少女在微缩卧铺对镜戴珍珠耳饰，保留指纹、刮刀痕与柔软边缘，暖灯对照夜蓝。
-English: A hand-sculpted plasticine girl in a miniature sleeper-train cabin adjusting a pearl earring in a round clay mirror, with visible fingerprints, tool marks and soft rounded edges, warm lamp light against night blue.
+中文：手捏油泥黑猫蹲在圆钝泥捏小屋前的石径旁，暖窗光与夜蓝对照，表面保留指纹、指压凹窝与刮刀痕。
+English: A hand-sculpted plasticine black cat sitting on a stone path before a rounded clay cottage, warm amber window glow against deep night blue, with visible fingerprints, thumb dents and palette-knife marks.
 
 **详细正向提示词**
-English: A hand-sculpted plasticine scene inside a miniature sleeper-train compartment at night: a girl with thick, tool-marked indigo hair sits on a clay bunk, facing a round wall mirror framed with uneven clay beads, adjusting a pearl earring. Her face appears in the mirror as a soft, slightly asymmetrical clay sculpt with matte skin. On the cream clay vanity sit a blue-striped jar, a dish of pearls, a small glass bottle and a vase of white flowers; beyond the window, a full moon, layered hills and a distant train with glowing amber windows. Warm tungsten lamp light falls against deep night blues. Visible fingerprints, thumb dents, palette-knife marks and marbled clay remain throughout; stop-motion frame-by-frame texture, shallow depth of field, handcrafted warmth.
+English: A hand-sculpted plasticine miniature scene at night: a rounded clay cottage with a soft, lopsided roof and thick chimney, its round window with cross mullions glowing warm amber and its arched teal door framed in ochre clay. A dark blue-black clay cat sits on three grey stone slabs of a garden path, ears perked, facing the lit window; a small hanging lamp glows beside a rounded clay tree, a clay pond rests at left, and two red-capped mushrooms with pale spots grow at lower right. Five round clay smoke puffs rise from the chimney toward a cratered clay moon; the deep indigo sky and hills carry thumb dents and fingerprints. Warm tungsten lamplight against cold night blues, visible fingerprints, thumb dents, palette-knife marks and marbled clay throughout; stop-motion frame-by-frame texture, shallow depth of field, handcrafted warmth.
 
 **负向提示词**
 smooth plastic, glossy CG render, sharp geometric edges, airbrushed skin, uniform noise texture, lens flare, perfectly symmetrical face, clean 3D cartoon shading
 
 **依据声明**
-依据声明：本提示词依据本次调研的视觉语法模板化整理，非从参考原图反推。
+依据声明：本提示词依据本次调研的视觉语法模板化整理，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 

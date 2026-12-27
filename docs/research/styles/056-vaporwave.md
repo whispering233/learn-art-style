@@ -5,8 +5,6 @@ name_zh: 蒸汽波
 name_en: Vaporwave
 slug: vaporwave
 category: 网络美学与亚文化
-video_timecode: "03:42"
-reference_image: references/art-styles/056.webp
 sources_count: 15
 authoritative_sources_count: 11
 verified_sources_count: 15
@@ -18,7 +16,7 @@ verified_sources_count: 15
 
 一句话定义：以减速采样的旧商业音乐为起点，以粉紫青绿渐变和商场、古典雕像、老电脑等意象的拼贴为外观，用怀旧语气反讽消费文化的网络风格，同时是音乐微类型、视觉美学与亚文化情绪[1][2][5]。
 
-视频原句「把商场、古典雕塑和旧电脑拼进同一个空场。」指向母题三件套与无人场景的空置感；它只概括视觉对象，未涵盖音乐起点、反讽语气与旧介质痕迹，下文补齐。
+索引提示语「把商场、古典雕塑和旧电脑拼进同一个空场。」指向母题三件套与无人场景的空置感；它只概括视觉对象，未涵盖音乐起点、反讽语气与旧介质痕迹，下文补齐。
 
 ## 2. 历史脉络与时代语境
 
@@ -53,17 +51,14 @@ verified_sources_count: 15
 - **细节密度**：中心堆叠符号、边缘留空；日文与全角字母作纹样，字距拉开、可读性降低[4]。后果：视线被文字与弹窗反复截停。
 - **母题与符号**：希腊罗马雕像、棕榈、棋盘格、喷泉柱廊、商场与公共大厅、Windows 95/98 弹窗与箭头光标、显像管、低分辨率三维、旧标志、海豚、落日网格[9][14]。后果：符号指向未兑现的乌托邦承诺。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地 056.webp 为横幅动漫风插画：左侧蓝紫长发少女倚着镀铬圆柱，穿米白西装与紫色长裤；柱面映出侧脸倒影。中景为大理石基座上的白色古典胸像，右侧基座放米白 CRT 显示器，屏中为条纹落日与透视网格。背景是多层商场中庭，穹顶外是粉紫天空与棕榈剪影，两侧有扶梯、盆栽棕榈、青色霓虹灯带，右端阶梯座有线框球体；地面为淡紫棋盘瓷砖并有反光。
+观察对象为随包交付的 SVG 示例：黄昏柱廊广场，中央条纹落日悬于透视网格之上，两侧各立一座基座，左为白色古典胸像，右为米白显像管电视，顶部悬一枚旧系统弹窗，右上有线框球体与棕榈剪影，画面空无一人。
 
-符合特征：① 空置中庭、棕榈、扶梯与玻璃穹顶齐备；② 古典胸像与厚基座置于公共空间；③ 米白 CRT 与复古落日网格屏；④ 粉紫配青绿、棋盘格地面；⑤ 全图覆均匀笔触噪点，形成隔旧屏幕的雾感。
-
-偏离与简化：把拼贴改成单一透视的连续插画，缺少系统弹窗、像素文字、日文假名、扫描线与故障条纹等过时技术标记；中心被完整动漫角色占据，不同于「无人空场、雕像居中」；配色偏薰衣草低饱和，缺品红与青绿强反差。
-
-AI 痕迹（不可当风格特征）：柱面倒影是与人物姿态不符的复制侧脸；显示器按键与屏内网格透视不匹配；发饰链条与头发粘连、耳环左右不一致；扶梯扶手拐角融合、穹顶肋条与棕榈剪影不合物理；全图有均匀油画噪点滤镜。
-
-与原句对应：商场、古典雕塑、旧电脑齐备，但「空场」被人物占据而削弱，「拼」被统一绘画空间取代；原句属母题列举式概括。本图仅作本地分析，不入库、不引用。
+- 符合特征：其一，八根渐远立柱与粉紫透视网格把视线引向地平线青色霓虹线，空地留白充分；其二，大理石胸像、米白 CRT 与屏内条纹落日、透视网格、棕榈剪影齐备，对应商场、古典雕塑与旧电脑；其三，弹窗带标题栏、关闭叉、进度条与像素块文字，老式显示器有青粉边线，全图叠扫描线与颗粒，形成过时媒介的雾感；其四，玫粉、淡紫与薰衣草为主，青绿霓虹补色，整体低对比柔焦。
+- 偏离或简化：中心空场与两座基座占据画面，与指南空置通道的原意一致，但经典舞池式的比例错位、漂浮物与日文或全角字母文字层没有出现；弹窗里的「文字」只是无意义色块，空间透视也基本符合真实几何，拼贴感被统一为单幅矢量插画。
+- 不应作为必要特征：画面边角的半透明彩色色块、四角星芒与闪烁小十字属于装饰点缀，不应视为风格必要元素。
+- 与索引提示语的对应：商场柱廊、古典雕塑与旧电脑同框且无人，正对应「把商场、古典雕塑和旧电脑拼进同一个空场」；「拼」的错位与反讽仅由弹窗叠层与色偏暗示。
 
 ## 6. 技法、媒介与制作流程
 
@@ -102,7 +97,7 @@ AI 痕迹（不可当风格特征）：柱面倒影是与人物姿态不符的�
 - 把「粉紫、棕榈、大卫像」当全部：错在只复制符号，丢掉旧介质痕迹与反讽距离[1][4]。
 - 与合成器浪潮混同：错在怀旧对象与态度不同，前者反讽商场与计算机，后者更接近真诚致敬 80 年代动作片[15]；画面一为霓虹夜景，一为洗淡室内粉紫。
 - 以为蒸汽波只是音乐：错在视觉才是识别度主要来源，封面、广告与界面都在生产它[5]。
-- 把 AI 图的动漫主角、光晕与乱码当必要特征：错在把二次再混合与模型癖好误认作风格核心；经典形态里人形常由雕像代替[4]。
+- 把主角人物、光晕与乱码当必要特征：错在把模型癖好误认作风格核心；经典形态里人形常由雕像代替[4]。
 
 识别要点：
 1. 是否同时出现商业公共空间、古典雕像与过时计算机[9]。
@@ -113,7 +108,7 @@ AI 痕迹（不可当风格特征）：柱面倒影是与人物姿态不符的�
 
 ## 10. 学习与创作要点
 
-观察方法：把参考拆成四列——母题、色谱、介质痕迹、透视规则，再用真实商场照片核对符号如何移位。练习建议：① 三元素拼贴，公共空间、古典雕像、旧设备各一件，总数不超六个元素；② 介质痕迹分层临摹，扫描线与色差各一层，不用一键滤镜；③ 文字层练习：日文或全角字母三行，拉开字距，要节奏不要可读；④ 同构图做洗淡版与高对比版，比较情绪。
+观察方法：把视觉示例拆成四列——母题、色谱、介质痕迹、透视规则，再用真实商场照片核对符号如何移位。练习建议：① 三元素拼贴，公共空间、古典雕像、旧设备各一件，总数不超六个元素；② 介质痕迹分层临摹，扫描线与色差各一层，不用一键滤镜；③ 文字层练习：日文或全角字母三行，拉开字距，要节奏不要可读；④ 同构图做洗淡版与高对比版，比较情绪。
 
 可复用配方：淡紫底代粉；棋盘或反光瓷砖地面；一侧古典胸像与基座，一侧 CRT 或弹窗；加棕榈或柱廊；青色霓虹补光；整体降饱和柔焦；加细颗粒；放一到三行读不清的文字；保留大片空处。
 
@@ -121,20 +116,20 @@ AI 痕迹（不可当风格特征）：柱面倒影是与人物姿态不符的�
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 空旷多层商场中庭、大理石古典胸像、米白显像管显示器、盆栽棕榈、扶梯、棋盘格地砖、老式系统窗口与光标 | empty 1990s shopping mall atrium, marble Greco-Roman bust, beige CRT monitor, potted palm trees, escalator, fountain, checkerboard tiles, retro OS dialog window, pixel cursor |
-| 构图与空间 | 单点透视中庭，对称柱廊，主体在前三分之一，远处留大片空处，比例轻微失衡 | one-point perspective atrium, symmetrical arcades, subject in the foreground third, large empty space behind, slightly mismatched scale |
+| 主体与母题 | 空旷古典柱廊广场、大理石古典胸像、米白显像管电视、棕榈剪影、棋盘格透视网格地面、条纹落日、老式系统弹窗与线框球体 | empty classical colonnade plaza, marble Greco-Roman bust, beige CRT television, palm silhouettes, perspective grid floor, striped setting sun, retro OS dialog window, wireframe globe |
+| 构图与空间 | 单点透视广场，对称柱廊，胸像与电视分列左右基座，上方留空，中央巨幅落日 | one-point perspective plaza, symmetrical colonnades, bust and CRT on pedestals left and right, open space above, large striped sun at center |
 | 媒介、笔触与材质 | 数字拼贴混合低像素截图，大理石与塑料表面，叠扫描线、色差与压缩噪点 | digital collage with low-resolution screenshots, marble and chrome surfaces, plastic beige casing, scanlines, chromatic aberration, tape hiss grain, JPEG blocking |
 | 色彩与光影 | 玫粉、淡紫与薰衣草主调，青绿霓虹补光，漫射光加自发光屏，弱投影、柔焦 | dusty magenta, lavender and pastel violet palette, cyan neon accent, diffuse glow, self-lit screens, weak shadows, soft focus, low contrast |
 | 氛围与情绪 | 空置、甜腻、怀旧而略带讽刺，像闭店后的商场与未兑现的承诺 | deserted, wistful, bittersweet, gently ironic stillness, closed mall after hours, a promised future that never arrived |
 | 负向词与避开项 | 高对比黑底霓虹、赛博朋克雨夜街道、跑车追逐、战斗场面、写实人物特写、清晰可读标语、超写实摄影 | high-contrast neon on black, cyberpunk rainy street, sports car chase, action scene, realistic portrait close-up, crisp readable billboard slogans, hyperreal photography |
 
-**简洁正向提示词**：中文：空旷的粉紫色商场中庭，一座古典大理石胸像与一台米白显像管显示器，青色霓虹补光，扫描线与柔焦。English: An empty pastel-pink shopping mall atrium with a classical marble bust and a beige CRT monitor, cyan neon accent light, scanlines and soft focus.
+**简洁正向提示词**：中文：空旷的粉紫色古典柱廊广场，中央条纹落日下的透视网格地面，两侧基座分别立大理石胸像与米白显像管电视，顶部悬旧系统弹窗与线框球体。English: An empty pastel-pink colonnade plaza with a striped setting sun over a perspective grid floor, a marble bust and a beige CRT television on pedestals at either side, a retro dialog window and a wireframe globe above.
 
-**详细正向提示词**：A deserted multi-level shopping mall atrium at dusk, pale magenta and lavender light washing over glossy checkerboard tiles, a white marble Greco-Roman bust on a pedestal at center-left, a beige CRT monitor beside it showing a striped sunset and a perspective grid, potted palm trees, a glass dome skylight, an escalator and a single wireframe globe in the distance, one cyan neon strip glowing along the balcony, flat diffused lighting with soft self-lit screens, faint scanlines, chromatic aberration, tape hiss grain and JPEG blocking, slight bloom and soft focus across the frame, muted low-contrast pastel palette, wistful and quietly ironic mood, empty of people, assembled like a 1990s advertisement, 16:9.
+**详细正向提示词**：A deserted classical colonnade plaza at dusk, pale magenta and lavender light washing over glossy perspective-grid tiles, a huge striped magenta sun hanging above the horizon, a white marble Greco-Roman bust on a pedestal at center-left, a beige CRT television on a pedestal at center-right showing a striped sunset and a perspective grid, dark palm silhouettes behind the columns, a floating retro OS dialog window with a title bar, close box, progress bar and pixel blocks at the top center, a cyan wireframe globe at upper right, one cyan neon line glowing along the horizon, flat diffused lighting with soft self-lit screens, faint scanlines, chromatic aberration, tape hiss grain and JPEG blocking, slight bloom and soft focus across the frame, muted low-contrast pastel palette, wistful and quietly ironic mood, empty of people, assembled like a 1990s advertisement, 16:9.
 
 **负向提示词**：high-contrast neon on pure black, cyberpunk rainy street, sports car, action scene, crowded mall with shoppers, photorealistic portrait, crisp readable signage, hyperdetailed HDR, heavy vignette, saturated primary colors, mecha battle, futuristic hologram city.
 
-**依据声明**：本提示词是依据本次调研所整理视觉语法做的模板化整理与英文转写（模板化整理），不是从参考原图反推的原 prompt；英文关键词按通用绘图模型习惯归纳。
+**依据声明**：本提示词是依据本次调研所整理视觉语法做的模板化整理与英文转写，非对既有图像或原始提示词的逆向转写；英文关键词按通用绘图模型习惯归纳。
 
 ## 12. 参考资料与证据核验
 
@@ -162,4 +157,4 @@ AI 痕迹（不可当风格特征）：柱面倒影是与人物姿态不符的�
 - 起源年份分歧：有来源称 2010 年代初[1]，有来源称 2011 年[2]，也有来源以 2010 年卡带为开端[12]。本文折中为「2010 年出现雏形、2011 年形成范式、2012 年前后定名」，其中定名时间仍缺一手证据。
 - 视觉定义宽窄不一：学术来源把 Windows 弹窗、日文、故障与旧硬件视为核心[4][9]，设计类来源常只列符号清单而略去介质痕迹[13]。本文的「母题—色彩—介质—拼贴逻辑」四项判定属研究归纳，不是单一来源的原文结论。
 - 子类型时间线缺一手记录：mallsoft 与 hardvapour 的起始年份仅见二手条目整理【未核实】。
-- 样本局限：检索片段以英、法、葡、德文与中文二手整理为主，未逐一核对唱片发行页的原始档案；第 5 节的 AI 痕迹判断基于本地原图观察，不代表该风格的应有特征。
+- 样本局限：检索片段以英、法、葡、德文与中文二手整理为主，未逐一核对唱片发行页的原始档案；视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。

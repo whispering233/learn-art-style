@@ -5,8 +5,6 @@ name_zh: 千禧年未来感·Y2K
 name_en: Y2K Aesthetic
 slug: y2k-aesthetic
 category: 网络美学与亚文化
-video_timecode: "03:45"
-reference_image: references/art-styles/057.webp
 sources_count: 8
 authoritative_sources_count: 7
 verified_sources_count: 7
@@ -14,7 +12,7 @@ verified_sources_count: 7
 
 ## 1. 概览与定位
 
-编号 057，中文名「千禧年未来感·Y2K」，英文名 Y2K Aesthetic，别名 Y2K 美学、千禧未来主义（Cyber Y2K），类别为网络美学与亚文化。它是一套围绕 1990 年代中后期至 2000 年代初的产品、平面、时尚与屏幕界面形成的视觉语言，以半透明有色塑料、镜面铬与液态金属、圆润膨胀造型和糖果般高光为特征，发端于美国硅谷与网络社群并扩散至全球[1][4][8]。视频原句「透明塑料和液态金属把电子产品变成可触摸的东西。」正指向其材质策略：把冷硬电子设备包进半透明外壳、披上镜面金属，让它像糖果和玩具一样可触可亲。
+编号 057，中文名「千禧年未来感·Y2K」，英文名 Y2K Aesthetic，别名 Y2K 美学、千禧未来主义（Cyber Y2K），类别为网络美学与亚文化。它是一套围绕 1990 年代中后期至 2000 年代初的产品、平面、时尚与屏幕界面形成的视觉语言，以半透明有色塑料、镜面铬与液态金属、圆润膨胀造型和糖果般高光为特征，发端于美国硅谷与网络社群并扩散至全球[1][4][8]。索引提示语「透明塑料和液态金属把电子产品变成可触摸的东西。」正指向其材质策略：把冷硬电子设备包进半透明外壳、披上镜面金属，让它像糖果和玩具一样可触可亲。
 
 ## 2. 历史脉络与时代语境
 
@@ -45,17 +43,14 @@ verified_sources_count: 7
 - 细节密度：电子产品上的按键、镜头环、接缝与内部结构交代得较细，背景相对干净。
 - 母题与符号：透明外壳的相机、手机、随身听与耳机，镜面圆盘、气泡、星星闪光，以及铬字与界面按钮。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-参考原图 057.webp 为本地分析对象，仅本地阅读，不入库、不引用。
+观察对象为随包交付的 SVG 示例：银白镜面地台上方，一台半透明冰蓝翻盖设备斜向悬浮，中央立一枚大号镜面圆盘，右上为虹彩光盘，一条液态铬环带横贯前后景，四周点缀气泡与四角星芒。
 
-符合特征：一，画面中透明蓝色外壳的翻盖手机、便携播放器与数码相机，外壳可见内部按键和结构，直接对应「透明塑料」；二，人物身后的镜面圆盘、穿越画面的液态金属环带和气泡，高光窄而亮，呈铬与虹彩反光；三，整体为银白、冰蓝、淡紫的高明度配色，地面为镜面反射，光源柔和，符合千禧年商业插画的洁净光泽。
-
-偏离或简化：历史 Y2K 常见高饱和糖果色、粗壮的铬字和界面图标，原图则以二次元人物为主体，加入角、尖耳等奇幻元素，色彩偏统一银白，几乎没有字体与界面元素，更接近当代同人插画对 Y2K 的转译。
-
-AI 生成痕迹：翻盖手机屏幕中嵌入一只独立眼睛，与屏幕显示逻辑不符；相机镜头环和机身比例失真；部分金属环带在头发前后的遮挡关系矛盾，耳机与发饰边缘粘连；这些属于生成瑕疵，不应被当作风格特征。
-
-与视频原句的关系：原句强调塑料与金属让电子产品可触摸，图中透明蓝壳设备与液金属环带正是该材质策略的可视化。
+- 符合特征：其一，翻盖设备外壳以半透明冰蓝渐变、白色高光与内层结构表现厚度，屏内有播放圆标与进度条，机身可见圆形按键环与分件；其二，镜面圆盘、光盘与铬环带都以窄条高光、粉青虹彩反光和白色弧光勾边，呈镜面铬与液态金属质感；其三，高明度银白与冰蓝为主，地面为镜面反射，气泡与星芒点缀，无深重暗部；其四，壳体与圆盘均采用圆润鼓胀的胶囊与圆形轮廓，几乎没有锐角。
+- 偏离或简化：画面只保留一台翻盖设备，没有相机、随身听、耳机等历史上常见的透明电子产品群，也没有粗铬字与界面图标；配色偏统一银白冰蓝，糖果色与粗壮字体缺席，更像当代产品广告式的极简转译。
+- 不应作为必要特征：漂浮气泡、四角星芒与彩虹光盘属于装饰性符号和展示方式，不应视为风格必要元素。
+- 与索引提示语的对应：透明蓝壳设备与横贯画面的液态铬带把「透明塑料和液态金属」做成可触摸的主角，呼应「透明塑料和液态金属把电子产品变成可触摸的东西」。
 
 ## 6. 技法、媒介与制作流程
 
@@ -109,11 +104,11 @@ AI 生成痕迹：翻盖手机屏幕中嵌入一只独立眼睛，与屏幕显�
 
 **简洁正向提示词**：中文：透明蓝色塑料外壳的复古电子产品与镜面液态金属圆环悬浮在银白空间里，高光清亮，虹彩微光。English: Translucent blue plastic retro gadgets and liquid chrome ribbons float in a silver-white space, high-key lighting, iridescent highlights.
 
-**详细正向提示词**：English: A high-key Y2K futurism illustration of translucent blue polycarbonate gadgets—a flip phone, a compact camera and a pocket music player—arranged with mirror-polished chrome ribbons, floating discs and iridescent bubbles against a silver-white void above a reflective floor. Rounded, inflated blob silhouettes, visible internal components through the candy-colored plastic shells, narrow specular highlights, soft pastel magenta-violet iridescence, clean digital rendering, weightless optimistic mood, generous negative space, four-point star sparkles, smooth gradients, glossy 2000s consumer-electronics styling, polished aluminum accents, soft studio lighting, no visible brushwork. 中文：银白空间中悬浮半透明蓝色聚碳酸酯电子产品与镜面铬带、圆盘和虹彩气泡，圆润膨胀轮廓，窄条高光与柔和粉紫虹彩，洁净数字渲染。
+**详细正向提示词**：English: A high-key Y2K futurism illustration of a translucent ice-blue polycarbonate flip phone floating above a mirror-white floor, a large mirror-polished chrome disc behind it, an iridescent CD at upper right, a sweeping liquid chrome ribbon looping around the device, floating transparent bubbles and four-point star sparkles against a silver-white void. Rounded, inflated blob silhouettes, visible keypad ring and internal structure through the translucent shell, narrow specular highlights, soft pastel magenta-violet iridescence, clean digital rendering, weightless optimistic mood, generous negative space, smooth gradients, glossy 2000s consumer-electronics styling, soft studio lighting, no visible brushwork. 中文：银白空间中悬浮半透明冰蓝翻盖设备与镜面铬圆盘、虹彩光盘及液态铬环带，透明气泡与四角星芒点缀，圆润膨胀轮廓，窄条高光与柔和粉紫虹彩，洁净数字渲染。
 
 **负向提示词**：English: dark moody lighting, grunge texture, rust, dirt, painterly brushstrokes, low-key shadows, gritty realism, cluttered composition, sharp industrial edges.
 
-**依据声明**：本提示词依据本文第 4、5 节的视觉语法整理，属模板化整理，并非从参考原图反推的原提示词；中文与 English 双语关键词按 6 层模板化整理。
+**依据声明**：本提示词依据本文第 4、5 节的视觉语法整理，属模板化整理，非对既有图像或原始提示词的逆向转写；中文与 English 双语关键词按 6 层模板化整理。
 
 ## 12. 参考资料与证据核验
 
@@ -128,4 +123,4 @@ AI 生成痕迹：翻盖手机屏幕中嵌入一只独立眼睛，与屏幕显�
 
 ### 矛盾与缺口
 
-时段界定存在出入：Hernandez 将 Y2K 美学定为约 1992–2002 [4]，CARI 早期档案以约 1996–2003 为考察范围 [5]，时尚媒体与百科则笼统写作 1990 年代末至 2000 年代初 [7][8]。维基百科关于命名者 David Eddy 以及 Memphis Design、Frutiger Aero 前后关系的说法仅来自搜索摘要与检索片段，直接抓取失败，标为【未核实】；MoMA 与 AIGA Eye on Design 页面抓取返回 403，未列为来源。检索环节的 source_check 未能给出语义核验结论，以上判断以直接读取的页面正文为准。参考原图是 AI 生成示意图，其中具体角色与奇幻元素不能当作风格特征；现有来源以英文为主，缺少中文权威文献与定量史料。
+时段界定存在出入：Hernandez 将 Y2K 美学定为约 1992–2002 [4]，CARI 早期档案以约 1996–2003 为考察范围 [5]，时尚媒体与百科则笼统写作 1990 年代末至 2000 年代初 [7][8]。维基百科关于命名者 David Eddy 以及 Memphis Design、Frutiger Aero 前后关系的说法仅来自搜索摘要与检索片段，直接抓取失败，标为【未核实】；MoMA 与 AIGA Eye on Design 页面抓取返回 403，未列为来源。以上判断以直接读取的页面正文为准。视觉示例为原创 SVG 示意，非历史作品，不作为史实证据；现有来源以英文为主，缺少中文权威文献与定量史料。

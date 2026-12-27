@@ -5,8 +5,6 @@ name_zh: 太阳朋克
 name_en: Solarpunk
 slug: solarpunk
 category: 网络美学与亚文化
-video_timecode: "03:40"
-reference_image: references/art-styles/055.webp
 sources_count: 10
 authoritative_sources_count: 8
 verified_sources_count: 6
@@ -14,7 +12,7 @@ verified_sources_count: 6
 
 ## 1. 概览与定位
 
-太阳朋克（Solarpunk，繁体多作「太陽龐克」）编号 055，归入网络美学与亚文化，也是科幻次类型与生态行动主义的复合体。其时间坐标为 2008 年命名、2014 年美学成形、2019 至 2020 年宣言定稿，实践者分布在 Tumblr、Reddit、Medium 等平台的全球社群，巴西、北美与欧洲均有 [1][3][4][6]。它与赛博朋克、蒸汽朋克同属「-punk」家族，却翻转了能源与情绪：以可再生能源、生态修复和社群互帮为前提，描绘气候危机已着手化解、日常仍可居的未来。视频原句「把发电、种植与维修放进同一条生活动线」指向其重心：不是孤立奇观，而是光伏板、菜畦、水管与扳手共享一条走路的贴身日常。
+太阳朋克（Solarpunk，繁体多作「太陽龐克」）编号 055，归入网络美学与亚文化，也是科幻次类型与生态行动主义的复合体。其时间坐标为 2008 年命名、2014 年美学成形、2019 至 2020 年宣言定稿，实践者分布在 Tumblr、Reddit、Medium 等平台的全球社群，巴西、北美与欧洲均有 [1][3][4][6]。它与赛博朋克、蒸汽朋克同属「-punk」家族，却翻转了能源与情绪：以可再生能源、生态修复和社群互帮为前提，描绘气候危机已着手化解、日常仍可居的未来。索引提示语「把发电、种植与维修放进同一条生活动线」指向其重心：不是孤立奇观，而是光伏板、菜畦、水管与扳手共享一条走路的贴身日常。
 
 ## 2. 历史脉络与时代语境
 
@@ -51,17 +49,14 @@ verified_sources_count: 6
 - **细节密度**：中高密度，细节集中于植物与手工物件——工具带、花盆、书架、管接头、蔬果；天空与远山留白。
 - **母题与符号**：光伏板与镜面聚光器、温室棚架、阳台菜畦、明露水管与储水罐、工具带与扳手、花串与圆叶菜、并肩劳作的人群。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地参考图 `055.webp` 为横幅日光场景，以下为本地观察（原图仅作分析，不入库）。
+观察对象为随包交付的 SVG 示例：暖阳下的梯田生态社区，左后方为木构玻璃穹顶温室，右后方为带屋顶光伏板的浅灰公寓，右缘储水塔、明露水管与带手轮的蓄水罐；一条浅赭小路自前景通向温室圆窗门，两位居民正在浇水与拧阀，前景木箱插着扳手、铲与螺丝刀。
 
-**符合特征**：其一，能源、种植与维护压进同一画面：屋顶与立面的蓝色光伏板、坡地镜阵、前景倾斜的圆形镜面聚光器与检修动作同时在场；其二，有机曲线与工程直线并置：木构玻璃棚、紫色花串、圆窗圆镜与规整光伏板、灰混凝土、裸露弯管共存，正是新艺术运动加绿色能源的组合 [2][5]；其三，暖调高光与斑驳树影主导，绿与蓝绿互补；其四，四名人物并肩围绕一台设备，工具带插着螺丝刀与扳手，对应维修环节。
-
-**偏离之处**：能源设施克制体面——仅一座镜面聚光器与数块光伏板，无风机、蓄电设备与轮作痕迹；衣着干净，缺少文献强调的补丁感与物资再利用，更像精心保养的示范花园，而非有摩擦的日常生产场所 [2][3]。
-
-**AI 生成痕迹（不可当风格特征）**：镜中反射的坡地镜阵与真实坡地布局不符；戴手套的手与扳手头边缘融在一起；立柱弯管与储水罐的管口错位；花串枝条未接到木梁；光伏板格线歪斜且无支架。这些是生成噪声，不是风格要素。
-
-**与视频原句的对应**：发电（光伏板、镜面聚光、坡地镜阵）、种植（温室花架、阳台槽、草坪）、维修（工具带、扳手、管件）排在同一条从温室到立面再到前景设备的动线上，是「放进同一条生活动线」的图解。
+- 符合特征：其一，能源、种植与维护同框：屋顶两块并排倾斜光伏板、架空明管与带手轮阀的蓄水罐、温室、三层梯田菜畦与阳台种植槽同时在场；其二，有机曲线与工程直线并置：半圆穹顶、放射木肋、圆窗玻璃门、圆叶菜与花串对照矩形楼体、光伏板与规整窗格；其三，右上太阳与绿地、米色斑块及浅赭小路、赭色木构主导，蓝色光伏与蓝绿储水罐作冷调互补，地面为柔和短影。
+- 偏离或简化：设施整洁体面，缺少文献强调的补丁、做旧金属与再利用痕迹；人物衣着干净，地面只有数块柔和椭圆影，更像精心保养的示范社区，而非有摩擦的日常生产场所[2][3]。
+- 不应作为必要特征：前景圆叶菜、橙色与紫色花丛的具体选种，以及全图轻微颗粒纹理，属于题材与画法装饰，不应作为识别规则。
+- 与索引提示语的对应：发电（屋顶光伏板、储水塔与管阀）、种植（温室与三层梯田）、维修（蓄水罐手轮阀、工具箱内的扳手与铲）由同一条小路和明管串联，正是「把发电、种植与维修放进同一条生活动线」。
 
 ## 6. 技法、媒介与制作流程
 
@@ -91,13 +86,13 @@ verified_sources_count: 6
 
 ## 9. 常见误区与识别要点
 
-误区：一，把太阳朋克当成加了绿色滤镜的未来城市，错在把可再生能源当贴图，忽略生产与维护动线；二，把任何植物加玻璃房都算太阳朋克，错在缺少能源生产这半边，那只是亲生物设计；三，以为它必须没有冲突，错在宣言允许乐观、允许描写转型挣扎，只是绝不悲观 [3]；四，把大眼动漫脸当作风格必需，错在那是参考图与插画师的渲染选择。
+误区：一，把太阳朋克当成加了绿色滤镜的未来城市，错在把可再生能源当贴图，忽略生产与维护动线；二，把任何植物加玻璃房都算太阳朋克，错在缺少能源生产这半边，那只是亲生物设计；三，以为它必须没有冲突，错在宣言允许乐观、允许描写转型挣扎，只是绝不悲观 [3]；四，把大眼动漫脸当作风格必需，错在那是插画师的渲染选择，不是风格必需。
 
 识别要点：一，同框至少两类能源装置（光伏板、镜面聚光、风机、水轮）与一类食物装置（菜畦、花箱、果树）；二，有维护痕迹：工具、扳手、明露水管、储水罐、补丁与做旧金属；三，建筑带曲线、木构或花窗，与平直光伏板并置；四，光源为暖调高调日光，阴影短而暖；五，人物两到四人，动作围绕种植或修理，视线指向同一设备。
 
 ## 10. 学习与创作要点
 
-观察方法：把参考图拆成能源、食物、维护、居住四层各临一遍再合层，检验三件事是否落在同一条动线上。
+观察方法：把视觉示例拆成能源、食物、维护、居住四层各临一遍再合层，检验三件事是否落在同一条动线上。
 
 练习：一，一张画里必须同时出现光伏板、菜畦与工具，不许加文字；二，把赛博朋克街景逐项换成斜射日光、藤架、雨水管与水罐；三，在草图上画一条人物能走完的箭头路线，验证发电、种植与维修是否共线；四，只用暖米白、赭、草绿、深叶绿、光伏蓝五色加一个高光色。
 
@@ -107,20 +102,20 @@ verified_sources_count: 6
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 屋顶温室、阳台菜畦、光伏板、圆形镜面聚光器、工具带与扳手、并肩劳作居民、花串圆叶菜 | rooftop greenhouse, balcony vegetable beds, photovoltaic panels, round mirror concentrator, tool belt and wrench, residents working side by side, blossom clusters, nasturtium leaves |
-| 构图与空间 | 多层同框，前景叶片作框，中景人物与设备，远景建筑与山坡镜阵，斜向廊架与管线串起动线 | layered depth, foreground foliage framing, midground figures with equipment, background housing and hillside collectors, diagonal trellis and pipework linking one route |
+| 主体与母题 | 屋顶温室、梯田菜畦、光伏板、带手轮的蓄水罐、明露水管与储水塔、浇水的居民与工具箱、花串圆叶菜 | rooftop greenhouse, terraced vegetable beds, photovoltaic panels, cistern with handwheel valve, exposed pipes and water tower, watering resident, tool crate, blossom clusters, nasturtium leaves |
+| 构图与空间 | 多层同框，前景叶片作框，中景温室与人物，远景公寓、梯田与山坡，斜向小路与管线串起动线 | layered depth, foreground foliage framing, midground dome greenhouse and figures, background apartments, terraces and hills, diagonal path and pipework linking one route |
 | 媒介、笔触与材质 | 数字水粉厚涂笔触，软刷痕；木材、藤编、做旧金属、清水混凝土、玻璃与湿亮叶面 | painterly digital gouache, visible soft brushwork, timber, wicker, weathered metal, pale concrete, glass, glossy leaves |
-| 色彩与光影 | 暖阳黄、草绿、赭与混凝土灰为底，光伏蓝与天蓝补色；四十五度斜射日光，短暖影、叶影斑驳 | warm cream-ochre base, grass and deep leaf green, teal-blue accents of panels and sky, forty-five degree afternoon sun, short warm shadows, dappled leaf shadow |
+| 色彩与光影 | 草绿与暖阳黄为底、赭与混凝土灰点缀，光伏蓝与天蓝补色；四十五度斜射日光，短暖影、叶影斑驳 | grass green and warm sunlit yellow base with ochre and pale concrete accents, teal-blue accents of panels and sky, forty-five degree afternoon sun, short warm shadows, dappled leaf shadow |
 | 氛围与情绪 | 明亮、可居、互助、有节制的乐观，忙而不乱的午后 | bright, habitable, mutual-aid, restrained optimism, unhurried afternoon |
 | 负向词与避开项 | 雨夜霓虹、废土垃圾堆、冒烟烟囱、冷硬黑影、无菌白色极简、无植物玻璃塔楼、过饱和紫粉渐变、错误手指 | neon rain night, rusted wasteland scrap, smoking stacks, harsh black shadows, sterile white minimalism, plantless glass towers, oversaturated magenta gradients, extra fingers |
 
-**简洁正向提示词**：中文：暖阳下，屋顶温室、阳台菜畦与检修中的镜面聚光器由一条廊架动线串联，人们在其中种菜与修东西。English: A warm, sunlit neighbourhood where a rooftop greenhouse, balcony vegetable beds and a mirror concentrator under repair are linked by one trellis route, with residents gardening and fixing things together.
+**简洁正向提示词**：中文：暖阳下的梯田社区，玻璃穹顶温室、屋顶光伏板、菜畦与带手轮的蓄水罐由一条小路和明管串联，两位居民正在浇水和拧阀。English: A sunlit terraced neighbourhood where a glass dome greenhouse, rooftop solar panels, vegetable beds and a cistern with a handwheel valve are linked by one path and exposed pipes, with two residents watering plants and turning the valve.
 
-**详细正向提示词**：Solarpunk illustration of a neighbourhood where energy, food and repair share one daily route: a timber-framed greenhouse with climbing vines beside pale concrete apartments whose balconies carry blue photovoltaic panels and rows of vegetable planters; in the foreground a large round mirror concentrator on a concrete plinth is being tightened with a wrench by a resident wearing a tool belt, while three neighbours watch and talk; warm forty-five degree afternoon sunlight, dappled leaf shadows, short soft warm shadows; palette of warm cream and ochre, grass and deep leaf green, teal-blue accents from panels and sky; organic Art Nouveau curves meeting right-angled engineering, exposed pipes, a water tank, hanging purple blossom clusters and round nasturtium leaves framing the bottom edge; clean painterly digital gouache rendering with visible soft brush texture, high detail on foliage and tools, calm, generous, hopeful mood.
+**详细正向提示词**：Solarpunk illustration of a terraced eco-community where energy, food and repair share one daily route: a timber-framed glass dome greenhouse with climbing vines on the left, pale concrete apartments with two blue photovoltaic panels on the roof and planted balconies on the right, a green water tower and exposed pipe running down to a round concrete cistern with a red handwheel valve; rolling crop terraces step down on the left, a pale ochre path winds from the foreground to the greenhouse door; two residents work — one waters the beds with a green watering can, the other turns the cistern valve; a wooden tool crate with a wrench, trowel and screwdriver sits in the foreground; warm afternoon sun from upper right, short soft warm shadows, palette of grass and deep leaf green with warm ochre patches, teal-blue accents from panels, glass and tank; organic Art Nouveau curves meeting right-angled engineering, round leaves and purple blossom clusters framing the bottom edge; clean painterly digital gouache with visible soft brush texture, calm, generous, hopeful mood.
 
 **负向提示词**：cyberpunk neon, rain-slick night city, dystopian ruins, smog and smoking stacks, rusted scrap piles, harsh black shadows, cold sterile white minimalism, glass towers without plants, oversaturated magenta-purple gradients, empty streets, text, watermark, extra fingers, malformed wrench, pipe ends that go nowhere
 
-**依据声明**：本提示词是依据本次调研的视觉语法（第 4 节）、参考图观察（第 5 节）与来源 [1]–[6] 美学清单的模板化整理，属中英文分层转写，不是从参考原图反推的原 prompt。
+**依据声明**：本提示词是依据本次调研的视觉语法（第 4、5 节）与来源 [1]–[6] 美学清单的模板化整理，属中英文分层转写，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
@@ -137,4 +132,4 @@ verified_sources_count: 6
 
 **矛盾与缺口**
 
-术语作者归属存在分歧：直接读取的 2008 年博文未署名，与中文维基所称「未署名作者」一致，但有媒体文章把作者写作 John Robert，本文采信原始博文，不给出姓名。同名生存建造游戏的发行年份记录不一致：ACMI 将其列为与《Saltsea Chronicles》同年，另有引用指向更晚年份，本文因此不写该作年份。社群宣言的发布时间在社群版本与论文叙述之间略有差异，本文记为 2019 至 2020 年。检索限制方面，中英文维基、Anglistik 论文与 Extrapolation 论文均因抓取失败或 403 未读到正文，标为【未核实】；参考原图为 AI 生成的风格示意，不具备谱系价值，本文只作特征比对。尚缺拉美、东亚等非英语社群一手视觉样本的系统取样。
+术语作者归属存在分歧：直接读取的 2008 年博文未署名，与中文维基所称「未署名作者」一致，但有媒体文章把作者写作 John Robert，本文采信原始博文，不给出姓名。同名生存建造游戏的发行年份记录不一致：ACMI 将其列为与《Saltsea Chronicles》同年，另有引用指向更晚年份，本文因此不写该作年份。社群宣言的发布时间在社群版本与论文叙述之间略有差异，本文记为 2019 至 2020 年。检索限制方面，中英文维基、Anglistik 论文与 Extrapolation 论文均因抓取失败或 403 未读到正文，标为【未核实】；视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。尚缺拉美、东亚等非英语社群一手视觉样本的系统取样。

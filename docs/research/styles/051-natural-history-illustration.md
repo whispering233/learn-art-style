@@ -5,8 +5,6 @@ name_zh: 博物学图谱
 name_en: Natural History Illustration
 slug: natural-history-illustration
 category: 版画、插画与漫画
-video_timecode: "03:31"
-reference_image: references/art-styles/051.webp
 sources_count: 10
 authoritative_sources_count: 10
 verified_sources_count: 7
@@ -14,7 +12,7 @@ verified_sources_count: 7
 
 ## 1. 概览与定位
 
-博物学图谱（Natural History Illustration），编号 051，中文名博物学图谱，别名博物画、自然史插画，属版画、插画与漫画，主要流行于 16 世纪中叶至 19 世纪末的欧洲与北美，今由科学插画延续。一句话定义：以物种识别与知识记录为首要目标，把完整生物体、放大局部与发育阶段按知识逻辑排在同一版面的写实图像[1][2][5]。视频原句「全株和局部并置，便于观察生长过程。」点出两项版面惯例：整体与花、果、种子、剖面同版并置；卵、幼虫、蛹、成虫等阶段并置以说明变态。该句只概括编排逻辑，图谱还含动物、真菌与矿物，本文以植物与昆虫图谱为主轴。
+博物学图谱（Natural History Illustration），编号 051，中文名博物学图谱，别名博物画、自然史插画，属版画、插画与漫画，主要流行于 16 世纪中叶至 19 世纪末的欧洲与北美，今由科学插画延续。一句话定义：以物种识别与知识记录为首要目标，把完整生物体、放大局部与发育阶段按知识逻辑排在同一版面的写实图像[1][2][5]。索引提示语「全株和局部并置，便于观察生长过程。」点出两项版面惯例：整体与花、果、种子、剖面同版并置；卵、幼虫、蛹、成虫等阶段并置以说明变态。该句只概括编排逻辑，图谱还含动物、真菌与矿物，本文以植物与昆虫图谱为主轴。
 
 ## 2. 历史脉络与时代语境
 
@@ -55,13 +53,14 @@ verified_sources_count: 7
 | 细节密度 | 高而不均，繁殖器官与鉴别特征处加密，背景为零；常配比例尺与注记。 |
 | 母题与符号 | 全株、花、果、种子与剖面；卵—幼虫—蛹—成虫序列；寄主植物；编号、学名与产地注记。 |
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-观察对象为本地 `references/art-styles/051.webp`，仅作本地分析，不入库、不嵌入产物。旧纸横幅。左侧为完整鸢尾一株：根茎与须根裸露，叶、花苞与一朵紫花向上展开；左下放大镜内是带黄白须毛与紫脉的花瓣特写。上方中部并列毛虫、悬垂的蛹与一只黑褐凤蝶，衬淡色圆点环。中部为蒴果系列：闭合果、露出橙褐种子的裂果、三室切面、单粒种子与落瓣。右上金环圆框内为银发动画少女持镜立于鸢尾山峦前，右下大片留空。
+观察对象为随包交付的 SVG 示例：暖米色旧纸横幅上，双线细框内按图谱版面排布整株植物、展翅蛾、翅面放大图与花果剖面，底部为无字比例尺。
 
-- 符合之处：整株鸢尾配蒴果剖面、种子与花瓣特写，即「全株和局部并置」；毛虫、蛹与成虫同版，即「便于观察生长过程」，近梅里安式生活史[8]；细墨线与薄涂水彩合乎惯例[1][5]。
-- 偏离或简化：无图版号、学名、比例尺与字母注记，而图谱靠标注建立检索关系[6]；右上人物圆框与放大镜属叙事装饰。
-- AI 生成迹象：圆框内动画少女与写实博物画异质；放大镜内花瓣并非左上那朵花的同一部位，镜框与叶、根的遮挡混乱；横切面种子与裂果着生不对应；凤蝶无尾突，蛹无丝带固定；虚线圆环无信息。这些不可当作风格特征。
+- 符合特征：其一，左侧整株植物连根茎与须根，茎上有多枚羽状叶、一朵五瓣赭橙花与两枚花苞，根、茎、叶、花同版；其二，中上圆框内是一只展翅蛾，下方另排分节毛虫与悬垂的蛹，形成生活史序列；其三，右上由虚线引出的圆镜放大翅面，可见等距鳞列、眼斑与同心圆层；下方并置完整蔷薇果、剖开露出瘦果的果实与散落单粒种子。细褐墨线配排线、点刻与薄涂水彩，纸底留白作高光，光线均匀而无强投影[1][4][5]。
+- 偏离或简化：全图没有图版号、学名与字母注记，只有无字比例尺，物种也被泛化为通用花果与蛾类，未给出可鉴定到种的特征。
+- 不应作为必要特征：旧纸底纹、四周暗角与双线边框只是仿旧载体和版面装饰，纸面颗粒不属于识别规则。
+- 与索引提示语的对应：整株与花、果、种子、翅面局部同版并置，毛虫—蛹—成虫同版，正对应「全株和局部并置，便于观察生长过程」。
 
 ## 6. 技法、媒介与制作流程
 
@@ -99,7 +98,7 @@ verified_sources_count: 7
 
 与清代本草图谱相比，《植物名实图考》（1848）以木刻线条与整株图见长，1714 种配 1805 图，多据新鲜植株写生，图可鉴定科属[6]；欧洲图谱倚重水彩明暗与解剖放大图[1]。两者都以「可鉴定」为归宿，但欧洲多剖面与图版序列，中国多整株轮廓（研究者推断）；欧洲采集则与殖民贸易相连[1]。
 
-影响领域：平面设计借用图版编号、留白版式与植物图案；插画、游戏与影视以生物图鉴、道具设定和界面素材延续图版语言（研究者推断）；科学传播把写生扩展为动画与展览[3][7]；AI 生成中 botanical illustration、natural history plate 等提示词常混入二次元等无关元素。
+影响领域：平面设计借用图版编号、留白版式与植物图案；插画、游戏与影视以生物图鉴、道具设定和界面素材延续图版语言（研究者推断）；科学传播把写生扩展为动画与展览[3][7]；AI 生成中 botanical illustration、natural history plate 等提示词可复现图版语言，但须避免无关人物与奇幻装饰。
 
 ## 9. 常见误区与识别要点
 
@@ -134,21 +133,21 @@ verified_sources_count: 7
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 完整植物全株、花部放大、蒴果剖面与种子、卵至成虫生活史 | whole plant with roots, flower close-up, capsule cross-section, seeds, caterpillar, chrysalis, butterfly, life cycle |
-| 构图与空间 | 旧纸横幅，主位全株，局部与剖面按编号成排，圆形放大图，无背景 | antique parchment plate, blank margins, dominant whole specimen, numbered inset row, circular detail vignettes, no landscape |
+| 主体与母题 | 完整植物全株、花部与翅面圆形放大、毛虫与悬蛹、蔷薇果剖面与瘦果种子 | whole plant with roots, rose-hip cross-section and seeds, moth with spread wings, circular wing-scale detail, caterpillar, hanging chrysalis, life cycle |
+| 构图与空间 | 旧纸横幅，主位全株，局部与剖面成组排列，圆形放大图与无字比例尺，无背景 | antique parchment plate, blank margins, dominant whole specimen, grouped inset row, circular detail vignettes, unlabelled scale bar, no landscape |
 | 媒介、笔触与材质 | 细墨线、点刻、蚀刻排线、水彩薄涂、纸白高光、手工着色微不匀 | fine ink outline, stipple, etching hatching, translucent watercolor wash, paper-white highlights, hand-colored plate |
 | 色彩与光影 | 低饱和固有色，均匀漫射光，体积靠明暗与线条，无强投影 | muted ochre, olive, violet, cream; even diffuse light; subtle modeling; no cast shadows |
 | 氛围与情绪 | 安静、严谨、档案式、可供研究 | quiet, scholarly, archival, patient observation, museum plate |
 | 负向词与避开项 | 二次元人物、奇幻生物、风景背景、强投影、荧光色、水印文字 | anime girl, fantasy creature, landscape, dramatic lighting, neon colors, modern objects, watermark, garbled text |
 
-**简洁正向提示词**：旧纸横幅上，整株植物与花部特写、蒴果剖面、毛虫至蝴蝶的生活史按编号并置，细墨线水彩薄涂。
-English: On an aged parchment plate, a whole plant with flower close-ups, capsule cross-sections and a caterpillar-to-butterfly life cycle are arranged as numbered insets in fine ink lines and translucent watercolor.
+**简洁正向提示词**：旧纸横幅上，整株植物、展翅蛾的翅面圆形放大、毛虫与悬蛹、蔷薇果剖面与种子成组并置，细墨线水彩薄涂。
+English: On an aged parchment plate, a whole plant, a moth with a circular wing-scale detail, a caterpillar and hanging chrysalis, and a rose-hip cross-section with seeds are arranged as grouped insets in fine ink lines and translucent watercolor.
 
-**详细正向提示词**：A horizontal antique natural history illustration plate on warm, lightly worn parchment, composed like a 19th-century botanical and entomological study sheet. A complete plant in flower occupies the left side, showing exposed roots and rhizome, upright leaves, buds and one large blossom. Across the upper middle, the same insect appears at several stages — caterpillar on a leaf, hanging chrysalis, and emerged swallowtail butterfly — each set against a faint hand-stippled roundel. The centre holds a row of dissections: closed seed capsule, split capsule revealing seeds, three-chambered cross-section, single seed and a detached petal. Fine sepia ink outlines with delicate stippling and copperplate-style hatching describe veins, hairs and surfaces; translucent watercolor washes in muted violet, olive green, ochre and cream sit over the paper, which supplies the highlights. Even diffuse light, no cast shadows, no background scenery, generous blank space, small plain serif plate numbers and caption lines. Quiet, scholarly, archival mood, original species design.
+**详细正向提示词**：A horizontal antique natural history illustration plate on warm, lightly worn parchment, composed like a 19th-century botanical and entomological study sheet. A complete plant occupies the left side, showing exposed roots, fine root hairs, pinnate leaves, a five-petalled ochre-orange blossom and two buds. At the upper middle, a spread-wing moth sits in a circular vignette, with a dashed leader line running to a round magnifier at upper right that enlarges the wing scales, concentric eyespot rings and rows of scales; below are a segmented caterpillar and a hanging chrysalis. Along the lower middle, a whole rose hip, a split hip revealing achenes and three loose seeds are grouped together. Fine sepia ink outlines with delicate stippling and copperplate-style hatching describe veins, hairs and surfaces; translucent watercolor washes in muted ochre, olive and cream sit on the paper, which supplies the highlights. A plain unlabelled scale bar sits at the bottom; even diffuse light, no cast shadows, no background scenery, generous blank margins. Quiet, scholarly, archival mood, original species design.
 
 **负向提示词**：anime girl, chibi character, fantasy creature, landscape background, dramatic lighting, hard cast shadow, neon colors, glossy 3D render, modern objects, frame ornament, watermark, signature, gibberish text, extra tails or missing legs on insects
 
-**依据声明**：本提示词由本次调研归纳的视觉语法模板化整理，用于复现风格语言，不是从参考原图反推的原 prompt。
+**依据声明**：本提示词基于本次调研归纳的视觉语法模板化整理，用于复现风格语言，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
@@ -171,4 +170,4 @@ English: On an aged parchment plate, a whole plant with flower close-ups, capsul
 
 未核实项：奥杜邦图册「435 幅」等统计未写入正文；Kew、Dumbarton Oaks、大都会与 NGA 页面分别因 403、结构抓取失败或 429 未能读取全文。
 
-样本局限：参考原图 `references/art-styles/051.webp` 为 AI 生成的风格示意，不是历史作品，其中的二次元人物、道具与生物学偏差已作为反例标注，不得当作风格特征。
+样本局限：视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。

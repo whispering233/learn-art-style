@@ -5,8 +5,6 @@ name_zh: 针幕动画
 name_en: Pinscreen Animation
 slug: pinscreen-animation
 category: 动画
-video_timecode: "03:49"
-reference_image: references/art-styles/059.webp
 sources_count: 9
 authoritative_sources_count: 7
 verified_sources_count: 8
@@ -16,7 +14,7 @@ verified_sources_count: 8
 
 针幕动画（Pinscreen Animation，法语 écran d'épingles）编号 059，类别动画。它按媒介装置而非艺术运动命名：竖直白板密布数十万小孔，每孔穿一枚可伸缩的金属针；摄像机正对板面，侧光斜射，针伸出处投影成暗，针缩回处露出白板，由此得到从黑到白的连续灰阶，逐格改动针位即成片【2】【4】。其年代始于 1930 年代初的巴黎，由 Alexeïeff 与 Parker 发明，1933 年首片问世；地域以法国与加拿大（NFB 传承）为主【1】【4】【5】。一句话定义：以密排钢针的投影深浅充当“像素”、逐格拍摄的单色动画工艺。
 
-视频原句「密排细针受侧光，靠针影深浅塑形。」点出三个支点：针阵、侧光、以影定形【2】【4】。本文补足历史与做法，并指出原句未提的一点：画面几乎没有硬轮廓，质感近于版画或炭笔【4】【7】。
+索引提示语「密排细针受侧光，靠针影深浅塑形。」点出三个支点：针阵、侧光、以影定形【2】【4】。本文补足历史与做法，并指出提示语未提的一点：画面几乎没有硬轮廓，质感近于版画或炭笔【4】【7】。
 
 ## 2. 历史脉络与时代语境
 
@@ -52,14 +50,14 @@ verified_sources_count: 8
 - 细节密度：分辨率受针距限制（52×39 厘米约 24 万针，每平方厘米百余针，本文折算），五官衣纹只留大形，画面被迫做减法【4】。
 - 母题与符号：夜、梦、妖魅、变形与文学音乐改编，形体常由一个对象渐变成另一个【1】【7】。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-- 符合一：全幅只有黑白与中间灰，无彩色、无描边；面部、唇线与披帛的亮面由密集亮点堆出，正是“无硬轮廓、以灰阶成形”的针幕逻辑【4】。
-- 符合二：整幅覆盖等距细点阵，亮部暗部均带颗粒，恰似斜光下针影留下的织纹【2】。
-- 符合三：光自左侧来，镜框左缘、额前碎发、肩线与镜中月面最先亮，右侧烟雾般的长发与右下大片区域压暗；镜月夜与星饰也合于针幕偏爱的夜梦母题【1】【7】。
-- 偏离与简化：亮部被处理成“暗底上的亮点”，像反相网点；真实针幕是针缩回处白板平滑发亮、针伸出处投影变暗，亮部应更匀净，针影亦应带单一方向性【2】。
-- 生成痕迹：持镜的手与镜框底部饰件粘连、指节含混；发饰上的四角星与虚线“光芒”是凭空添加；镜中满月没在脸上留下同向照明；右下黑场只有均匀颗粒而无渐短针影。这些是生成噪声，不可当风格特征。
-- 说明：参考原图存于被忽略的 references/art-styles/，仅作本地分析，不入库、不引用、不复制。
+观察对象为随包交付的 SVG 示例：单色针幕静帧，左侧海崖上立一座灯塔，灯室向右射出两道扇形光束，照亮夜海波纹，右上方悬一枚小满月，右半画面沉入深灰暗场。
+
+- 符合特征：其一，全图只有黑、白与中间灰，无彩色、无描边；灯塔与崖顶只靠明暗渐变显形，没有墨线与硬边；其二，整幅覆盖等距细点阵，亮部与暗部都带颗粒，中灰处最接近飞尘或炭笔的绒面；其三，光从左侧灯室与侧向来，塔身左缘、崖顶与海面左侧波纹最亮，向右逐渐压暗成大片暗场；其四，光束自灯室向右上、右下扩散，光束边缘与海面波纹由亮渐隐，夜、海、月与光合于针幕偏爱的夜梦母题[1][4][7]。
+- 偏离或简化：灯室、崖壁与海面由矢量渐变加模糊滤镜直接塑形，右上海面与天空仍带均匀点阵；真实针幕靠针伸缩与单一侧光形成明暗，亮部应更匀净、暗部才起绒，此图把光束画成边缘笔直的扇形，略近版画插画。
+- 不应作为必要特征：灯塔、满月与草叶的具体题材以及四角暗角、点阵叠加强度，属于母题与画面效果，不应视为风格必要元素。
+- 与索引提示语的对应：密排细针的等距点阵受左侧光，塔身与海浪靠针影深浅的连续灰阶塑形，对应「密排细针受侧光，靠针影深浅塑形」。
 
 ## 6. 技法、媒介与制作流程
 
@@ -115,26 +113,26 @@ verified_sources_count: 8
 3. 正反两版：同一构图做“白底暗面”与“暗底亮点”两版，比较哪版更合真实针幕的受光逻辑【2】。
 4. 版画临摹：临一张飞尘法铜版画的灰阶过渡，再改写成单色动画分镜。
 
-视觉配方：黑白灰单色、九成暗场；单一低角度侧光；主体占一侧，靠边缘微亮带出形体；全幅毫米级等距点阵、无描边；亮部留干净白板，暗部起绒；只用缓变与变形转场；题材取夜、梦、镜、雾。
+视觉配方：黑白灰单色、九成暗场；单一低角度侧光；主体占一侧，靠边缘微亮带出形体；全幅毫米级等距点阵、无描边；亮部留干净白板，暗部起绒；只用缓变与变形转场；题材取夜、梦、海、雾。
 
 ## 11. AI 绘图提示词分层
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 单色侧脸人物、镜中满月、烟状长发；夜梦与文学改编题材 | monochrome side-profile figure, full moon in a mirror, hair turning to smoke, nocturnal dream imagery, literary adaptation motif |
-| 构图与空间 | 正面舞台平面，主体偏左，右侧大片暗场留白，无透视 | frontal stage-like flat composition, subject at left third, large dark void at right, relief plane, no linear perspective |
+| 主体与母题 | 海崖上的灯塔与扇形光束、夜海波纹、满月与崖顶草叶；夜梦与文学改编题材 | monochrome lighthouse on a sea cliff, fan of light beams, night sea waves, full moon and cliff grass, nocturnal dream imagery, literary adaptation motif |
+| 构图与空间 | 正面舞台平面，灯塔偏左，右侧大片暗场留白，无透视 | frontal stage-like flat composition, lighthouse at left third, large dark void at right, relief plane, no linear perspective |
 | 媒介、笔触与材质 | 针幕摄影，细针受斜射侧光，等距点阵，炭笔与飞尘般绒面 | pinscreen animation still, fine pins lit by raking light, even dot-grid texture, charcoal and mezzotint softness, no ink lines |
 | 色彩与光影 | 纯黑白灰，单一低角度侧光；缩针处亮，伸针处暗，过渡连续 | pure black-and-white greyscale, single low side light, bright where pins recede, dark where pins protrude, continuous tonal gradation |
 | 氛围与情绪 | 幽静、宿命、梦魇与诗意，如暗室中会呼吸的版画 | hushed, fatalistic, oneiric and lyrical, like a breathing engraving seen in a dark studio |
 | 负向词与避开项 | 避开彩色、硬轮廓、矢量平涂、粗网点、三维渲染、塑料高光、文字 | no color, no crisp outlines, no vector flat fill, no coarse halftone, no 3D render, no glossy plastic, no text |
 
-**简洁正向提示词**：中文：一幅针幕动画静帧，单色灰阶，侧脸女子对镜照月，烟状长发卷入暗场。English: A monochrome pinscreen animation still of a woman in profile gazing into a mirror that holds the moon, her hair dissolving into smoke against a dark field.
+**简洁正向提示词**：中文：一幅针幕动画静帧，单色灰阶，海崖灯塔将扇形光束射向夜海，右侧沉入深灰暗场。English: A monochrome pinscreen animation still of a lighthouse on a sea cliff casting a fan of light across the night sea, the right side sinking into a dark grainy void.
 
-**详细正向提示词**：English: A 16:9 pinscreen animation still in pure black-and-white greyscale. In the left third, a young woman in side profile gazes into an ornate oval mirror holding a bright full moon; her long hair loosens and drifts to the right, dissolving into smoke-like waves that fade into a deep charcoal void. A single low side light rakes across the scene, so every form is modelled only by the length of shadows cast by tightly packed pins: surfaces facing the light stay clean and luminous, while recessed areas sink into velvety, grainy darkness. The whole frame carries a fine, evenly spaced dot-grid texture with soft blurred contours and no ink outlines, resembling a blend of mezzotint, charcoal and an animated engraving. Mood: hushed, oneiric, slightly uncanny, like a dream glimpsed in a dark studio. No colour, no hard edges, no digital gloss.
+**详细正向提示词**：English: A 16:9 pinscreen animation still in pure black-and-white greyscale. On the left third, a tall lighthouse stands on a rocky sea cliff with tufts of grass along the edge; its lantern room projects a fan of light beams across the dark sky and water toward the right. The night sea fills the lower right with soft horizontal wave lines fading into darkness, and a small pale full moon hangs in the upper right. A single low side light rakes across the scene, so every form is modelled only by the length of shadows cast by tightly packed pins: surfaces facing the light stay clean and luminous, while recessed areas sink into velvety, grainy darkness. The whole frame carries a fine, evenly spaced dot-grid texture with soft blurred contours and no ink outlines, resembling a blend of mezzotint, charcoal and an animated engraving. Mood: hushed, oneiric, slightly uncanny, like a dream glimpsed in a dark studio. No colour, no hard edges, no digital gloss.
 
-**负向提示词**：English: color, saturated palette, crisp ink outlines, vector flat fill, coarse halftone dots, 3D render, glossy plastic, lens bokeh, text, watermark, logo, extra fingers, deformed hands, cluttered background.
+**负向提示词**：English: color, saturated palette, crisp ink outlines, vector flat fill, coarse halftone dots, 3D render, glossy plastic, lens bokeh, text, watermark, logo, flat uniform grey, hard cast shadows, cluttered background.
 
-**依据声明**：本提示词依据本次调研归纳的视觉语法（等距针阵、斜射侧光、连续灰阶、无硬轮廓）模板化整理，属模板化转写，并非从参考原图反推。
+**依据声明**：本提示词依据本次调研归纳的视觉语法（等距针阵、斜射侧光、连续灰阶、无硬轮廓）模板化整理，属于基于视觉语法的模板化整理，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 

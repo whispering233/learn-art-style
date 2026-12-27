@@ -5,8 +5,6 @@ name_zh: 沙动画
 name_en: Sand Animation
 slug: sand-animation
 category: 动画
-video_timecode: "03:52"
-reference_image: references/art-styles/060.webp
 sources_count: 9
 authoritative_sources_count: 7
 verified_sources_count: 9
@@ -16,11 +14,11 @@ verified_sources_count: 9
 
 ## 1. 概览与定位
 
-- 编号 `060`；中文名沙动画；英文名 Sand Animation；slug `sand-animation`；索引分类：动画；视频起始时间码 03:52。
+- 编号 `060`；中文名沙动画；英文名 Sand Animation；索引分类：动画。
 - 别名：沙画动画、沙上动画、灯箱沙画、粉末动画（powder animation）、沙绘（sand drawing）。
 - 年代与地域：作为实验动画技法在 20 世纪 60 年代末成形，加拿大、瑞士、匈牙利为主要发源地，2000 年代后借电视与网络扩散至全球。
 - 一句话定义：把细沙铺在底面透光的玻璃上，用手指、手掌和简单工具增减沙层，靠沙层厚度改变透光量来成像，并逐格拍摄或现场演示的动画形式。
-- 视频原句：“在底光玻璃上增减沙粒，人物和圆镜由亮暗交界成形。”原句指出两点：媒介是底光玻璃上可增减的沙粒，造型靠透光量形成的亮暗交界而非勾线；其中“人物和圆镜”是参考图的题材，不属于风格定义。
+- 索引提示语：「在底光玻璃上增减沙粒，人物和圆镜由亮暗交界成形。」这句提示语指出两点：媒介是底光玻璃上可增减的沙粒，造型靠透光量形成的亮暗交界而非勾线；其中「人物和圆镜」只是题材举例，不属于风格定义。
 
 ## 2. 历史脉络与时代语境
 
@@ -58,16 +56,14 @@ verified_sources_count: 9
 - **细节密度**：大形清楚，小细节受沙粒与指幅限制；细节集中在侧脸、手、发丝等关键位置。
 - **母题与符号**：侧影人物、变身链条、圆与旋涡、飞鸟、星点、沙漠；变形本身就是转场语法 [6]。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-- **符合特征一**：整幅为暖琥珀单色，左上最亮，右上压成深褐近黑，符合沙越厚越暗的底光逻辑。
-- **符合特征二**：女子侧脸与身形以深色块出现，眉眼鼻唇靠亮面与暗发之间的交界读出，符合“亮暗交界成形”。
-- **符合特征三**：画面遍布细颗粒噪点，衣袖与裙摆有沙斑，圆镜边缘堆成一圈颗粒，像被指推起的沙脊。
-- **符合特征四**：圆镜右侧涌出金色颗粒流，向右上汇成漩涡，对应“增减沙粒”的动势；手与镜柄被简化成少数块面，未作写实刻画。
-- **偏离与简化**：人物用清晰漫画眼、精灵耳与蓝色长发的插画造型，并有蓝金撞色和平滑渐变；真实沙动画底光下只有单色明暗，细发丝与均匀描边难以成立。
-- **AI 生成痕迹（不可当作风格特征）**：镜内反射与右侧漩涡的逻辑不连贯，镜柄结构含混，右下空白边界过于平滑，像数字渐变而非沙的堆散。
-- **与视频原句的对应**：底光玻璃对应整幅背光透射；增减沙粒对应镜周与右侧沙流；人物与圆镜由亮暗交界成形对应侧影与镜环。
-- **声明**：参考原图仅作本地分析，不入库、不提交，也不在原型、SVG 或画廊中引用。
+观察对象为随包交付的 SVG 示例：暖琥珀底光的玻璃灯箱上，一头深褐剪影巨鲸自左向右游过，喷沙升成雾柱，尾鳍扫起沙浪并在右半卷成螺旋涡流，底部是沙丘与草丛。
+
+- 符合特征：其一，整幅为暖蜜黄到深褐的单色阶，左上最亮，右上与右下压暗，沙越厚越暗，底光逻辑清楚；其二，巨鲸无勾线，以深褐剪影与周围亮沙的交界成形，边缘经柔化与颗粒处理，尾鳍与胸鳍只留大体块；其三，鲸背上方散落密集沙粒，升成向右上的喷沙雾柱；尾鳍扫出的沙浪与右半三四道弧线卷成螺旋涡流，对应「增减沙粒」的动势；其四，底部两层沙丘与角落芦苇丛呈深色剪影，地面散布颗粒噪点与扫痕。
+- 偏离或简化：画面没有人物与圆镜，叙事主体换成鲸与涡流；沙粒堆积多用柔化弧线加散点，沙层厚度被简化为平滑渐变，缺少真实指推沙脊、掌抹过渡与露出白玻璃的硬亮面。
+- 不应作为必要特征：角落的芦苇草丛、四角暗角以及均匀的噪点颗粒属于装饰与后期效果，不应视为风格必要元素。
+- 与索引提示语的对应：底光玻璃、沙粒增减与亮暗交界成形三点齐备，对应「在底光玻璃上增减沙粒，人物和圆镜由亮暗交界成形」；「人物和圆镜」只是提示语中的题材举例。
 
 ## 6. 技法、媒介与制作流程
 
@@ -113,7 +109,7 @@ verified_sources_count: 9
 - 轮廓边缘带颗粒和扫痕，偶见指推的沙脊与吹出的柔边。
 - 画面有轻微的透光不均，看不见外部投影光源。
 - 转场多为连续变形，前后共用同一片沙，几乎不用硬切 [6]。
-- 出现清晰漫画五官、彩发、平滑渐变或均匀细线时，应判为模仿沙纹理的数字插画。
+- 出现清晰漫画五官、鲜艳发色、平滑渐变或均匀细线时，应判为模仿沙纹理的数字插画。
 
 ## 10. 学习与创作要点
 
@@ -128,7 +124,7 @@ verified_sources_count: 9
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 侧影人物、手势、圆镜、飞鸟与沙流 | silhouette figure in profile, hands, round mirror, birds, drifting sand stream |
+| 主体与母题 | 深褐剪影鲸鱼、喷出的沙粒雾柱、尾鳍扫起的沙浪与螺旋涡流、沙丘与草丛 | dark silhouette whale, drifting sand plume, sweeping tail waves and spiral vortex, sand dunes and grass tufts |
 | 构图与空间 | 俯视单层平面、主体偏左、右半留空并起漩涡 | top-down flat layout, off-center subject, open right half, swirling vortex |
 | 媒介、笔触与材质 | 底光灯箱玻璃、细沙颗粒、指推沙脊、扫痕与雾状擦除 | backlit glass lightbox, fine sand grains, finger-swept ridges, granular noise, wiped haze |
 | 色彩与光影 | 琥珀到深褐的单色阶，沙厚控制透光，边缘透亮 | warm amber to umber monochrome, light through sand thickness, glowing silhouette edge |
@@ -137,12 +133,12 @@ verified_sources_count: 9
 
 **简洁正向提示词**
 
-中文：在暖色底光的玻璃灯箱上，用细沙扫出侧影人物与圆镜，颗粒与亮暗交界构成整幅画面。
-English: A silhouette figure and a round mirror drawn in fine sand on a warm backlit glass lightbox, entire image formed by grain texture and luminous light-and-dark boundaries.
+中文：在暖琥珀底光的玻璃灯箱上，深褐剪影巨鲸自左游过，喷出的沙粒升成雾柱，尾鳍在右半卷起螺旋涡流。
+English: A dark silhouette whale drifting across a warm amber backlit glass lightbox, a plume of drifting sand grains rising above it and a spiral vortex swirling on the right.
 
 **详细正向提示词**
 
-English: A top-down view of a backlit glass lightbox covered with fine sand, where a female figure in profile and a round hand mirror emerge as dark silhouettes against a glowing warm amber ground. Sand thickness alone controls the light: thin layers glow honey-gold, thick piles fall to deep umber and near black, edges stay soft and granular. Finger-swept ridges, palm smears and a drifting stream of loose grains spiral off to one side, leaving generous open negative space. Monochrome sepia palette, no ink lines, no colour, no layered cels; the whole picture reads as one continuous hand-made sand drawing, intimate, nostalgic and quietly ephemeral.
+English: A top-down view of a backlit glass lightbox covered with fine sand, where a huge whale in dark silhouette glides from left to right against a glowing warm amber ground. Sand thickness alone controls the light: thin layers glow honey-gold, thick piles fall to deep umber and near black, edges stay soft and granular. Fine sand grains spray upward from the whale's back into a drifting plume, while its tail sweeps up a band of sand waves that curls into a broad spiral vortex on the right half of the frame. Low dune ridges and sparse grass tufts line the bottom edge, with generous open space in the upper left. Monochrome sepia palette, no ink lines, no colour, no layered cels; the whole picture reads as one continuous hand-made sand drawing, intimate, nostalgic and quietly ephemeral.
 
 **负向提示词**
 
@@ -150,7 +146,7 @@ English: full color, hard ink outlines, cel shading, anime face details, vector 
 
 **依据声明**
 
-以上为模板化整理，依据本次调研归纳的视觉语法（底光玻璃、沙厚控光、剪影成形、连续形变）转写而成，并非从参考原图反推的原 prompt。
+以上为模板化整理，依据本次调研归纳的视觉语法（底光玻璃、沙厚控光、剪影成形、连续形变）转写而成，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 

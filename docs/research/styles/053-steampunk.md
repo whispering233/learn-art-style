@@ -5,8 +5,6 @@ name_zh: 蒸汽朋克
 name_en: Steampunk
 slug: steampunk
 category: 网络美学与亚文化
-video_timecode: "03:35"
-reference_image: references/art-styles/053.webp
 sources_count: 6
 authoritative_sources_count: 5
 verified_sources_count: 4
@@ -14,9 +12,9 @@ verified_sources_count: 4
 
 ## 1. 概览与定位
 
-编号 053，中文名「蒸汽朋克」，英文名 Steampunk，分类为网络美学与亚文化，视频时间码 03:35。无通行中文别名。它 1987 年起源于美国科幻小说圈，视觉底本取自 19 世纪维多利亚与爱德华时代的蒸汽工业，是跨越文学、装置、服饰与动画的审美亚文化。
+编号 053，中文名「蒸汽朋克」，英文名 Steampunk，分类为网络美学与亚文化。无通行中文别名。它 1987 年起源于美国科幻小说圈，视觉底本取自 19 世纪维多利亚与爱德华时代的蒸汽工业，是跨越文学、装置、服饰与动画的审美亚文化。
 
-一句话定义：以 19 世纪蒸汽与机械工艺为底本、用当代想象重新装配的架空历史视觉风格。视频原句「把压力表、活塞和蒸汽管路做成可见的机械。」指向识别核心：动力部件成为正面展示的造型元素。该句只覆盖工程部件，未涉及时间设定、材料体系与再造历史的态度。
+一句话定义：以 19 世纪蒸汽与机械工艺为底本、用当代想象重新装配的架空历史视觉风格。索引提示语「把压力表、活塞和蒸汽管路做成可见的机械。」指向识别核心：动力部件成为正面展示的造型元素。该句只覆盖工程部件，未涉及时间设定、材料体系与再造历史的态度。
 
 ## 2. 历史脉络与时代语境
 
@@ -45,17 +43,14 @@ verified_sources_count: 4
 - **细节密度**：高密度叠加压力表、阀门、铆钉、铭牌、软管、皮带与齿轮，靠同类材质与重复母题统一，空隙留给蒸汽与暗部。
 - **母题与符号**：压力表、手轮阀、活塞连杆、铆接锅炉、齿轮组、飞艇与钢架、怀表、护目镜、皮工具袋、图纸、烟囱与蒸汽柱。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-本地参考图 053.webp 为横构图工坊场景，仅作本地分析，不入库、不嵌入。
+观察对象为随包交付的 SVG 示例：晨昏薄雾的港湾上空，一艘铆接黄铜飞艇横贯画面，右岸矗立钢架系泊塔，远处厂房烟囱与吊臂浸在暖色侧光里。
 
-**符合风格的特征。** 其一，前景铆接黄铜与铜色活塞机组占据下半部，可见手轮阀、亮面活塞杆、软管与螺栓，中景锅炉上方并列两块带指针圆表，蒸汽自管口升起，正是原句所说的可见机械。其二，人物穿高领白衬衣与深棕束腰外套，腰侧皮袋插扳手，手持黄铜筒状放大镜，合维多利亚劳作与探索装束惯例。其三，光源为木梁吊灯与左侧敞口侧光，金属有暖色高光与边缘氧化痕，背景烟囱与远山压低对比。
-
-**偏离与简化。** 人物为日式动漫画法（大眼、橙红长发、花形发饰），光线明亮干净，缺少煤烟、雾霾与煤气灯暗调；齿轮仅左上角飞轮等少数，核心传动简化为液压缸与活塞，更接近动画工业奇幻的通用机械语言，不能把齿轮堆砌当定义特征。
-
-**AI 生成痕迹。** 右上表盘数字与刻度错乱、指针不对应；手持镜筒与身后管路轮廓粘连、接头未交代；数处管道末端悬空消失；螺栓头大小间距不一，齿轮齿形不规整，工具袋扳手互相融连。这些属生成缺陷。
-
-**与原句对应。** 原句列举的压力表、活塞、管路都在最表层被放大成前景道具，说明该风格在 AI 图中的可见性来自把原理图式部件道具化，而非工程可行性。
+- 符合特征：其一，飞艇气囊以铜皮、皮革箍带与等距铆钉分节束紧，尾部有铜毂三叶螺旋桨，顶部喷汽口升起串状蒸汽；其二，吊舱外壁挂着圆形压力表（刻度、指针与四颗螺钉清晰）与四辐手轮阀，一条弯铜管接入气囊，吊舱另设两枚圆舷窗与暖光吊灯；其三，黄铜金、铜红、铁灰与深棕为主，左侧低位暖光照亮金属缘，背景青灰厂房与白色蒸汽压低对比。
+- 偏离或简化：画面没有人物与工坊内景，也没有活塞连杆与齿轮组，核心换成气囊、吊舱与系泊塔；金属表面干净整齐，缺少煤烟、油垢与锈蚀，更接近理想化的动画机械奇观。
+- 不应作为必要特征：晨昏渐变天空、港湾倒影、远处烟囱厂房与塔顶灯笼属于场景氛围与装饰，不宜当作风格必要元素。
+- 与索引提示语的对应：压力表、手轮阀与蒸汽管路、喷汽口都置于最醒目的吊舱与气囊表面，符合「把压力表、活塞和蒸汽管路做成可见的机械」；活塞与连杆被省略。
 
 ## 6. 技法、媒介与制作流程
 
@@ -87,13 +82,13 @@ verified_sources_count: 4
 
 ## 9. 常见误区与识别要点
 
-**误区。** 一，「堆满齿轮就是蒸汽朋克」：缺动力链与架空前提时，齿轮沦为贴纸。二，「等于怀旧复古」：牛津展与术语资料都强调它是「从未发生的世界」的当代再装配，而非复制消失的过去[1][3]。三，「只有昏黄滤镜」：暖金属须与蒸汽白、青灰背景和暗部共存。四，「只属于欧美」：日本动画 1984 年起即有自身机械谱系[4]。五，「照搬参考图的动漫画风」：动漫人物是画法选择，非风格定义。
+**误区。** 一，「堆满齿轮就是蒸汽朋克」：缺动力链与架空前提时，齿轮沦为贴纸。二，「等于怀旧复古」：牛津展与术语资料都强调它是「从未发生的世界」的当代再装配，而非复制消失的过去[1][3]。三，「只有昏黄滤镜」：暖金属须与蒸汽白、青灰背景和暗部共存。四，「只属于欧美」：日本动画 1984 年起即有自身机械谱系[4]。五，「把某一种动漫画风当风格定义」：动漫人物只是画法选择，非风格必然。
 
 **识别要点。** ① 能读出动力链：表盘、阀、活塞、锅炉、管路至少三件且相互连接；② 材料守约：黄铜、铜、铁、皮革、木、玻璃，不现塑料与霓虹；③ 具维多利亚装束与构件（高领、背带、护目镜、飞艇、钢架大厅）；④ 存在被重新装配的当代物件，呈架空历史感；⑤ 刻度、管路接头与螺栓排列经得起看。
 
 ## 10. 学习与创作要点
 
-**观察方法。** 先找动力来源，再看材料清单，再判断主光方向，最后看哪些部件被推到前景；对照参考图时把 AI 缺陷与风格特征分开记录。
+**观察方法。** 先找动力来源，再看材料清单，再判断主光方向，最后看哪些部件被推到前景；临摹例图时把作画缺陷与风格特征分开记录。
 
 **练习建议。** ① 单件改写：把一件日常电器改成蒸汽朋克装置，必须画出压力表、手轮阀、活塞三件套并标出传动路径；② 材质板：只用黄铜、铜、铁、皮革、深木五种材料上色同一物体，禁用整体金色滤镜；③ 场景改写：同一机器分别放进工坊、飞艇舱与车站；④ 刻度校对：手绘三个表盘并检查数字、刻度与指针。
 
@@ -103,20 +98,20 @@ verified_sources_count: 4
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 铆接黄铜锅炉与活塞机组、压力表与手轮阀、蒸汽管路、维多利亚工装发明家与工具袋 | riveted brass boiler, piston engine, pressure gauges, handwheel valves, steam pipes, Victorian inventor in brown waistcoat and high-collar shirt, leather tool pouch, brass magnifier, steam plumes |
-| 构图与空间 | 机械占前景中景且大于人物，管道木梁框景，工坊向水渠与烟囱敞开 | wide 16:9, machinery in foreground, framed by pipes and timber beams, deep workshop interior, open gate to water channel and chimney, figure smaller than machine |
-| 媒介、笔触与材质 | 数字厚涂或赛璐璐，清晰轮廓线，写实金属反光，黄铜、铜、铁、皮革、深木、玻璃 | painterly digital illustration, anime cel shading, crisp linework, realistic metallic reflections, brass, copper, wrought iron, leather, dark wood, glass, rivets, oxidation |
+| 主体与母题 | 铆接黄铜飞艇气囊与吊舱、压力表与手轮阀、蒸汽管路与喷汽口、系泊钢塔 | riveted brass airship hull and gondola, pressure gauges, handwheel valves, steam pipes and vent, mooring lattice tower, steam plumes |
+| 构图与空间 | 飞艇横贯画面上方，系泊塔立于右侧，港湾与厂房烟囱退入远景 | wide 16:9, airship spanning the upper frame, mooring tower at right, harbor and factory chimneys receding in mist |
+| 媒介、笔触与材质 | 数字厚涂与清晰轮廓线，写实金属反光，黄铜、铜、铁、皮革、深木、玻璃 | painterly digital illustration, crisp linework, realistic metallic reflections, brass, copper, wrought iron, leather, dark wood, glass, rivets, oxidation |
 | 色彩与光影 | 黄铜金、铜红、深棕、铁灰为主，暖侧光与吊灯炉火，青灰阴影与蒸汽白 | brass gold, copper red, dark brown, iron grey, warm side light, hanging lantern, firelight, teal-grey shadows, white steam, low-key warm palette |
 | 氛围与情绪 | 发明与探索的乐观、工坊的蒸汽与油味、略怀旧的冒险气氛 | optimistic invention, adventurous workshop mood, smoke and steam, faint nostalgia, meticulous craftsmanship |
 | 负向词与避开项 | 塑料、霓虹、全息、现代汽车、极简白墙、蓝粉赛博色、无功能齿轮、乱码表盘、畸形手指 | plastic, neon, holograms, LED lights, modern cars, minimalist white interior, cyberpunk blue-pink, random gears without function, garbled gauge numerals, distorted hands |
 
-**简洁正向提示词**：黄铜铆接锅炉与活塞机组前的维多利亚发明家，压力表、手轮阀与蒸汽管路清晰可读，暖侧光与蒸汽，工坊背景。English: A Victorian inventor beside a riveted brass boiler and piston engine, readable pressure gauges, handwheel valves and steam pipes, warm side light and rising steam, workshop interior.
+**简洁正向提示词**：铆接黄铜飞艇悬于薄雾港湾上空，吊舱外挂着压力表、手轮阀与铜管，尾桨与喷汽口正在运转，钢架系泊塔立于右岸。English: A riveted brass airship above a misty harbor, gondola fitted with readable pressure gauges, handwheel valves and copper pipes, tail propeller and steam vent in motion, a steel lattice mooring tower on the right bank.
 
-**详细正向提示词**：A wide steampunk workshop in a timber-framed industrial hall, a riveted brass boiler and a copper piston engine dominating the lower foreground, pressure gauges with clean readable dials, handwheel valves, flanged steam pipes and leather drive belts, a Victorian inventor in a dark brown waistcoat, high-collar white shirt and leather tool pouch examining the mechanism with a brass magnifier, smaller than the machine, warm side light from an open gate mixed with a hanging lantern, white steam softening the background chimney and water channel, painterly digital illustration with crisp linework, realistic metallic reflections, brass gold, copper red and iron grey against deep brown leather and dark wood, rivets and light oxidation, optimistic atmosphere of invention, high detail without clutter.
+**详细正向提示词**：A wide steampunk harbor scene at dusk, a riveted brass airship dominating the upper frame, copper hull wrapped with leather straps and evenly spaced rivet seams, brass nose ring, tail three-blade propeller with a copper hub and a steam vent puffing white steam, a wood-and-brass gondola below carrying a round pressure gauge with clean ticks and needle, a four-spoke handwheel valve, a curved copper pipe feeding into the hull, two round portholes glowing warm and a hanging lantern; on the right bank a riveted steel lattice mooring tower with rope lines and a small lantern, distant factory chimneys and cranes across a misty harbor, warm low side light from the left, brass gold, copper red, iron grey and deep brown palette, painterly digital illustration with crisp linework and realistic metallic reflections, optimistic mood of invention.
 
-**负向提示词**：plastic, neon, LED lights, holograms, modern cars, minimalist white walls, blue-pink cyberpunk lighting, random gears without function, garbled gauge numerals, floating pipes, distorted hands, extra fingers, flat golden filter over everything.
+**负向提示词**：plastic, neon, LED lights, holograms, modern cars, minimalist white walls, blue-pink cyberpunk lighting, random gears without function, garbled gauge numerals, floating pipes, inconsistent rivets, flat golden filter over everything.
 
-**依据声明**：以上关键词依据本次调研整理的视觉语法（动力链、材料表、暖调光影与装束母题）模板化整理而成，并非从参考原图反推的原始提示词。
+**依据声明**：以上关键词依据本次调研整理的视觉语法（动力链、材料表、暖调光影与机械母题）整理而成，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
@@ -132,4 +127,4 @@ verified_sources_count: 4
 - 术语来源一致：牛津展、SFE 与词典摘要都指向 1987 年杰特书信，未发现实质冲突。
 - 年代表述有差异：中文文章曾把《差分机》记为 1991 年出版，SFE 记为 1990 年；本文采用 SFE 的 1990 年[3]。
 - 未能核实项：OED 与央视网页面正文未能正常读取，相关条目均标【未核实】；服饰转向的代表人物姓名未取得可核实来源，正文未写具体人名。
-- 参考原图 053.webp 为 AI 生成示意图，其动漫画风与生成缺陷已单列，不作为风格定义依据。
+- 视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。
