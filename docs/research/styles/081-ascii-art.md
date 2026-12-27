@@ -5,8 +5,6 @@ name_zh: ASCII 字符画
 name_en: ASCII art
 slug: ascii-art
 category: 数字艺术与游戏美术
-video_timecode: "04:49"
-reference_image: references/art-styles/081.webp
 sources_count: 12
 authoritative_sources_count: 8
 verified_sources_count: 9
@@ -18,7 +16,7 @@ verified_sources_count: 9
 
 它诞生于字符编码与缺少图形能力的输出设备：1960 年代出现把照片转成字符图像的实验，1980 年代随公告板系统（BBS）与 Usenet 扩散，1990 年代形成社群与工具，2000 年代以后在日本匿名论坛与终端软件中延续。一句话定义：按等宽网格排列可打印字符，以字形充当笔触与像素、靠疏密和明暗构造图像的数字图形技法 [2][4]。
 
-视频原句「用字符的疏密排列，拼出五官、轮廓和明暗」点出核心机制：字符既是文字也是笔触，笔画覆盖率形成灰阶，排列方向形成轮廓，留空充当暗部。该句偏重写实再现一支，未涵盖纯线条结构式、彩色 ANSI 与动态字符影像。术语有宽严两义：狭义只用标准可打印字符，广义泛指一切文字符号图像 [2][4]。
+索引提示语「用字符的疏密排列，拼出五官、轮廓和明暗」点出核心机制：字符既是文字也是笔触，笔画覆盖率形成灰阶，排列方向形成轮廓，留空充当暗部。该句偏重写实再现一支，未涵盖纯线条结构式、彩色 ANSI 与动态字符影像。术语有宽严两义：狭义只用标准可打印字符，广义泛指一切文字符号图像 [2][4]。
 
 ## 2. 历史脉络与时代语境
 
@@ -53,24 +51,21 @@ ASCII 字符画无单一作者谱系，由工程师、手工创作者、匿名�
 - **细节密度**：字符为最小单位，分辨率极低，细节集中于五官、轮廓与标志性部件；后果是极端取舍、细部靠暗示。
 - **母题与符号**：人物肖像、动物、文字横幅、贺图、边框与邮件签名 [5]；游戏中的地牢地图与物品符号 [8][12]；颜文字是约一字符宽的特例 [7]。
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-原图 081.webp 为横幅：深藏蓝底上以蓝、青、白点簇铺出图像。左侧三分之二为长发、戴头饰、穿女仆风长裙的动漫少女，右手举椭圆手镜，身后有大圆镜框，左下角有花瓶、小碗与桌沿；右上是点线鲸鱼，下方一截大尾鳍。
+随包交付的 SVG 示例为深色终端屏上的夜航灯塔图：暗青近黑的底上，青色字符点簇聚成右上方的圆月、左侧直立的灯塔、礁岸、海面与一叶帆船，等宽格点网格与扫描线覆盖整幅。
 
 **符合该风格的特征**
 
-1. **疏密造明暗**：脸、围裙用更密更亮的字符簇，长发暗部用更稀更暗的蓝点分级。
-2. **字符串勾轮廓**：发丝、镜框、桌沿与鲸鱼外缘由连续字符行成线，斜边呈阶梯。
-3. **密度拼五官**：眉、眼、嘴由局部加密的暗点与亮点组出，近看离散、远看成形。
-4. **留空作底**：背景只放零星字符，充当星空与气泡。
+1. **疏密造明暗**：月面、灯塔塔身与受光水面用更密更亮的点簇，夜空与远海只留零星散点，靠字符密度拉开明暗层次。
+2. **字符行勾轮廓**：灯塔竖边、斜向光束、帆船桅杆与礁岸边缘由连续短斜线、竖线和弧线拼成，斜边保留阶梯感。
+3. **等宽网格与留空**：全图落在细密的等宽字符格上，大片夜空留空作背景，符合以空白充当暗部的做法。
 
-**偏离或简化**：严格 ASCII 画只用 96 个可打印字符、单色等宽网格 [2]；本图是细小的类字形点簇，字符不可读，并叠加多档蓝色渐变与发光，更接近按字符排列生成的彩色点阵插画。
+**偏离或简化**：严格 ASCII 画只用 96 个可打印字符、单色等宽排布，近看每个单元应可读 [2]；本图实际是细小点、短线和弧，字符不可辨读，并叠加荧光晕、扫描线与暗角渐变，更接近按字符网格排列的点阵插画。
 
-**AI 生成痕迹（不可当作风格特征）**：手指与镜柄交接含混；花束、小碗与桌面轮廓融接；头顶饰物处字符链断裂；鲸鱼下方的悬空虚线链与圆环无明确用途。
+**不应作为必要特征的装饰**：底部状态条小块、四角圆点、双层屏幕边框与扫描线、暗角属于终端界面包装，删去后不影响字符画语法。
 
-**与视频原句的对应**：五官由加密点簇成形，轮廓由连续字符行勾出，明暗靠疏密与亮度差，正对应「用字符的疏密排列，拼出五官、轮廓和明暗」。
-
-声明：原图仅作本地分析，不入库、不嵌入任何产物。
+**与索引提示语的对应**：提示语「用字符的疏密排列，拼出五官、轮廓和明暗」中，明暗靠疏密与亮度差、轮廓靠连续字符行，在图中都成立；「五官」是人物肖像的泛称，本图以灯塔、月亮与帆船等景物代替。
 
 ## 6. 技法、媒介与制作流程
 
@@ -166,7 +161,7 @@ English: A single-colour ASCII art portrait on a dark terminal screen, where out
 
 **详细正向提示词**
 
-English: A retro computer-terminal ASCII art illustration laid out on a strict monospaced character grid about eighty columns wide. A portrait of a girl holding a hand mirror is built entirely from printable characters: dense @ # % clusters for the brightest highlights, * + = : for midtones, and sparse dots, commas and blank spaces for hair shadows and empty background. Outlines are drawn with / \ | _ - ( ) forming stepped diagonals and jagged curves. The image uses a single phosphor colour, pale cyan or green, on a near-black screen, so tone comes only from character density. Every glyph stays readable up close, the grid never drifts, and nothing is smooth or painted. Mood: nostalgic 1980s BBS and terminal culture, geeky, quiet and slightly cold. Sharp monospace typography, no gradients, no brush strokes.
+English: A retro computer-terminal ASCII art illustration laid out on a strict monospaced character grid about eighty columns wide. A night lighthouse on a rocky shore, a round moon in the upper right, a small sailboat and a calm sea are built entirely from printable characters: dense @ # % clusters for the brightest highlights, * + = : for midtones, and sparse dots, commas and blank spaces for open sky and far water. Outlines are drawn with / \ | _ - ( ) forming stepped diagonals, vertical walls and crescent arcs. The image uses a single phosphor colour, pale cyan or green, on a near-black screen, so tone comes only from character density. Every glyph stays readable up close, the grid never drifts, and nothing is smooth or painted. Mood: nostalgic 1980s BBS and terminal culture, geeky, quiet and slightly cold. Sharp monospace typography, no gradients, no brush strokes.
 
 **负向提示词**
 
@@ -174,7 +169,7 @@ English: smooth gradients, photorealistic shading, painterly brush strokes, airb
 
 **依据声明**
 
-本提示词依据前文视觉语法与调研来源模板化整理，属于模板化转写，不是从参考原图反推的原始提示词。
+本提示词依据前文视觉语法与调研来源模板化整理，非对既有图像或原始提示词的逆向转写。
 
 ## 12. 参考资料与证据核验
 
@@ -197,4 +192,4 @@ English: smooth gradients, photorealistic shading, painterly brush strokes, airb
 - 归属争议：该作常被当作 ASCII 艺术源头，但 HAL 论文指出其符号并非标准 ASCII 字符 [3]，V&A 记录也只说「把灰度值转为符号」[1]，故本文将其定位为前驱而非严格意义的 ASCII 作品。
 - 术语边界：Carlsson 指出流行用法把打字机作品、Unicode 图形与块字符作品都叫 ASCII art，而严格派要求 96 字符以内 [2]，本文两者并存并分别标注。
 - 未核实项：Britannica 与两条 Wikipedia 来源因 403 或访问失败，仅据检索片段引用 [5][11][12]；打字机艺术专著未在线读取，故 1898 年 Flora Stacey 蝴蝶图未写入正文。
-- 样本与语言局限：已核实来源以英文、法文、日文为主，中文学术文献未深入读取；参考原图为 AI 生成示意图，其断线、融接与渐变不作为风格判据。
+- 样本与语言局限：已核实来源以英文、法文、日文为主，中文学术文献未深入读取；视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。

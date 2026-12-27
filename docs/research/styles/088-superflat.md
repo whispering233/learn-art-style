@@ -5,8 +5,6 @@ name_zh: 超扁平
 name_en: Superflat
 slug: superflat
 category: 绘画与纯艺术
-video_timecode: "05:07"
-reference_image: references/art-styles/088.webp
 sources_count: 5
 authoritative_sources_count: 5
 verified_sources_count: 5
@@ -14,7 +12,7 @@ verified_sources_count: 5
 
 ## 1. 概览与定位
 
-超扁平（Superflat，亦见译作「超级扁平」）编号 088，属绘画与纯艺术。它是 2000 年由村上隆（Takashi Murakami）提出并策展的日本当代艺术运动与理论，不是单一画法。[3][4][5] 一句话定义：把江户时代绘画、浮世绘与战后漫画、动画、御宅族消费文化放进同一条「平面性」谱系，并以清楚平涂、压缩纵深、装饰重复和动漫符号呈现日本视觉文化的超平面状态。[2][5] 视频原句「保留清楚的平涂轮廓，让前后景挤在同一图层」抓住其最醒目的画面手法；但该运动也涵盖雕塑、动画、设计、摄影与艺术市场批评，不能简化为「不画阴影」。[2][4]
+超扁平（Superflat，亦见译作「超级扁平」）编号 088，属绘画与纯艺术。它是 2000 年由村上隆（Takashi Murakami）提出并策展的日本当代艺术运动与理论，不是单一画法。[3][4][5] 一句话定义：把江户时代绘画、浮世绘与战后漫画、动画、御宅族消费文化放进同一条「平面性」谱系，并以清楚平涂、压缩纵深、装饰重复和动漫符号呈现日本视觉文化的超平面状态。[2][5] 索引提示语「保留清楚的平涂轮廓，让前后景挤在同一图层」抓住其最醒目的画面手法；但该运动也涵盖雕塑、动画、设计、摄影与艺术市场批评，不能简化为「不画阴影」。[2][4]
 
 ## 2. 历史脉络与时代语境
 
@@ -48,15 +46,21 @@ verified_sources_count: 5
 | 细节密度 | 大面积平涂与高密度花纹、星芒并置；所有元素同等清晰，没有景深衰减。 |
 | 母题与符号 | 动漫少女、怪兽、花朵、骷髅、吉祥物、商品与江户图像并置；可爱与怪诞共存。[3][5] |
 
-## 5. 参考原图精读
+## 5. 视觉示例细读
 
-观察对象为本地 `references/art-styles/088.webp`，仅作本地分析，不入库、不嵌入产物。画面主体是一名紫蓝长发、猫耳、金色眼睛的动漫少女，穿深蓝金边荷叶边裙装；背景为奶油色底、四角星、云形色块与多张重复的闭眼侧脸。
+随包交付的 SVG 示例是满幅平涂的原创角色图：奶油色底上铺满小四角星与圆点，中央紫色圆盘前立着一只青绿色独眼花冠小怪兽，头顶六瓣花、大嘴露齿；顶边一排彩色笑脸横向重复，左侧有白色糖果骷髅与黄色云形块，右侧是洋红云朵，底部压一条平涂青海波纹带。
 
-- 符合之处一：发束、面部、衣领和袖口均以连续深色轮廓勾出，内部用大块平涂色，皮肤与衣料几乎没有写实阴影，接近「清楚的平涂轮廓」。
-- 符合之处二：背景星形和侧脸与人物同样鲜明、同样带轮廓，没有地平线与透视缩小；头发直接压过背景纹样，前后景被挤在同一图层，正对应视频原句的后半句。
-- 符合之处三：紫、蓝、洋红、柠檬黄的高饱和配色、动漫脸与重复图案共同构成偶像化、装饰化的波普表面，符合 Superflat 的视觉语汇。[3][5]
-- 偏离或简化：画面仍保留日系插画的眼部高光、发丝渐变、裙褶与饰链细描；相比典型 Superflat 的彻底平面化，它更像受其影响的动漫波普插画，而非村上隆式绘画。
-- AI 生成痕迹：耳侧星形吊坠与发丝轮廓粘连，部分星形边线未闭合，腰间金链在衣褶处中断；右侧重复侧脸的项圈与缎带连接并不一致。这些是生成瑕疵，不能当作风格特征。
+**符合该风格的特征**
+
+1. **清楚的平涂轮廓**：怪兽、笑脸、骷髅、云朵与星形全部用统一的深紫粗轮廓围合，内部为均匀高饱和色块，没有渐变与投影。
+2. **前后景压在同一图层**：中央圆盘、角色、顶排笑脸与底部波纹带同样清晰、同一线宽，彼此压叠却不缩小，没有地平线与消失点，正对应提示语「让前后景挤在同一图层」。
+3. **重复与并置**：顶排笑脸与满底星形重复铺陈，御宅系吉祥物、怪诞骷髅与日式青海波纹样并置，体现 Superflat 的可爱与怪诞共存[3][5]。
+
+**偏离或简化**：画面接近贴纸式吉祥物插画，缺少村上隆绘画的刮板细纹与江户图像引用，也没有明确的社会讽刺命题；构图比展览作品更对称简洁。
+
+**不应作为必要特征的装饰**：底部青海波纹带与顶排重复笑脸属于装饰母题，可替换为其他花纹，不是风格的必要构件。
+
+**与索引提示语的对应**：提示语「保留清楚的平涂轮廓」对应统一深色轮廓与无阴影色块，「让前后景挤在同一图层」对应角色、圆盘与背景图案的等清晰度压叠。
 
 ## 6. 技法、媒介与制作流程
 
@@ -122,21 +126,21 @@ verified_sources_count: 5
 
 | 层级 | 中文描述 | English keywords |
 | :--- | :--- | :--- |
-| 主体与母题 | 猫耳动漫少女、四角星、重复侧脸、装饰吉祥物 | cat-eared anime girl, four-point stars, repeated profile silhouettes, cute pop mascots, otaku motifs |
+| 主体与母题 | 动漫化独眼怪兽、花冠、笑脸、糖果骷髅、云朵与四角星，全部标志化 | stylized one-eyed mascot, flower crown, repeated smiley faces, candy skull, clouds, four-point stars, iconic pop motifs |
 | 构图与空间 | 满幅、无地平线、人物与背景同一平面、多焦点 | full-bleed composition, no horizon, figure-ground compression, all-over pattern, multiple focal points |
 | 媒介、笔触与材质 | 均匀清晰轮廓、光滑赛璐璐平涂、无笔触矢量感 | clean uniform outline, smooth cel-like flat fill, crisp vector edges, no visible brushwork |
 | 色彩与光影 | 高饱和糖果色、平光、极少阴影 | high-key saturated palette, violet, cobalt, magenta, lemon yellow, flat even lighting, minimal shading |
 | 氛围与情绪 | 玩闹、可爱、略超现实、波普式炫目 | playful, cute, energetic, pop, slightly surreal, consumer spectacle |
 | 负向词与避开项 | 柔和渐变、写实三维、投影、大气透视、厚涂 | soft gradients, photorealistic 3D, cast shadows, atmospheric perspective, painterly impasto, depth of field |
 
-**简洁正向提示词**：保留清晰平涂轮廓，让动漫少女、星星与重复侧脸挤在同一平面。
-English: Keep crisp flat-fill contours and squeeze an anime girl, stars and repeated profile faces onto one compressed picture plane.
+**简洁正向提示词**：保留清晰平涂轮廓，让独眼小怪兽、重复笑脸、星星与云朵挤在同一平面。
+English: Keep crisp flat-fill contours and squeeze a one-eyed mascot, repeated smiley faces, stars and clouds onto one compressed picture plane.
 
-**详细正向提示词**：An original Superflat-inspired pop artwork: a cheerful anime-style girl with cat ears and long violet hair fills the foreground, surrounded by floating four-point stars, ribbons and a repeating row of stylized profile heads. Keep every element on one compressed picture plane: no horizon, no vanishing point, no cast shadows. Use clean uniform dark outlines, unmodulated high-key fills of violet, cobalt, magenta, cream and lemon yellow, and crisp vector-like or screenprinted edges. The background pattern remains as sharp and saturated as the figure, wrapping around her hair and costume. Flat even lighting, glossy but textureless surface, dense decorative repetition, playful cute mood with a slight surreal pop edge. Original character design, no text, no logos, no 3D rendering.
+**详细正向提示词**：An original Superflat-inspired pop artwork: a cheerful one-eyed mascot with a flower crown fills the centre, surrounded by a row of repeating smiley faces, a candy skull, lemon-yellow and magenta clouds, floating four-point stars and a flat wave band along the bottom. Keep every element on one compressed picture plane: no horizon, no vanishing point, no cast shadows. Use clean uniform dark outlines, unmodulated high-key fills of violet, cobalt, magenta, cream and lemon yellow, and crisp vector-like or screenprinted edges. The background pattern remains as sharp and saturated as the figure, wrapping around the mascot. Flat even lighting, glossy but textureless surface, dense decorative repetition, playful cute mood with a slight surreal pop edge. Original character design, no text, no logos, no 3D rendering.
 
 **负向提示词**：soft gradients, airbrushed shading, realistic 3D render, cast shadows, atmospheric perspective, painterly impasto, gritty texture, muted earth colors, photorealistic skin, complex depth of field, watermark, text, logo
 
-**依据声明**：本提示词依据本次调研的视觉语法与参考图观察作模板化整理，用于生成原创图像，并非从参考原图反推的原 prompt，也不代表 Superflat 的全部历史复杂性。
+**依据声明**：本提示词依据本次调研的视觉语法与随包视觉示例作模板化整理，用于生成原创图像，非对既有图像或原始提示词的逆向转写，也不代表 Superflat 的全部历史复杂性。
 
 ## 12. 参考资料与证据核验
 
@@ -148,4 +152,4 @@ English: Keep crisp flat-fill contours and squeeze an anime girl, stars and repe
 
 ### 矛盾与缺口
 
-口径差异：村上隆 2000 年同时推动「原宿 Flat」与「Superflat」项目；Kuraya 将前者记为 Laforet Museum 的 FORET ART PROJECT，Sharp 与 Art Platform Japan 则指向 2000 年东京展及 2001 年美国巡展，二者不应混为同一展览。[2][4][5] 术语外延亦有争议：村上隆把 Superflat 说成日本视觉文化的连续谱系，Sharp 强调其面向欧美市场的策略性建构，Hayashi 则质疑其去政治化叙事。[1][5] 未核实：2000 年东京首展的完整展期、全部巡展站点、图录全部篇目，以及部分参展艺术家的具体展品；相关机构页面的 403 阻止了直接读取，本文只写已证实部分。参考原图为 AI 生成的风格示意，不能作为历史作品或史实证据。
+口径差异：村上隆 2000 年同时推动「原宿 Flat」与「Superflat」项目；Kuraya 将前者记为 Laforet Museum 的 FORET ART PROJECT，Sharp 与 Art Platform Japan 则指向 2000 年东京展及 2001 年美国巡展，二者不应混为同一展览。[2][4][5] 术语外延亦有争议：村上隆把 Superflat 说成日本视觉文化的连续谱系，Sharp 强调其面向欧美市场的策略性建构，Hayashi 则质疑其去政治化叙事。[1][5] 未核实：2000 年东京首展的完整展期、全部巡展站点、图录全部篇目，以及部分参展艺术家的具体展品；相关机构页面的 403 阻止了直接读取，本文只写已证实部分。视觉示例为原创 SVG 示意，非历史作品，不作为史实证据。
